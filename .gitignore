@@ -1,0 +1,8 @@
+out/
+*.class
+*.jar
+.idea/
+.DS_Store
+
+# Keep assessor-only material local until the assessment is complete.
+/docs/ASSESSOR.md
