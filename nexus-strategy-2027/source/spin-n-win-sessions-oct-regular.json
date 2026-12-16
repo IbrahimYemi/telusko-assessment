@@ -1,0 +1,152 @@
+{
+  "extracted_at": "2026-12-15T10:44:48.800398+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31",
+    "player_type": "regular"
+  },
+  "app": {
+    "id": "fd41debf-2086-4dc8-975f-4e4fe228135b",
+    "name": "Spin n Win",
+    "slug": "spin-n-win",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 2859,
+        "unique_players_count": 37,
+        "completed_sessions": 1866,
+        "active_sessions": 0,
+        "completion_rate_percent": 65.3,
+        "pass_rate_percent": 65.7,
+        "average_score": 145.7,
+        "total_questions": 28420,
+        "accuracy_percent": 78.7,
+        "average_response_time_ms": 4594,
+        "total_points": 416590,
+        "powerups_used": 816,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 2859,
+        "vas_sessions": 0,
+        "regular_sessions": 2859,
+        "vas_players_count": 0,
+        "regular_players_count": 37,
+        "unique_ip_addresses_count": 130,
+        "shared_ip_addresses_count": 17
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 17
+        },
+        {
+          "status": "completed",
+          "total": 1866
+        },
+        {
+          "status": "failed",
+          "total": 976
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-26",
+          "sessions": 49,
+          "completed": 14,
+          "average_score": 73.3
+        },
+        {
+          "date": "2026-10-27",
+          "sessions": 566,
+          "completed": 339,
+          "average_score": 138.7
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 633,
+          "completed": 372,
+          "average_score": 132.1
+        },
+        {
+          "date": "2026-10-29",
+          "sessions": 422,
+          "completed": 275,
+          "average_score": 141.4
+        },
+        {
+          "date": "2026-10-30",
+          "sessions": 626,
+          "completed": 468,
+          "average_score": 163.1
+        },
+        {
+          "date": "2026-10-31",
+          "sessions": 563,
+          "completed": 398,
+          "average_score": 158.2
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "religion",
+          "attempts": 6490,
+          "accuracy_percent": 90.4,
+          "average_response_time_ms": 4783
+        },
+        {
+          "category": "nutrition",
+          "attempts": 4350,
+          "accuracy_percent": 82.3,
+          "average_response_time_ms": 4953
+        },
+        {
+          "category": "language",
+          "attempts": 4080,
+          "accuracy_percent": 70.6,
+          "average_response_time_ms": 4514
+        },
+        {
+          "category": "general-knowledge",
+          "attempts": 2540,
+          "accuracy_percent": 76.4,
+          "average_response_time_ms": 4801
+        },
+        {
+          "category": "science-and-tech",
+          "attempts": 1800,
+          "accuracy_percent": 72,
+          "average_response_time_ms": 4625
+        },
+        {
+          "category": "mythology-and-philosophy",
+          "attempts": 1660,
+          "accuracy_percent": 79.2,
+          "average_response_time_ms": 4366
+        },
+        {
+          "category": "current-affairs",
+          "attempts": 1430,
+          "accuracy_percent": 79.1,
+          "average_response_time_ms": 4707
+        },
+        {
+          "category": "entertainment",
+          "attempts": 1420,
+          "accuracy_percent": 74,
+          "average_response_time_ms": 4695
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

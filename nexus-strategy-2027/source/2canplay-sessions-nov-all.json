@@ -1,0 +1,17 @@
+{
+  "extracted_at": "2026-12-15T10:42:40.199649+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+}

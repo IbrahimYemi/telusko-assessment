@@ -1,0 +1,48 @@
+{
+  "app": {
+    "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+    "name": "Football Mania",
+    "slug": "football-mania",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/resource",
+  "extracted_at": "2026-12-15T13:03:02.440476+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "id": "01a1644d-9991-72ed-9876-b85d874d40ec",
+      "app_id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+      "app": {
+        "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+        "name": "Football Mania",
+        "slug": "football-mania",
+        "platform_type": "web",
+        "is_active": true
+      },
+      "tenant_resource_id": "01a0a623-3673-73be-9cd3-649e6092ec4d",
+      "tenant_resource": {
+        "id": "01a0a623-3673-73be-9cd3-649e6092ec4d",
+        "is_active": true
+      },
+      "resource_definition": {
+        "id": "01a0a622-eda7-7042-a85c-9461ae2b30f7",
+        "name": "Coins",
+        "slug": "coins",
+        "type": "coins",
+        "is_active": true
+      },
+      "player_starting_balance": 750,
+      "grants_starting_balance_to_guests": false,
+      "gameplay_config": [],
+      "price_minor": 5000,
+      "price_currency": "NGN",
+      "is_purchasable": true,
+      "created_at": "2026-10-22T15:49:29.000000Z",
+      "updated_at": "2026-10-26T16:32:01.000000Z"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "app": {
+    "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+    "name": "RepYourClub",
+    "slug": "repyourclub",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/powerups",
+  "extracted_at": "2026-12-15T13:03:31.523588+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a18bec-ede3-716d-805e-0cc1031fce51",
+        "app_id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+        "app": {
+          "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+          "name": "RepYourClub",
+          "slug": "repyourclub",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a620-e3de-7255-8041-0a55e567c5fb",
+        "tenant_powerup": {
+          "id": "01a0a620-e3de-7255-8041-0a55e567c5fb",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-0400-72ee-bfb4-c1d8ab05a2e9",
+          "name": "Fifty-Fifty",
+          "slug": "fifty_fifty",
+          "effect_type": "question_modifier",
+          "default_config": {
+            "value": 2,
+            "action": "fifty_fifty"
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": false,
+        "price_minor": 5000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-30T08:28:42.000000Z",
+        "updated_at": "2026-11-17T11:18:36.000000Z"
+      },
+      {
+        "id": "01a18bed-4b9f-7351-bf75-158158a3df34",
+        "app_id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+        "app": {
+          "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+          "name": "RepYourClub",
+          "slug": "repyourclub",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a620-b4b7-7251-8a89-e3af3325be20",
+        "tenant_powerup": {
+          "id": "01a0a620-b4b7-7251-8a89-e3af3325be20",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-0412-709c-97a3-020698bdeb46",
+          "name": "Double Points",
+          "slug": "double_points",
+          "effect_type": "score_modifier",
+          "default_config": {
+            "value": 2
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": false,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-30T08:29:06.000000Z",
+        "updated_at": "2026-11-17T11:19:44.000000Z"
+      },
+      {
+        "id": "01a18bed-820c-7191-af6b-46e26fd85fbd",
+        "app_id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+        "app": {
+          "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+          "name": "RepYourClub",
+          "slug": "repyourclub",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a621-559d-705c-b791-2c91620d9575",
+        "tenant_powerup": {
+          "id": "01a0a621-559d-705c-b791-2c91620d9575",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-03f5-7250-8b7e-98fabb0dce79",
+          "name": "Skip Question",
+          "slug": "skip_question",
+          "effect_type": "question_modifier",
+          "default_config": {
+            "action": "skip"
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": false,
+        "price_minor": 5000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-30T08:29:20.000000Z",
+        "updated_at": "2026-11-17T11:19:50.000000Z"
+      },
+      {
+        "id": "01a18bee-0702-70c2-ab39-440f38a14370",
+        "app_id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+        "app": {
+          "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+          "name": "RepYourClub",
+          "slug": "repyourclub",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a621-818e-71c5-ac78-0912e54f841c",
+        "tenant_powerup": {
+          "id": "01a0a621-818e-71c5-ac78-0912e54f841c",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-040c-726c-b3d1-65e2cfb85be5",
+          "name": "Time Freeze",
+          "slug": "time_freeze",
+          "effect_type": "time_modifier",
+          "default_config": {
+            "value": 15
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": false,
+        "price_minor": 5000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-30T08:29:54.000000Z",
+        "updated_at": "2026-11-17T11:19:59.000000Z"
+      }
+    ]
+  }
+}

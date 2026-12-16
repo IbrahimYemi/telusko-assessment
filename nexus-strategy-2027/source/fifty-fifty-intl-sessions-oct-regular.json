@@ -1,0 +1,166 @@
+{
+  "extracted_at": "2026-12-15T10:43:29.487304+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31",
+    "player_type": "regular"
+  },
+  "app": {
+    "id": "01a10bb7-266f-7081-a54d-9e25278a0182",
+    "name": "Fifity Fifity International",
+    "slug": "fifty-fifty-intl",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 25,
+        "unique_players_count": 7,
+        "completed_sessions": 0,
+        "active_sessions": 0,
+        "completion_rate_percent": 0,
+        "pass_rate_percent": 0,
+        "average_score": 8.1,
+        "total_questions": 307,
+        "accuracy_percent": 6.8,
+        "average_response_time_ms": 1074,
+        "total_points": 203,
+        "powerups_used": 3,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 70,
+        "vas_sessions": 0,
+        "regular_sessions": 25,
+        "vas_players_count": 0,
+        "regular_players_count": 7,
+        "unique_ip_addresses_count": 4,
+        "shared_ip_addresses_count": 1
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 6
+        },
+        {
+          "status": "failed",
+          "total": 19
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-06",
+          "sessions": 7,
+          "completed": 0,
+          "average_score": 1.4
+        },
+        {
+          "date": "2026-10-08",
+          "sessions": 2,
+          "completed": 0,
+          "average_score": 0
+        },
+        {
+          "date": "2026-10-12",
+          "sessions": 2,
+          "completed": 0,
+          "average_score": 10
+        },
+        {
+          "date": "2026-10-15",
+          "sessions": 3,
+          "completed": 0,
+          "average_score": 0
+        },
+        {
+          "date": "2026-10-19",
+          "sessions": 3,
+          "completed": 0,
+          "average_score": 26.7
+        },
+        {
+          "date": "2026-10-21",
+          "sessions": 1,
+          "completed": 0,
+          "average_score": 30
+        },
+        {
+          "date": "2026-10-23",
+          "sessions": 1,
+          "completed": 0,
+          "average_score": 0
+        },
+        {
+          "date": "2026-10-27",
+          "sessions": 2,
+          "completed": 0,
+          "average_score": 0
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 4,
+          "completed": 0,
+          "average_score": 15.8
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "north-ghana",
+          "attempts": 78,
+          "accuracy_percent": 1.3,
+          "average_response_time_ms": 1118
+        },
+        {
+          "category": "south-ghana",
+          "attempts": 57,
+          "accuracy_percent": 3.5,
+          "average_response_time_ms": 536
+        },
+        {
+          "category": "central-region",
+          "attempts": 46,
+          "accuracy_percent": 17.4,
+          "average_response_time_ms": 3098
+        },
+        {
+          "category": "middle-ghana",
+          "attempts": 39,
+          "accuracy_percent": 0,
+          "average_response_time_ms": 473
+        },
+        {
+          "category": "southern-ghana",
+          "attempts": 32,
+          "accuracy_percent": 18.8,
+          "average_response_time_ms": 987
+        },
+        {
+          "category": "western-and-southern-region",
+          "attempts": 26,
+          "accuracy_percent": 11.5,
+          "average_response_time_ms": 306
+        },
+        {
+          "category": "eastern-region",
+          "attempts": 15,
+          "accuracy_percent": 0,
+          "average_response_time_ms": 667
+        },
+        {
+          "category": "northern-region",
+          "attempts": 11,
+          "accuracy_percent": 9.1,
+          "average_response_time_ms": 124
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

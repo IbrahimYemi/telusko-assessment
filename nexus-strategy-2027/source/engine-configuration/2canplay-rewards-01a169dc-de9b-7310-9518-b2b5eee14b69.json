@@ -1,0 +1,270 @@
+{
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "leaderboard": "2canplay MTN daily",
+  "route": "/app/leaderboards/01a169dc-de9b-7310-9518-b2b5eee14b69/reward-rules",
+  "extracted_at": "2026-12-15T13:05:00.056022+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f4666b9bd",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 1,
+        "rank_to": 1,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      },
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f468393c2",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 2,
+        "rank_to": 2,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      },
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f477b5f63",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 3,
+        "rank_to": 3,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      },
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f4832ff2d",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 4,
+        "rank_to": 4,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      },
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f48d57afc",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 5,
+        "rank_to": 5,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      },
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f49c57b6c",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 6,
+        "rank_to": 6,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      },
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f4a9bd11b",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 7,
+        "rank_to": 7,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      },
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f4aea9737",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 8,
+        "rank_to": 8,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      },
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f4b3f911b",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 9,
+        "rank_to": 9,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      },
+      {
+        "id": "01a16e65-16c6-7191-b00d-d51f4be3c944",
+        "leaderboard_id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+        "leaderboard": {
+          "id": "01a169dc-de9b-7310-9518-b2b5eee14b69",
+          "name": "2canplay MTN daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 10,
+        "rank_to": 10,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:51:21.000000Z",
+        "updated_at": "2026-10-24T14:51:21.000000Z"
+      }
+    ]
+  }
+}

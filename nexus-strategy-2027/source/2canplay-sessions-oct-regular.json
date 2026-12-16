@@ -1,0 +1,153 @@
+{
+  "extracted_at": "2026-12-15T10:42:31.967496+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31",
+    "player_type": "regular"
+  },
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 3864,
+        "unique_players_count": 75,
+        "completed_sessions": 2307,
+        "active_sessions": 0,
+        "completion_rate_percent": 59.7,
+        "pass_rate_percent": 60.3,
+        "average_score": 140.5,
+        "total_questions": 38250,
+        "accuracy_percent": 75.9,
+        "average_response_time_ms": 4587,
+        "total_points": 542860,
+        "powerups_used": 1275,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 3864,
+        "vas_sessions": 0,
+        "regular_sessions": 3864,
+        "vas_players_count": 0,
+        "regular_players_count": 75,
+        "unique_ip_addresses_count": 244,
+        "shared_ip_addresses_count": 28
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 39
+        },
+        {
+          "status": "completed",
+          "total": 2307
+        },
+        {
+          "status": "failed",
+          "total": 1518
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-26",
+          "sessions": 24,
+          "completed": 2,
+          "average_score": 27.5
+        },
+        {
+          "date": "2026-10-27",
+          "sessions": 705,
+          "completed": 344,
+          "average_score": 122.9
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 779,
+          "completed": 471,
+          "average_score": 141.1
+        },
+        {
+          "date": "2026-10-29",
+          "sessions": 874,
+          "completed": 547,
+          "average_score": 142.3
+        },
+        {
+          "date": "2026-10-30",
+          "sessions": 802,
+          "completed": 504,
+          "average_score": 145.6
+        },
+        {
+          "date": "2026-10-31",
+          "sessions": 680,
+          "completed": 439,
+          "average_score": 153.6
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "religion",
+          "attempts": 7320,
+          "accuracy_percent": 86.9,
+          "average_response_time_ms": 4383
+        },
+        {
+          "category": "nutrition",
+          "attempts": 5500,
+          "accuracy_percent": 81.4,
+          "average_response_time_ms": 4688
+        },
+        {
+          "category": "general-knowledge",
+          "attempts": 4970,
+          "accuracy_percent": 75.8,
+          "average_response_time_ms": 4912
+        },
+        {
+          "category": "language",
+          "attempts": 4250,
+          "accuracy_percent": 70.3,
+          "average_response_time_ms": 4472
+        },
+        {
+          "category": "science-and-tech",
+          "attempts": 3280,
+          "accuracy_percent": 67.8,
+          "average_response_time_ms": 4982
+        },
+        {
+          "category": "mythology-and-philosophy",
+          "attempts": 2860,
+          "accuracy_percent": 76.2,
+          "average_response_time_ms": 4679
+        },
+        {
+          "category": "entertainment",
+          "attempts": 2250,
+          "accuracy_percent": 69.9,
+          "average_response_time_ms": 4941
+        },
+        {
+          "category": "art-and-books",
+          "attempts": 2240,
+          "accuracy_percent": 70.7,
+          "average_response_time_ms": 4263
+        }
+      ],
+      "channels": [
+        "mobile",
+        "web"
+      ]
+    }
+  }
+}

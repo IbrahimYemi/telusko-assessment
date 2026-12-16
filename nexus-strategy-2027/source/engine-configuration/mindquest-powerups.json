@@ -1,0 +1,195 @@
+{
+  "app": {
+    "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+    "name": "MindQuest",
+    "slug": "mindquest",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/powerups",
+  "extracted_at": "2026-12-15T13:03:07.754845+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16dda-bb52-72cd-9f3c-27351150c355",
+        "app_id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+        "app": {
+          "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+          "name": "MindQuest",
+          "slug": "mindquest",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a620-e3de-7255-8041-0a55e567c5fb",
+        "tenant_powerup": {
+          "id": "01a0a620-e3de-7255-8041-0a55e567c5fb",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-0400-72ee-bfb4-c1d8ab05a2e9",
+          "name": "Fifty-Fifty",
+          "slug": "fifty_fifty",
+          "effect_type": "question_modifier",
+          "default_config": {
+            "value": 2,
+            "action": "fifty_fifty"
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 1,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": true,
+        "price_minor": 2500,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T12:20:13.000000Z",
+        "updated_at": "2026-10-24T12:20:13.000000Z"
+      },
+      {
+        "id": "01a16ddb-3b14-7093-bd95-3f030130b6e6",
+        "app_id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+        "app": {
+          "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+          "name": "MindQuest",
+          "slug": "mindquest",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a620-ca8b-7248-975f-2f681525aabf",
+        "tenant_powerup": {
+          "id": "01a0a620-ca8b-7248-975f-2f681525aabf",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-0407-7216-9d75-6e5ad0e878b9",
+          "name": "Extra Time",
+          "slug": "extra_time",
+          "effect_type": "time_modifier",
+          "default_config": {
+            "value": 15
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 1,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": true,
+        "price_minor": 2500,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T12:20:46.000000Z",
+        "updated_at": "2026-10-24T12:20:46.000000Z"
+      },
+      {
+        "id": "01a16ddb-f35b-71a1-915b-6fff6a144579",
+        "app_id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+        "app": {
+          "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+          "name": "MindQuest",
+          "slug": "mindquest",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a621-42dd-710c-ae42-fad34f8c6e54",
+        "tenant_powerup": {
+          "id": "01a0a621-42dd-710c-ae42-fad34f8c6e54",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-0418-72a6-9ab2-65701705c0ed",
+          "name": "Shield",
+          "slug": "shield",
+          "effect_type": "question_modifier",
+          "default_config": {
+            "action": "shield"
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 1,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": true,
+        "price_minor": 2500,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T12:21:33.000000Z",
+        "updated_at": "2026-11-04T10:40:30.000000Z"
+      },
+      {
+        "id": "01a16dda-f3a8-7202-8206-a452a3bfb5ad",
+        "app_id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+        "app": {
+          "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+          "name": "MindQuest",
+          "slug": "mindquest",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a620-b4b7-7251-8a89-e3af3325be20",
+        "tenant_powerup": {
+          "id": "01a0a620-b4b7-7251-8a89-e3af3325be20",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-0412-709c-97a3-020698bdeb46",
+          "name": "Double Points",
+          "slug": "double_points",
+          "effect_type": "score_modifier",
+          "default_config": {
+            "value": 2
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 1,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": false,
+        "price_minor": 5000,
+        "price_currency": "NGN",
+        "is_purchasable": false,
+        "created_at": "2026-10-24T12:20:28.000000Z",
+        "updated_at": "2026-11-04T08:19:10.000000Z"
+      },
+      {
+        "id": "01a1a5a4-c1e4-7182-94cf-758d5e420d6e",
+        "app_id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+        "app": {
+          "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+          "name": "MindQuest",
+          "slug": "mindquest",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a1a5a4-5753-722e-98b6-0b4bb84ead60",
+        "tenant_powerup": {
+          "id": "01a1a5a4-5753-722e-98b6-0b4bb84ead60",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16866-162d-73de-ba37-1586186d983b",
+          "name": "Retry",
+          "slug": "retry",
+          "effect_type": "question_modifier",
+          "default_config": {
+            "action": "retry"
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 1,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": true,
+        "price_minor": 2500,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-11-04T08:20:00.000000Z",
+        "updated_at": "2026-11-04T08:20:00.000000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "extracted_at": "2026-12-15T10:43:45.368151+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "app": {
+    "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+    "name": "Fifty-Fifty",
+    "slug": "fifty-fifty",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 21473,
+        "unique_players_count": 8553,
+        "completed_sessions": 3474,
+        "active_sessions": 0,
+        "completion_rate_percent": 16.2,
+        "pass_rate_percent": 26.3,
+        "average_score": 17.6,
+        "total_questions": 218773,
+        "accuracy_percent": 18.1,
+        "average_response_time_ms": 1845,
+        "total_points": 377400,
+        "powerups_used": 3560,
+        "answer_mismatch_sessions": 488,
+        "answer_mismatch_players": 5,
+        "total_resource_spent": 44722,
+        "vas_sessions": 16895,
+        "regular_sessions": 4578,
+        "vas_players_count": 8467,
+        "regular_players_count": 86,
+        "unique_ip_addresses_count": 8334,
+        "shared_ip_addresses_count": 674
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 8274
+        },
+        {
+          "status": "completed",
+          "total": 3474
+        },
+        {
+          "status": "failed",
+          "total": 9725
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-11-01",
+          "sessions": 474,
+          "completed": 29,
+          "average_score": 8.4
+        },
+        {
+          "date": "2026-11-02",
+          "sessions": 436,
+          "completed": 77,
+          "average_score": 18.9
+        },
+        {
+          "date": "2026-11-03",
+          "sessions": 563,
+          "completed": 58,
+          "average_score": 13
+        },
+        {
+          "date": "2026-11-04",
+          "sessions": 1478,
+          "completed": 55,
+          "average_score": 6.6
+        },
+        {
+          "date": "2026-11-05",
+          "sessions": 1580,
+          "completed": 106,
+          "average_score": 8.6
+        },
+        {
+          "date": "2026-11-06",
+          "sessions": 1198,
+          "completed": 174,
+          "average_score": 16.4
+        },
+        {
+          "date": "2026-11-07",
+          "sessions": 1056,
+          "completed": 186,
+          "average_score": 18.9
+        },
+        {
+          "date": "2026-11-08",
+          "sessions": 754,
+          "completed": 57,
+          "average_score": 9.5
+        },
+        {
+          "date": "2026-11-09",
+          "sessions": 978,
+          "completed": 79,
+          "average_score": 10.3
+        },
+        {
+          "date": "2026-11-10",
+          "sessions": 1042,
+          "completed": 83,
+          "average_score": 9.8
+        },
+        {
+          "date": "2026-11-11",
+          "sessions": 916,
+          "completed": 66,
+          "average_score": 9.5
+        },
+        {
+          "date": "2026-11-12",
+          "sessions": 971,
+          "completed": 80,
+          "average_score": 10
+        },
+        {
+          "date": "2026-11-13",
+          "sessions": 778,
+          "completed": 143,
+          "average_score": 19.6
+        },
+        {
+          "date": "2026-11-14",
+          "sessions": 808,
+          "completed": 181,
+          "average_score": 24.2
+        },
+        {
+          "date": "2026-11-15",
+          "sessions": 711,
+          "completed": 33,
+          "average_score": 7.3
+        },
+        {
+          "date": "2026-11-16",
+          "sessions": 766,
+          "completed": 186,
+          "average_score": 25.5
+        },
+        {
+          "date": "2026-11-17",
+          "sessions": 600,
+          "completed": 112,
+          "average_score": 20.5
+        },
+        {
+          "date": "2026-11-18",
+          "sessions": 779,
+          "completed": 252,
+          "average_score": 33.4
+        },
+        {
+          "date": "2026-11-19",
+          "sessions": 563,
+          "completed": 212,
+          "average_score": 36.7
+        },
+        {
+          "date": "2026-11-20",
+          "sessions": 530,
+          "completed": 147,
+          "average_score": 27.4
+        },
+        {
+          "date": "2026-11-21",
+          "sessions": 491,
+          "completed": 68,
+          "average_score": 14.6
+        },
+        {
+          "date": "2026-11-22",
+          "sessions": 560,
+          "completed": 64,
+          "average_score": 11.9
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 402,
+          "completed": 106,
+          "average_score": 25.7
+        },
+        {
+          "date": "2026-11-24",
+          "sessions": 521,
+          "completed": 109,
+          "average_score": 20.8
+        },
+        {
+          "date": "2026-11-25",
+          "sessions": 655,
+          "completed": 144,
+          "average_score": 22.7
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 651,
+          "completed": 244,
+          "average_score": 37.2
+        },
+        {
+          "date": "2026-11-27",
+          "sessions": 264,
+          "completed": 136,
+          "average_score": 51.1
+        },
+        {
+          "date": "2026-11-28",
+          "sessions": 178,
+          "completed": 102,
+          "average_score": 56.4
+        },
+        {
+          "date": "2026-11-29",
+          "sessions": 192,
+          "completed": 14,
+          "average_score": 8.8
+        },
+        {
+          "date": "2026-11-30",
+          "sessions": 578,
+          "completed": 171,
+          "average_score": 29
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "election",
+          "attempts": 67338,
+          "accuracy_percent": 2.8,
+          "average_response_time_ms": 625
+        },
+        {
+          "category": "north-central",
+          "attempts": 57999,
+          "accuracy_percent": 15.6,
+          "average_response_time_ms": 2481
+        },
+        {
+          "category": "africa",
+          "attempts": 43900,
+          "accuracy_percent": 1.2,
+          "average_response_time_ms": 504
+        },
+        {
+          "category": "south-west",
+          "attempts": 13029,
+          "accuracy_percent": 60.7,
+          "average_response_time_ms": 4601
+        },
+        {
+          "category": "north-west",
+          "attempts": 11177,
+          "accuracy_percent": 67.3,
+          "average_response_time_ms": 3580
+        },
+        {
+          "category": "north-east",
+          "attempts": 9836,
+          "accuracy_percent": 38.4,
+          "average_response_time_ms": 2775
+        },
+        {
+          "category": "south-east",
+          "attempts": 8805,
+          "accuracy_percent": 58.8,
+          "average_response_time_ms": 4158
+        },
+        {
+          "category": "south-south",
+          "attempts": 6689,
+          "accuracy_percent": 56.7,
+          "average_response_time_ms": 4732
+        }
+      ],
+      "channels": [
+        "mobile",
+        "web"
+      ]
+    }
+  }
+}

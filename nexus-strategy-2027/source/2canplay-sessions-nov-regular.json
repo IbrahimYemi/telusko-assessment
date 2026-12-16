@@ -1,0 +1,297 @@
+{
+  "extracted_at": "2026-12-15T10:42:31.962894+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "player_type": "regular"
+  },
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 27133,
+        "unique_players_count": 761,
+        "completed_sessions": 18671,
+        "active_sessions": 0,
+        "completion_rate_percent": 68.8,
+        "pass_rate_percent": 69.7,
+        "average_score": 163.5,
+        "total_questions": 267860,
+        "accuracy_percent": 79.6,
+        "average_response_time_ms": 4111,
+        "total_points": 4435740,
+        "powerups_used": 21292,
+        "answer_mismatch_sessions": 2627,
+        "answer_mismatch_players": 8,
+        "total_resource_spent": 27161,
+        "vas_sessions": 0,
+        "regular_sessions": 27133,
+        "vas_players_count": 0,
+        "regular_players_count": 761,
+        "unique_ip_addresses_count": 1736,
+        "shared_ip_addresses_count": 226
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 347
+        },
+        {
+          "status": "completed",
+          "total": 18671
+        },
+        {
+          "status": "failed",
+          "total": 8115
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-11-01",
+          "sessions": 1028,
+          "completed": 662,
+          "average_score": 159.2
+        },
+        {
+          "date": "2026-11-02",
+          "sessions": 919,
+          "completed": 677,
+          "average_score": 181.8
+        },
+        {
+          "date": "2026-11-03",
+          "sessions": 1049,
+          "completed": 686,
+          "average_score": 162.1
+        },
+        {
+          "date": "2026-11-04",
+          "sessions": 1215,
+          "completed": 616,
+          "average_score": 125.7
+        },
+        {
+          "date": "2026-11-05",
+          "sessions": 1213,
+          "completed": 646,
+          "average_score": 128.2
+        },
+        {
+          "date": "2026-11-06",
+          "sessions": 1060,
+          "completed": 618,
+          "average_score": 142.9
+        },
+        {
+          "date": "2026-11-07",
+          "sessions": 867,
+          "completed": 608,
+          "average_score": 184.4
+        },
+        {
+          "date": "2026-11-08",
+          "sessions": 810,
+          "completed": 639,
+          "average_score": 189
+        },
+        {
+          "date": "2026-11-09",
+          "sessions": 718,
+          "completed": 468,
+          "average_score": 162
+        },
+        {
+          "date": "2026-11-10",
+          "sessions": 1068,
+          "completed": 612,
+          "average_score": 137.4
+        },
+        {
+          "date": "2026-11-11",
+          "sessions": 938,
+          "completed": 595,
+          "average_score": 146.2
+        },
+        {
+          "date": "2026-11-12",
+          "sessions": 1120,
+          "completed": 700,
+          "average_score": 144
+        },
+        {
+          "date": "2026-11-13",
+          "sessions": 861,
+          "completed": 489,
+          "average_score": 135.5
+        },
+        {
+          "date": "2026-11-14",
+          "sessions": 971,
+          "completed": 649,
+          "average_score": 153.8
+        },
+        {
+          "date": "2026-11-15",
+          "sessions": 1001,
+          "completed": 678,
+          "average_score": 172
+        },
+        {
+          "date": "2026-11-16",
+          "sessions": 814,
+          "completed": 614,
+          "average_score": 179.9
+        },
+        {
+          "date": "2026-11-17",
+          "sessions": 743,
+          "completed": 528,
+          "average_score": 168.1
+        },
+        {
+          "date": "2026-11-18",
+          "sessions": 794,
+          "completed": 539,
+          "average_score": 145
+        },
+        {
+          "date": "2026-11-19",
+          "sessions": 711,
+          "completed": 540,
+          "average_score": 162.8
+        },
+        {
+          "date": "2026-11-20",
+          "sessions": 759,
+          "completed": 581,
+          "average_score": 159.2
+        },
+        {
+          "date": "2026-11-21",
+          "sessions": 663,
+          "completed": 494,
+          "average_score": 160.1
+        },
+        {
+          "date": "2026-11-22",
+          "sessions": 950,
+          "completed": 715,
+          "average_score": 169.2
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 857,
+          "completed": 673,
+          "average_score": 182.5
+        },
+        {
+          "date": "2026-11-24",
+          "sessions": 916,
+          "completed": 675,
+          "average_score": 170.3
+        },
+        {
+          "date": "2026-11-25",
+          "sessions": 835,
+          "completed": 630,
+          "average_score": 172.6
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 794,
+          "completed": 631,
+          "average_score": 188.7
+        },
+        {
+          "date": "2026-11-27",
+          "sessions": 807,
+          "completed": 644,
+          "average_score": 187.7
+        },
+        {
+          "date": "2026-11-28",
+          "sessions": 909,
+          "completed": 732,
+          "average_score": 211.4
+        },
+        {
+          "date": "2026-11-29",
+          "sessions": 826,
+          "completed": 662,
+          "average_score": 189.1
+        },
+        {
+          "date": "2026-11-30",
+          "sessions": 917,
+          "completed": 670,
+          "average_score": 181.8
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "religion",
+          "attempts": 64470,
+          "accuracy_percent": 91,
+          "average_response_time_ms": 4334
+        },
+        {
+          "category": "nutrition",
+          "attempts": 35700,
+          "accuracy_percent": 85.3,
+          "average_response_time_ms": 4345
+        },
+        {
+          "category": "mythology-and-philosophy",
+          "attempts": 20730,
+          "accuracy_percent": 78.1,
+          "average_response_time_ms": 3987
+        },
+        {
+          "category": "language",
+          "attempts": 19780,
+          "accuracy_percent": 69.8,
+          "average_response_time_ms": 3850
+        },
+        {
+          "category": "other-sports",
+          "attempts": 18250,
+          "accuracy_percent": 82.8,
+          "average_response_time_ms": 4467
+        },
+        {
+          "category": "general-knowledge",
+          "attempts": 18110,
+          "accuracy_percent": 75,
+          "average_response_time_ms": 4115
+        },
+        {
+          "category": "entertainment",
+          "attempts": 17770,
+          "accuracy_percent": 77.5,
+          "average_response_time_ms": 4559
+        },
+        {
+          "category": "art-and-books",
+          "attempts": 16840,
+          "accuracy_percent": 72.7,
+          "average_response_time_ms": 3863
+        }
+      ],
+      "channels": [
+        "mobile",
+        "web"
+      ]
+    }
+  }
+}

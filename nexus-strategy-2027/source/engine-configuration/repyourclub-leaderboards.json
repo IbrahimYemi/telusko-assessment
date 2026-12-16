@@ -1,0 +1,129 @@
+{
+  "app": {
+    "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+    "name": "RepYourClub",
+    "slug": "repyourclub",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/leaderboards",
+  "extracted_at": "2026-12-15T13:03:31.513322+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16a06-9bbe-70a0-a86c-59ca2fa29f1b",
+        "app_id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+        "app": {
+          "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+          "name": "RepYourClub",
+          "slug": "repyourclub",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "Rep Your Club Weekly",
+        "scope": "global",
+        "audience_rules": {
+          "countries": [],
+          "telco_providers": []
+        },
+        "entry_rules": {
+          "age_gt": null,
+          "age_lt": null,
+          "gender": null,
+          "registration_days_gt": null,
+          "registration_days_lt": null,
+          "progression_level_ids": null
+        },
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative",
+          "accepts_collectibles": true
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-10-18T00:00",
+          "recurrence": "continuous",
+          "winner_count": 10,
+          "duration_seconds": 604800
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 10,
+        "is_active": true,
+        "can_permanently_delete": false,
+        "created_at": "2026-10-23T18:29:40.000000Z",
+        "updated_at": "2026-11-17T11:43:05.000000Z"
+      },
+      {
+        "id": "01a1e952-b6e5-7328-9b70-a2aa3b4acc4d",
+        "app_id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+        "app": {
+          "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+          "name": "RepYourClub",
+          "slug": "repyourclub",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": "01a1e945-9ffa-70f1-9d76-788ad04e73ad",
+        "experience": {
+          "id": "01a1e945-9ffa-70f1-9d76-788ad04e73ad",
+          "name": "Star of the week",
+          "slug": "star-of-the-week",
+          "type": "quiz",
+          "is_active": true
+        },
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": "01a16a06-9bbe-70a0-a86c-59ca2fa29f1b",
+        "name": "Star of the week",
+        "scope": "experience",
+        "audience_rules": {
+          "countries": [],
+          "telco_providers": []
+        },
+        "entry_rules": {
+          "age_gt": null,
+          "age_lt": null,
+          "gender": null,
+          "registration_days_gt": null,
+          "registration_days_lt": null,
+          "progression_level_ids": null
+        },
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative",
+          "accepts_collectibles": false
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-11-17T00:00",
+          "recurrence": "continuous",
+          "winner_count": 1,
+          "duration_seconds": 86400
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 10,
+        "is_active": true,
+        "can_permanently_delete": false,
+        "created_at": "2026-11-17T11:44:34.000000Z",
+        "updated_at": "2026-11-17T11:45:16.000000Z"
+      }
+    ]
+  }
+}

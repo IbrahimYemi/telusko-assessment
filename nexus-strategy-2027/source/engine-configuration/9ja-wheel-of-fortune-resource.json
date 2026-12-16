@@ -1,0 +1,48 @@
+{
+  "app": {
+    "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+    "name": "9ja Wheel of Fortune",
+    "slug": "9ja-wheel-of-fortune",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/resource",
+  "extracted_at": "2026-12-15T13:02:16.996609+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "id": "01a16449-3b9e-7144-ae0e-8d31d0f881f7",
+      "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+      "app": {
+        "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "name": "9ja Wheel of Fortune",
+        "slug": "9ja-wheel-of-fortune",
+        "platform_type": "web",
+        "is_active": true
+      },
+      "tenant_resource_id": "01a0a623-4a4f-7144-8c80-a3a92adff05e",
+      "tenant_resource": {
+        "id": "01a0a623-4a4f-7144-8c80-a3a92adff05e",
+        "is_active": true
+      },
+      "resource_definition": {
+        "id": "01a0a5f1-03eb-72db-9b9a-0fe761956602",
+        "name": "Lives",
+        "slug": "lives",
+        "type": "consumable",
+        "is_active": true
+      },
+      "player_starting_balance": 7,
+      "grants_starting_balance_to_guests": false,
+      "gameplay_config": [],
+      "price_minor": 5000,
+      "price_currency": "NGN",
+      "is_purchasable": true,
+      "created_at": "2026-10-22T15:44:43.000000Z",
+      "updated_at": "2026-10-22T15:44:43.000000Z"
+    }
+  }
+}

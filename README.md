@@ -30,6 +30,7 @@ Invalid entries display an error and return to the menu. EOF exits cleanly, incl
 ## Assignment material
 
 - [Candidate brief](docs/ASSIGNMENT.md): required behavior, acceptance scenarios, delivery, and time budget.
+- [Clues](docs/CLUES.md): task-by-task hints without a complete solution.
 - [Concept map](docs/CONCEPTS.md): what the starter demonstrates and what the learner must implement.
 - [Submission template](docs/SUBMISSION.md): reasoning, evidence, and AI disclosure.
 - [Grading criteria](docs/GRADING.md): scoring weights, pass conditions, and defense expectations.

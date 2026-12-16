@@ -1,0 +1,18 @@
+{
+  "app": {
+    "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+    "name": "Football Frenzy",
+    "slug": "football-frenzy",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/powerups",
+  "extracted_at": "2026-12-15T13:02:50.806367+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": []
+  }
+}

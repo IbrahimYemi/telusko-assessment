@@ -1,0 +1,53 @@
+{
+  "extracted_at": "2026-12-15T10:44:16.557267+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31",
+    "player_type": "regular"
+  },
+  "app": {
+    "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+    "name": "MindQuest",
+    "slug": "mindquest",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 0,
+        "unique_players_count": 0,
+        "completed_sessions": 0,
+        "active_sessions": 0,
+        "completion_rate_percent": 0,
+        "pass_rate_percent": 0,
+        "average_score": 0,
+        "total_questions": 0,
+        "accuracy_percent": 0,
+        "average_response_time_ms": 0,
+        "total_points": 0,
+        "powerups_used": 0,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 0,
+        "vas_sessions": 0,
+        "regular_sessions": 0,
+        "vas_players_count": 0,
+        "regular_players_count": 0,
+        "unique_ip_addresses_count": 0,
+        "shared_ip_addresses_count": 0
+      },
+      "status_distribution": [],
+      "activity_trend": [],
+      "category_performance": [],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

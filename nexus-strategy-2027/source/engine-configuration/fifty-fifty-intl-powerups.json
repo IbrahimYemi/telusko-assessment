@@ -1,0 +1,55 @@
+{
+  "app": {
+    "id": "01a10bb7-266f-7081-a54d-9e25278a0182",
+    "name": "Fifity Fifity International",
+    "slug": "fifty-fifty-intl",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/powerups",
+  "extracted_at": "2026-12-15T13:02:40.306047+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a10bd5-3c5e-727c-9bd6-4651462c9903",
+        "app_id": "01a10bb7-266f-7081-a54d-9e25278a0182",
+        "app": {
+          "id": "01a10bb7-266f-7081-a54d-9e25278a0182",
+          "name": "Fifity Fifity International",
+          "slug": "fifty-fifty-intl",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a620-e3de-7255-8041-0a55e567c5fb",
+        "tenant_powerup": {
+          "id": "01a0a620-e3de-7255-8041-0a55e567c5fb",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-0400-72ee-bfb4-c1d8ab05a2e9",
+          "name": "Fifty-Fifty",
+          "slug": "fifty_fifty",
+          "effect_type": "question_modifier",
+          "default_config": {
+            "value": 2,
+            "action": "fifty_fifty"
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": true,
+        "price_minor": null,
+        "price_currency": null,
+        "is_purchasable": false,
+        "created_at": "2026-10-05T11:31:26.000000Z",
+        "updated_at": "2026-10-05T11:31:26.000000Z"
+      }
+    ]
+  }
+}

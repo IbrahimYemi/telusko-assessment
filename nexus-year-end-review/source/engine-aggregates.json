@@ -1,0 +1,2995 @@
+{
+  "extractedAt": "2026-12-06T21:17:50.127Z",
+  "from": "2026-10-01",
+  "to": "2026-11-30",
+  "apps": {
+    "2canplay": {
+      "name": "2CanPlay",
+      "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+      "novMobile": {
+        "summary": {
+          "total_sessions": 408,
+          "unique_players_count": 49,
+          "completed_sessions": 122,
+          "active_sessions": 0,
+          "completion_rate_percent": 29.9,
+          "pass_rate_percent": 33.3,
+          "average_score": 63.6,
+          "total_questions": 3660,
+          "accuracy_percent": 36.1,
+          "average_response_time_ms": 1875,
+          "total_points": 25930,
+          "powerups_used": 190,
+          "answer_mismatch_sessions": 0,
+          "answer_mismatch_players": 0,
+          "total_resource_spent": 436,
+          "vas_sessions": 66,
+          "regular_sessions": 342,
+          "vas_players_count": 9,
+          "regular_players_count": 40,
+          "unique_ip_addresses_count": 68,
+          "shared_ip_addresses_count": 2
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 42
+          },
+          {
+            "status": "completed",
+            "total": 122
+          },
+          {
+            "status": "failed",
+            "total": 244
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-17",
+            "sessions": 47,
+            "completed": 3,
+            "average_score": 28.5
+          },
+          {
+            "date": "2026-11-18",
+            "sessions": 49,
+            "completed": 6,
+            "average_score": 34.5
+          },
+          {
+            "date": "2026-11-19",
+            "sessions": 11,
+            "completed": 3,
+            "average_score": 45.5
+          },
+          {
+            "date": "2026-11-20",
+            "sessions": 25,
+            "completed": 5,
+            "average_score": 5.2
+          },
+          {
+            "date": "2026-11-21",
+            "sessions": 10,
+            "completed": 7,
+            "average_score": 0
+          },
+          {
+            "date": "2026-11-22",
+            "sessions": 20,
+            "completed": 5,
+            "average_score": 2
+          },
+          {
+            "date": "2026-11-23",
+            "sessions": 12,
+            "completed": 4,
+            "average_score": 21.7
+          },
+          {
+            "date": "2026-11-24",
+            "sessions": 38,
+            "completed": 6,
+            "average_score": 2.4
+          },
+          {
+            "date": "2026-11-25",
+            "sessions": 29,
+            "completed": 19,
+            "average_score": 180.3
+          },
+          {
+            "date": "2026-11-26",
+            "sessions": 33,
+            "completed": 11,
+            "average_score": 93.9
+          },
+          {
+            "date": "2026-11-27",
+            "sessions": 40,
+            "completed": 15,
+            "average_score": 102.3
+          },
+          {
+            "date": "2026-11-28",
+            "sessions": 4,
+            "completed": 0,
+            "average_score": 2.5
+          },
+          {
+            "date": "2026-11-29",
+            "sessions": 10,
+            "completed": 5,
+            "average_score": 156
+          },
+          {
+            "date": "2026-11-30",
+            "sessions": 80,
+            "completed": 33,
+            "average_score": 98.6
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "religion",
+            "attempts": 620,
+            "accuracy_percent": 54.5,
+            "average_response_time_ms": 2332
+          },
+          {
+            "category": "general-knowledge",
+            "attempts": 420,
+            "accuracy_percent": 48.8,
+            "average_response_time_ms": 2150
+          },
+          {
+            "category": "nutrition",
+            "attempts": 370,
+            "accuracy_percent": 52.2,
+            "average_response_time_ms": 2211
+          },
+          {
+            "category": "language",
+            "attempts": 310,
+            "accuracy_percent": 38.4,
+            "average_response_time_ms": 2310
+          },
+          {
+            "category": "history",
+            "attempts": 310,
+            "accuracy_percent": 30,
+            "average_response_time_ms": 1774
+          },
+          {
+            "category": "mythology-and-philosophy",
+            "attempts": 270,
+            "accuracy_percent": 21.1,
+            "average_response_time_ms": 1319
+          },
+          {
+            "category": "science-and-tech",
+            "attempts": 260,
+            "accuracy_percent": 30,
+            "average_response_time_ms": 1812
+          },
+          {
+            "category": "entertainment",
+            "attempts": 260,
+            "accuracy_percent": 21.2,
+            "average_response_time_ms": 1473
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "novDirectory": {
+        "summary": {
+          "period_days": 30,
+          "period_from": "2026-11-01",
+          "period_to": "2026-11-30",
+          "total_players": 357808,
+          "new_players": 170456,
+          "active_players": 45631,
+          "inactive_players": 312177,
+          "engaged_players": 56271,
+          "never_played_players": 301537,
+          "returning_players": 35091,
+          "vas_players": 263103,
+          "non_vas_players": 94706,
+          "total_sessions": 219715,
+          "average_sessions_per_player": 0.6,
+          "active_rate_percent": 12.8,
+          "engagement_rate_percent": 15.7,
+          "returning_rate_percent": 62.4,
+          "wallet_balances": [
+            {
+              "currency": "NGN",
+              "balance_minor": 27325700
+            }
+          ],
+          "registration_channels": [
+            {
+              "channel": "phone",
+              "players": 357809,
+              "share_percent": 100
+            }
+          ],
+          "sign_up_channels": [
+            {
+              "channel": "web",
+              "players": 357750,
+              "share_percent": 100
+            },
+            {
+              "channel": "mobile",
+              "players": 59,
+              "share_percent": 0
+            }
+          ],
+          "play_channels": [
+            {
+              "mix": "mobile_only",
+              "players": 33,
+              "share_percent": 0
+            },
+            {
+              "mix": "web_only",
+              "players": 45582,
+              "share_percent": 12.7
+            },
+            {
+              "mix": "both",
+              "players": 16,
+              "share_percent": 0
+            },
+            {
+              "mix": "other",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "none",
+              "players": 312178,
+              "share_percent": 87.2
+            }
+          ]
+        }
+      },
+      "novWeek1": {
+        "summary": {
+          "total_sessions": 52136,
+          "unique_players_count": 13366,
+          "completed_sessions": 4516,
+          "active_sessions": 0,
+          "completion_rate_percent": 8.7,
+          "pass_rate_percent": 9.6,
+          "average_score": 23.6,
+          "total_questions": 472410,
+          "accuracy_percent": 13.5,
+          "average_response_time_ms": 1674,
+          "total_points": 1232100,
+          "powerups_used": 8729,
+          "answer_mismatch_sessions": 0,
+          "answer_mismatch_players": 0,
+          "total_resource_spent": 52136,
+          "vas_sessions": 44785,
+          "regular_sessions": 7351,
+          "vas_players_count": 13012,
+          "regular_players_count": 354,
+          "unique_ip_addresses_count": 12661,
+          "shared_ip_addresses_count": 1311
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 4895
+          },
+          {
+            "status": "completed",
+            "total": 4516
+          },
+          {
+            "status": "failed",
+            "total": 42725
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-01",
+            "sessions": 3247,
+            "completed": 662,
+            "average_score": 52.4
+          },
+          {
+            "date": "2026-11-02",
+            "sessions": 3111,
+            "completed": 677,
+            "average_score": 55.7
+          },
+          {
+            "date": "2026-11-03",
+            "sessions": 6426,
+            "completed": 686,
+            "average_score": 28.7
+          },
+          {
+            "date": "2026-11-04",
+            "sessions": 11932,
+            "completed": 617,
+            "average_score": 14.9
+          },
+          {
+            "date": "2026-11-05",
+            "sessions": 5977,
+            "completed": 646,
+            "average_score": 28
+          },
+          {
+            "date": "2026-11-06",
+            "sessions": 12561,
+            "completed": 620,
+            "average_score": 14.3
+          },
+          {
+            "date": "2026-11-07",
+            "sessions": 8882,
+            "completed": 608,
+            "average_score": 20.2
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "religion",
+            "attempts": 48800,
+            "accuracy_percent": 28.6,
+            "average_response_time_ms": 2281
+          },
+          {
+            "category": "nutrition",
+            "attempts": 44210,
+            "accuracy_percent": 21.6,
+            "average_response_time_ms": 2008
+          },
+          {
+            "category": "language",
+            "attempts": 40900,
+            "accuracy_percent": 13.1,
+            "average_response_time_ms": 1722
+          },
+          {
+            "category": "general-knowledge",
+            "attempts": 39570,
+            "accuracy_percent": 12,
+            "average_response_time_ms": 1653
+          },
+          {
+            "category": "science-and-tech",
+            "attempts": 38570,
+            "accuracy_percent": 9.9,
+            "average_response_time_ms": 1572
+          },
+          {
+            "category": "art-and-books",
+            "attempts": 38220,
+            "accuracy_percent": 13.2,
+            "average_response_time_ms": 1653
+          },
+          {
+            "category": "entertainment",
+            "attempts": 37950,
+            "accuracy_percent": 11.7,
+            "average_response_time_ms": 1679
+          },
+          {
+            "category": "mythology-and-philosophy",
+            "attempts": 37920,
+            "accuracy_percent": 12.2,
+            "average_response_time_ms": 1599
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "novWeek2": {
+        "summary": {
+          "total_sessions": 42332,
+          "unique_players_count": 10988,
+          "completed_sessions": 4152,
+          "active_sessions": 0,
+          "completion_rate_percent": 9.8,
+          "pass_rate_percent": 10.8,
+          "average_score": 25.3,
+          "total_questions": 383500,
+          "accuracy_percent": 15.5,
+          "average_response_time_ms": 1806,
+          "total_points": 1071700,
+          "powerups_used": 4447,
+          "answer_mismatch_sessions": 8,
+          "answer_mismatch_players": 2,
+          "total_resource_spent": 42337,
+          "vas_sessions": 35846,
+          "regular_sessions": 6486,
+          "vas_players_count": 10847,
+          "regular_players_count": 141,
+          "unique_ip_addresses_count": 10599,
+          "shared_ip_addresses_count": 1026
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 3982
+          },
+          {
+            "status": "completed",
+            "total": 4152
+          },
+          {
+            "status": "failed",
+            "total": 34198
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-08",
+            "sessions": 6558,
+            "completed": 639,
+            "average_score": 25.7
+          },
+          {
+            "date": "2026-11-09",
+            "sessions": 6345,
+            "completed": 468,
+            "average_score": 20.5
+          },
+          {
+            "date": "2026-11-10",
+            "sessions": 6746,
+            "completed": 612,
+            "average_score": 23.8
+          },
+          {
+            "date": "2026-11-11",
+            "sessions": 6490,
+            "completed": 595,
+            "average_score": 23.2
+          },
+          {
+            "date": "2026-11-12",
+            "sessions": 5713,
+            "completed": 700,
+            "average_score": 30.4
+          },
+          {
+            "date": "2026-11-13",
+            "sessions": 5048,
+            "completed": 489,
+            "average_score": 25.3
+          },
+          {
+            "date": "2026-11-14",
+            "sessions": 5432,
+            "completed": 649,
+            "average_score": 29.6
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "religion",
+            "attempts": 43480,
+            "accuracy_percent": 37,
+            "average_response_time_ms": 2570
+          },
+          {
+            "category": "nutrition",
+            "attempts": 35720,
+            "accuracy_percent": 23.8,
+            "average_response_time_ms": 2144
+          },
+          {
+            "category": "language",
+            "attempts": 32270,
+            "accuracy_percent": 13.3,
+            "average_response_time_ms": 1782
+          },
+          {
+            "category": "general-knowledge",
+            "attempts": 32070,
+            "accuracy_percent": 12.4,
+            "average_response_time_ms": 1731
+          },
+          {
+            "category": "mythology-and-philosophy",
+            "attempts": 30960,
+            "accuracy_percent": 15.3,
+            "average_response_time_ms": 1764
+          },
+          {
+            "category": "entertainment",
+            "attempts": 30820,
+            "accuracy_percent": 14.7,
+            "average_response_time_ms": 1880
+          },
+          {
+            "category": "science-and-tech",
+            "attempts": 30530,
+            "accuracy_percent": 10.2,
+            "average_response_time_ms": 1607
+          },
+          {
+            "category": "other-sports",
+            "attempts": 30080,
+            "accuracy_percent": 11,
+            "average_response_time_ms": 1607
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "novWeek3": {
+        "summary": {
+          "total_sessions": 30330,
+          "unique_players_count": 7915,
+          "completed_sessions": 3987,
+          "active_sessions": 0,
+          "completion_rate_percent": 13.1,
+          "pass_rate_percent": 14.4,
+          "average_score": 32,
+          "total_questions": 276830,
+          "accuracy_percent": 18.6,
+          "average_response_time_ms": 1788,
+          "total_points": 970110,
+          "powerups_used": 4168,
+          "answer_mismatch_sessions": 609,
+          "answer_mismatch_players": 6,
+          "total_resource_spent": 30345,
+          "vas_sessions": 24845,
+          "regular_sessions": 5485,
+          "vas_players_count": 7769,
+          "regular_players_count": 146,
+          "unique_ip_addresses_count": 7797,
+          "shared_ip_addresses_count": 527
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 2647
+          },
+          {
+            "status": "completed",
+            "total": 3987
+          },
+          {
+            "status": "failed",
+            "total": 23696
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-15",
+            "sessions": 4947,
+            "completed": 681,
+            "average_score": 37
+          },
+          {
+            "date": "2026-11-16",
+            "sessions": 4807,
+            "completed": 615,
+            "average_score": 32.7
+          },
+          {
+            "date": "2026-11-17",
+            "sessions": 3722,
+            "completed": 528,
+            "average_score": 35.9
+          },
+          {
+            "date": "2026-11-18",
+            "sessions": 4485,
+            "completed": 539,
+            "average_score": 28.1
+          },
+          {
+            "date": "2026-11-19",
+            "sessions": 2964,
+            "completed": 540,
+            "average_score": 40.9
+          },
+          {
+            "date": "2026-11-20",
+            "sessions": 4120,
+            "completed": 582,
+            "average_score": 31.7
+          },
+          {
+            "date": "2026-11-21",
+            "sessions": 5285,
+            "completed": 502,
+            "average_score": 22.5
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "religion",
+            "attempts": 32590,
+            "accuracy_percent": 40,
+            "average_response_time_ms": 2546
+          },
+          {
+            "category": "nutrition",
+            "attempts": 25980,
+            "accuracy_percent": 24.9,
+            "average_response_time_ms": 2022
+          },
+          {
+            "category": "entertainment",
+            "attempts": 23010,
+            "accuracy_percent": 14.4,
+            "average_response_time_ms": 1726
+          },
+          {
+            "category": "general-knowledge",
+            "attempts": 22740,
+            "accuracy_percent": 16.7,
+            "average_response_time_ms": 1761
+          },
+          {
+            "category": "language",
+            "attempts": 22700,
+            "accuracy_percent": 15.6,
+            "average_response_time_ms": 1753
+          },
+          {
+            "category": "mythology-and-philosophy",
+            "attempts": 21850,
+            "accuracy_percent": 18.1,
+            "average_response_time_ms": 1743
+          },
+          {
+            "category": "current-affairs",
+            "attempts": 21850,
+            "accuracy_percent": 13.3,
+            "average_response_time_ms": 1538
+          },
+          {
+            "category": "other-sports",
+            "attempts": 21730,
+            "accuracy_percent": 16.2,
+            "average_response_time_ms": 1671
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "novWeek4": {
+        "summary": {
+          "total_sessions": 51367,
+          "unique_players_count": 13512,
+          "completed_sessions": 6049,
+          "active_sessions": 0,
+          "completion_rate_percent": 11.8,
+          "pass_rate_percent": 12.9,
+          "average_score": 30.2,
+          "total_questions": 467120,
+          "accuracy_percent": 16.6,
+          "average_response_time_ms": 1720,
+          "total_points": 1549550,
+          "powerups_used": 9574,
+          "answer_mismatch_sessions": 2010,
+          "answer_mismatch_players": 7,
+          "total_resource_spent": 51383,
+          "vas_sessions": 43556,
+          "regular_sessions": 7811,
+          "vas_players_count": 13304,
+          "regular_players_count": 208,
+          "unique_ip_addresses_count": 12813,
+          "shared_ip_addresses_count": 1201
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 4655
+          },
+          {
+            "status": "completed",
+            "total": 6049
+          },
+          {
+            "status": "failed",
+            "total": 40663
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-22",
+            "sessions": 6675,
+            "completed": 716,
+            "average_score": 26.2
+          },
+          {
+            "date": "2026-11-23",
+            "sessions": 5804,
+            "completed": 675,
+            "average_score": 29
+          },
+          {
+            "date": "2026-11-24",
+            "sessions": 6201,
+            "completed": 681,
+            "average_score": 27.3
+          },
+          {
+            "date": "2026-11-25",
+            "sessions": 6148,
+            "completed": 631,
+            "average_score": 25.8
+          },
+          {
+            "date": "2026-11-26",
+            "sessions": 4993,
+            "completed": 632,
+            "average_score": 32.3
+          },
+          {
+            "date": "2026-11-27",
+            "sessions": 5490,
+            "completed": 644,
+            "average_score": 29.8
+          },
+          {
+            "date": "2026-11-28",
+            "sessions": 3321,
+            "completed": 732,
+            "average_score": 60
+          },
+          {
+            "date": "2026-11-29",
+            "sessions": 4466,
+            "completed": 667,
+            "average_score": 37.8
+          },
+          {
+            "date": "2026-11-30",
+            "sessions": 8269,
+            "completed": 671,
+            "average_score": 22.4
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "religion",
+            "attempts": 53210,
+            "accuracy_percent": 39,
+            "average_response_time_ms": 2543
+          },
+          {
+            "category": "nutrition",
+            "attempts": 42520,
+            "accuracy_percent": 22.4,
+            "average_response_time_ms": 1950
+          },
+          {
+            "category": "other-sports",
+            "attempts": 39730,
+            "accuracy_percent": 17.5,
+            "average_response_time_ms": 1823
+          },
+          {
+            "category": "history",
+            "attempts": 39140,
+            "accuracy_percent": 16.8,
+            "average_response_time_ms": 1755
+          },
+          {
+            "category": "language",
+            "attempts": 38220,
+            "accuracy_percent": 12.1,
+            "average_response_time_ms": 1605
+          },
+          {
+            "category": "general-knowledge",
+            "attempts": 37860,
+            "accuracy_percent": 13.1,
+            "average_response_time_ms": 1601
+          },
+          {
+            "category": "mythology-and-philosophy",
+            "attempts": 37390,
+            "accuracy_percent": 14.8,
+            "average_response_time_ms": 1594
+          },
+          {
+            "category": "current-affairs",
+            "attempts": 36800,
+            "accuracy_percent": 10.2,
+            "average_response_time_ms": 1457
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "octAnalytics": {
+        "summary": {
+          "total_sessions": 10186,
+          "unique_players_count": 1873,
+          "completed_sessions": 2307,
+          "active_sessions": 0,
+          "completion_rate_percent": 22.6,
+          "pass_rate_percent": 24.2,
+          "average_score": 55.1,
+          "total_questions": 95220,
+          "accuracy_percent": 32.4,
+          "average_response_time_ms": 2618,
+          "total_points": 560900,
+          "powerups_used": 1533,
+          "answer_mismatch_sessions": 0,
+          "answer_mismatch_players": 0,
+          "total_resource_spent": 10186,
+          "vas_sessions": 6322,
+          "regular_sessions": 3864,
+          "vas_players_count": 1798,
+          "regular_players_count": 75,
+          "unique_ip_addresses_count": 2049,
+          "shared_ip_addresses_count": 68
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 664
+          },
+          {
+            "status": "completed",
+            "total": 2307
+          },
+          {
+            "status": "failed",
+            "total": 7215
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-10-26",
+            "sessions": 33,
+            "completed": 2,
+            "average_score": 21.8
+          },
+          {
+            "date": "2026-10-27",
+            "sessions": 2675,
+            "completed": 344,
+            "average_score": 34.8
+          },
+          {
+            "date": "2026-10-28",
+            "sessions": 2960,
+            "completed": 471,
+            "average_score": 39.1
+          },
+          {
+            "date": "2026-10-29",
+            "sessions": 1250,
+            "completed": 547,
+            "average_score": 100.1
+          },
+          {
+            "date": "2026-10-30",
+            "sessions": 1288,
+            "completed": 504,
+            "average_score": 91.8
+          },
+          {
+            "date": "2026-10-31",
+            "sessions": 1980,
+            "completed": 439,
+            "average_score": 54.5
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "religion",
+            "attempts": 11980,
+            "accuracy_percent": 55.2,
+            "average_response_time_ms": 3269
+          },
+          {
+            "category": "nutrition",
+            "attempts": 10710,
+            "accuracy_percent": 43.7,
+            "average_response_time_ms": 3065
+          },
+          {
+            "category": "general-knowledge",
+            "attempts": 9680,
+            "accuracy_percent": 40.8,
+            "average_response_time_ms": 3168
+          },
+          {
+            "category": "language",
+            "attempts": 8880,
+            "accuracy_percent": 35.7,
+            "average_response_time_ms": 2861
+          },
+          {
+            "category": "science-and-tech",
+            "attempts": 8160,
+            "accuracy_percent": 29.2,
+            "average_response_time_ms": 2775
+          },
+          {
+            "category": "mythology-and-philosophy",
+            "attempts": 8010,
+            "accuracy_percent": 28.9,
+            "average_response_time_ms": 2471
+          },
+          {
+            "category": "entertainment",
+            "attempts": 7090,
+            "accuracy_percent": 24.1,
+            "average_response_time_ms": 2441
+          },
+          {
+            "category": "art-and-books",
+            "attempts": 6620,
+            "accuracy_percent": 25.9,
+            "average_response_time_ms": 2276
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "novVasDirectory": {
+        "summary": {
+          "period_days": 30,
+          "period_from": "2026-11-01",
+          "period_to": "2026-11-30",
+          "total_players": 263115,
+          "new_players": 169065,
+          "active_players": 44870,
+          "inactive_players": 218245,
+          "engaged_players": 55334,
+          "never_played_players": 207781,
+          "returning_players": 34326,
+          "vas_players": 263115,
+          "non_vas_players": 0,
+          "total_sessions": 184215,
+          "average_sessions_per_player": 0.7,
+          "active_rate_percent": 17.1,
+          "engagement_rate_percent": 21,
+          "returning_rate_percent": 62,
+          "wallet_balances": [
+            {
+              "currency": "NGN",
+              "balance_minor": 0
+            }
+          ],
+          "registration_channels": [
+            {
+              "channel": "phone",
+              "players": 263115,
+              "share_percent": 100
+            }
+          ],
+          "sign_up_channels": [
+            {
+              "channel": "web",
+              "players": 263115,
+              "share_percent": 100
+            }
+          ],
+          "play_channels": [
+            {
+              "mix": "mobile_only",
+              "players": 2,
+              "share_percent": 0
+            },
+            {
+              "mix": "web_only",
+              "players": 44861,
+              "share_percent": 17
+            },
+            {
+              "mix": "both",
+              "players": 7,
+              "share_percent": 0
+            },
+            {
+              "mix": "other",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "none",
+              "players": 218245,
+              "share_percent": 82.9
+            }
+          ]
+        }
+      },
+      "novRegularDirectory": {
+        "summary": {
+          "period_days": 30,
+          "period_from": "2026-11-01",
+          "period_to": "2026-11-30",
+          "total_players": 94706,
+          "new_players": 1391,
+          "active_players": 761,
+          "inactive_players": 93945,
+          "engaged_players": 940,
+          "never_played_players": 93766,
+          "returning_players": 767,
+          "vas_players": 0,
+          "non_vas_players": 94706,
+          "total_sessions": 35532,
+          "average_sessions_per_player": 0.4,
+          "active_rate_percent": 0.8,
+          "engagement_rate_percent": 1,
+          "returning_rate_percent": 81.6,
+          "wallet_balances": [
+            {
+              "currency": "NGN",
+              "balance_minor": 27325700
+            }
+          ],
+          "registration_channels": [
+            {
+              "channel": "phone",
+              "players": 94706,
+              "share_percent": 100
+            }
+          ],
+          "sign_up_channels": [
+            {
+              "channel": "web",
+              "players": 94647,
+              "share_percent": 99.9
+            },
+            {
+              "channel": "mobile",
+              "players": 59,
+              "share_percent": 0.1
+            }
+          ],
+          "play_channels": [
+            {
+              "mix": "mobile_only",
+              "players": 31,
+              "share_percent": 0
+            },
+            {
+              "mix": "web_only",
+              "players": 721,
+              "share_percent": 0.8
+            },
+            {
+              "mix": "both",
+              "players": 9,
+              "share_percent": 0
+            },
+            {
+              "mix": "other",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "none",
+              "players": 93945,
+              "share_percent": 99.2
+            }
+          ]
+        }
+      },
+      "novFinance": {
+        "totals": [
+          {
+            "currency": "NGN",
+            "paid_in_minor": 258770000,
+            "rewards_credited_minor": 514800000,
+            "withdrawn_minor": 551800000,
+            "earnings_minor": 261165000,
+            "net_flow_minor": -293030000,
+            "channels": [
+              "mobile",
+              "web"
+            ]
+          }
+        ],
+        "apps": [
+          {
+            "app_id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+            "app": {
+              "name": "2CanPlay",
+              "slug": "2canplay"
+            },
+            "currency": "NGN",
+            "paid_in_minor": 258770000,
+            "rewards_credited_minor": 514800000,
+            "withdrawn_minor": 551800000,
+            "earnings_minor": 261165000,
+            "net_flow_minor": -293030000
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ],
+        "filters": {
+          "app_id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+          "from": "2026-11-01",
+          "to": "2026-11-30",
+          "channel": null,
+          "registered_from": null,
+          "registered_to": null
+        }
+      },
+      "octDirectory": {
+        "summary": {
+          "period_days": 31,
+          "period_from": "2026-10-01",
+          "period_to": "2026-10-31",
+          "total_players": 357821,
+          "new_players": 160146,
+          "active_players": 1873,
+          "inactive_players": 355948,
+          "engaged_players": 56275,
+          "never_played_players": 301546,
+          "returning_players": 35095,
+          "vas_players": 263115,
+          "non_vas_players": 94706,
+          "total_sessions": 219755,
+          "average_sessions_per_player": 0.6,
+          "active_rate_percent": 0.5,
+          "engagement_rate_percent": 15.7,
+          "returning_rate_percent": 62.4,
+          "wallet_balances": [
+            {
+              "currency": "NGN",
+              "balance_minor": 27325700
+            }
+          ],
+          "registration_channels": [
+            {
+              "channel": "phone",
+              "players": 357821,
+              "share_percent": 100
+            }
+          ],
+          "sign_up_channels": [
+            {
+              "channel": "web",
+              "players": 357762,
+              "share_percent": 100
+            },
+            {
+              "channel": "mobile",
+              "players": 59,
+              "share_percent": 0
+            }
+          ],
+          "play_channels": [
+            {
+              "mix": "mobile_only",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "web_only",
+              "players": 1873,
+              "share_percent": 0.5
+            },
+            {
+              "mix": "both",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "other",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "none",
+              "players": 355948,
+              "share_percent": 99.5
+            }
+          ]
+        }
+      },
+      "novRegularAnalytics": {
+        "summary": {
+          "total_sessions": 27133,
+          "unique_players_count": 761,
+          "completed_sessions": 18671,
+          "active_sessions": 0,
+          "completion_rate_percent": 68.8,
+          "pass_rate_percent": 69.7,
+          "average_score": 163.5,
+          "total_questions": 267860,
+          "accuracy_percent": 79.6,
+          "average_response_time_ms": 4111,
+          "total_points": 4435740,
+          "powerups_used": 21292,
+          "answer_mismatch_sessions": 2627,
+          "answer_mismatch_players": 8,
+          "total_resource_spent": 27161,
+          "vas_sessions": 0,
+          "regular_sessions": 27133,
+          "vas_players_count": 0,
+          "regular_players_count": 761,
+          "unique_ip_addresses_count": 1736,
+          "shared_ip_addresses_count": 226
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 347
+          },
+          {
+            "status": "completed",
+            "total": 18671
+          },
+          {
+            "status": "failed",
+            "total": 8115
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-01",
+            "sessions": 1028,
+            "completed": 662,
+            "average_score": 159.2
+          },
+          {
+            "date": "2026-11-02",
+            "sessions": 919,
+            "completed": 677,
+            "average_score": 181.8
+          },
+          {
+            "date": "2026-11-03",
+            "sessions": 1049,
+            "completed": 686,
+            "average_score": 162.1
+          },
+          {
+            "date": "2026-11-04",
+            "sessions": 1215,
+            "completed": 616,
+            "average_score": 125.7
+          },
+          {
+            "date": "2026-11-05",
+            "sessions": 1213,
+            "completed": 646,
+            "average_score": 128.2
+          },
+          {
+            "date": "2026-11-06",
+            "sessions": 1060,
+            "completed": 618,
+            "average_score": 142.9
+          },
+          {
+            "date": "2026-11-07",
+            "sessions": 867,
+            "completed": 608,
+            "average_score": 184.4
+          },
+          {
+            "date": "2026-11-08",
+            "sessions": 810,
+            "completed": 639,
+            "average_score": 189
+          },
+          {
+            "date": "2026-11-09",
+            "sessions": 718,
+            "completed": 468,
+            "average_score": 162
+          },
+          {
+            "date": "2026-11-10",
+            "sessions": 1068,
+            "completed": 612,
+            "average_score": 137.4
+          },
+          {
+            "date": "2026-11-11",
+            "sessions": 938,
+            "completed": 595,
+            "average_score": 146.2
+          },
+          {
+            "date": "2026-11-12",
+            "sessions": 1120,
+            "completed": 700,
+            "average_score": 144
+          },
+          {
+            "date": "2026-11-13",
+            "sessions": 861,
+            "completed": 489,
+            "average_score": 135.5
+          },
+          {
+            "date": "2026-11-14",
+            "sessions": 971,
+            "completed": 649,
+            "average_score": 153.8
+          },
+          {
+            "date": "2026-11-15",
+            "sessions": 1001,
+            "completed": 678,
+            "average_score": 172
+          },
+          {
+            "date": "2026-11-16",
+            "sessions": 814,
+            "completed": 614,
+            "average_score": 179.9
+          },
+          {
+            "date": "2026-11-17",
+            "sessions": 743,
+            "completed": 528,
+            "average_score": 168.1
+          },
+          {
+            "date": "2026-11-18",
+            "sessions": 794,
+            "completed": 539,
+            "average_score": 145
+          },
+          {
+            "date": "2026-11-19",
+            "sessions": 711,
+            "completed": 540,
+            "average_score": 162.8
+          },
+          {
+            "date": "2026-11-20",
+            "sessions": 759,
+            "completed": 581,
+            "average_score": 159.2
+          },
+          {
+            "date": "2026-11-21",
+            "sessions": 663,
+            "completed": 494,
+            "average_score": 160.1
+          },
+          {
+            "date": "2026-11-22",
+            "sessions": 950,
+            "completed": 715,
+            "average_score": 169.2
+          },
+          {
+            "date": "2026-11-23",
+            "sessions": 857,
+            "completed": 673,
+            "average_score": 182.5
+          },
+          {
+            "date": "2026-11-24",
+            "sessions": 916,
+            "completed": 675,
+            "average_score": 170.3
+          },
+          {
+            "date": "2026-11-25",
+            "sessions": 835,
+            "completed": 630,
+            "average_score": 172.6
+          },
+          {
+            "date": "2026-11-26",
+            "sessions": 794,
+            "completed": 631,
+            "average_score": 188.7
+          },
+          {
+            "date": "2026-11-27",
+            "sessions": 807,
+            "completed": 644,
+            "average_score": 187.7
+          },
+          {
+            "date": "2026-11-28",
+            "sessions": 909,
+            "completed": 732,
+            "average_score": 211.4
+          },
+          {
+            "date": "2026-11-29",
+            "sessions": 826,
+            "completed": 662,
+            "average_score": 189.1
+          },
+          {
+            "date": "2026-11-30",
+            "sessions": 917,
+            "completed": 670,
+            "average_score": 181.8
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "religion",
+            "attempts": 64470,
+            "accuracy_percent": 91,
+            "average_response_time_ms": 4334
+          },
+          {
+            "category": "nutrition",
+            "attempts": 35700,
+            "accuracy_percent": 85.3,
+            "average_response_time_ms": 4345
+          },
+          {
+            "category": "mythology-and-philosophy",
+            "attempts": 20730,
+            "accuracy_percent": 78.1,
+            "average_response_time_ms": 3987
+          },
+          {
+            "category": "language",
+            "attempts": 19780,
+            "accuracy_percent": 69.8,
+            "average_response_time_ms": 3850
+          },
+          {
+            "category": "other-sports",
+            "attempts": 18250,
+            "accuracy_percent": 82.8,
+            "average_response_time_ms": 4467
+          },
+          {
+            "category": "general-knowledge",
+            "attempts": 18110,
+            "accuracy_percent": 75,
+            "average_response_time_ms": 4115
+          },
+          {
+            "category": "entertainment",
+            "attempts": 17770,
+            "accuracy_percent": 77.5,
+            "average_response_time_ms": 4559
+          },
+          {
+            "category": "art-and-books",
+            "attempts": 16840,
+            "accuracy_percent": 72.7,
+            "average_response_time_ms": 3863
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "octMobile": {
+        "summary": {
+          "total_sessions": 0,
+          "unique_players_count": 0,
+          "completed_sessions": 0,
+          "active_sessions": 0,
+          "completion_rate_percent": 0,
+          "pass_rate_percent": 0,
+          "average_score": 0,
+          "total_questions": 0,
+          "accuracy_percent": 0,
+          "average_response_time_ms": 0,
+          "total_points": 0,
+          "powerups_used": 0,
+          "answer_mismatch_sessions": 0,
+          "answer_mismatch_players": 0,
+          "total_resource_spent": 0,
+          "vas_sessions": 0,
+          "regular_sessions": 0,
+          "vas_players_count": 0,
+          "regular_players_count": 0,
+          "unique_ip_addresses_count": 0,
+          "shared_ip_addresses_count": 0
+        },
+        "status_distribution": [],
+        "activity_trend": [],
+        "category_performance": [],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "novComputed": {
+        "total_sessions": 176165,
+        "completed_sessions": 18704,
+        "vas_sessions": 149032,
+        "regular_sessions": 27133,
+        "unique_players_count": 45631,
+        "vas_players_count": 44870,
+        "regular_players_count": 761,
+        "activity_trend": [
+          {
+            "date": "2026-11-01",
+            "sessions": 3247,
+            "completed": 662,
+            "average_score": 52.4
+          },
+          {
+            "date": "2026-11-02",
+            "sessions": 3111,
+            "completed": 677,
+            "average_score": 55.7
+          },
+          {
+            "date": "2026-11-03",
+            "sessions": 6426,
+            "completed": 686,
+            "average_score": 28.7
+          },
+          {
+            "date": "2026-11-04",
+            "sessions": 11932,
+            "completed": 617,
+            "average_score": 14.9
+          },
+          {
+            "date": "2026-11-05",
+            "sessions": 5977,
+            "completed": 646,
+            "average_score": 28
+          },
+          {
+            "date": "2026-11-06",
+            "sessions": 12561,
+            "completed": 620,
+            "average_score": 14.3
+          },
+          {
+            "date": "2026-11-07",
+            "sessions": 8882,
+            "completed": 608,
+            "average_score": 20.2
+          },
+          {
+            "date": "2026-11-08",
+            "sessions": 6558,
+            "completed": 639,
+            "average_score": 25.7
+          },
+          {
+            "date": "2026-11-09",
+            "sessions": 6345,
+            "completed": 468,
+            "average_score": 20.5
+          },
+          {
+            "date": "2026-11-10",
+            "sessions": 6746,
+            "completed": 612,
+            "average_score": 23.8
+          },
+          {
+            "date": "2026-11-11",
+            "sessions": 6490,
+            "completed": 595,
+            "average_score": 23.2
+          },
+          {
+            "date": "2026-11-12",
+            "sessions": 5713,
+            "completed": 700,
+            "average_score": 30.4
+          },
+          {
+            "date": "2026-11-13",
+            "sessions": 5048,
+            "completed": 489,
+            "average_score": 25.3
+          },
+          {
+            "date": "2026-11-14",
+            "sessions": 5432,
+            "completed": 649,
+            "average_score": 29.6
+          },
+          {
+            "date": "2026-11-15",
+            "sessions": 4947,
+            "completed": 681,
+            "average_score": 37
+          },
+          {
+            "date": "2026-11-16",
+            "sessions": 4807,
+            "completed": 615,
+            "average_score": 32.7
+          },
+          {
+            "date": "2026-11-17",
+            "sessions": 3722,
+            "completed": 528,
+            "average_score": 35.9
+          },
+          {
+            "date": "2026-11-18",
+            "sessions": 4485,
+            "completed": 539,
+            "average_score": 28.1
+          },
+          {
+            "date": "2026-11-19",
+            "sessions": 2964,
+            "completed": 540,
+            "average_score": 40.9
+          },
+          {
+            "date": "2026-11-20",
+            "sessions": 4120,
+            "completed": 582,
+            "average_score": 31.7
+          },
+          {
+            "date": "2026-11-21",
+            "sessions": 5285,
+            "completed": 502,
+            "average_score": 22.5
+          },
+          {
+            "date": "2026-11-22",
+            "sessions": 6675,
+            "completed": 716,
+            "average_score": 26.2
+          },
+          {
+            "date": "2026-11-23",
+            "sessions": 5804,
+            "completed": 675,
+            "average_score": 29
+          },
+          {
+            "date": "2026-11-24",
+            "sessions": 6201,
+            "completed": 681,
+            "average_score": 27.3
+          },
+          {
+            "date": "2026-11-25",
+            "sessions": 6148,
+            "completed": 631,
+            "average_score": 25.8
+          },
+          {
+            "date": "2026-11-26",
+            "sessions": 4993,
+            "completed": 632,
+            "average_score": 32.3
+          },
+          {
+            "date": "2026-11-27",
+            "sessions": 5490,
+            "completed": 644,
+            "average_score": 29.8
+          },
+          {
+            "date": "2026-11-28",
+            "sessions": 3321,
+            "completed": 732,
+            "average_score": 60
+          },
+          {
+            "date": "2026-11-29",
+            "sessions": 4466,
+            "completed": 667,
+            "average_score": 37.8
+          },
+          {
+            "date": "2026-11-30",
+            "sessions": 8269,
+            "completed": 671,
+            "average_score": 22.4
+          }
+        ],
+        "completion_rate_percent": 10.617318990718928
+      }
+    },
+    "fifty-fifty": {
+      "name": "Fifty-Fifty",
+      "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+      "novAnalytics": {
+        "summary": {
+          "total_sessions": 21473,
+          "unique_players_count": 8553,
+          "completed_sessions": 3474,
+          "active_sessions": 0,
+          "completion_rate_percent": 16.2,
+          "pass_rate_percent": 26.3,
+          "average_score": 17.6,
+          "total_questions": 218773,
+          "accuracy_percent": 18.1,
+          "average_response_time_ms": 1845,
+          "total_points": 377400,
+          "powerups_used": 3560,
+          "answer_mismatch_sessions": 488,
+          "answer_mismatch_players": 5,
+          "total_resource_spent": 44722,
+          "vas_sessions": 16895,
+          "regular_sessions": 4578,
+          "vas_players_count": 8467,
+          "regular_players_count": 86,
+          "unique_ip_addresses_count": 8334,
+          "shared_ip_addresses_count": 674
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 8274
+          },
+          {
+            "status": "completed",
+            "total": 3474
+          },
+          {
+            "status": "failed",
+            "total": 9725
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-01",
+            "sessions": 474,
+            "completed": 29,
+            "average_score": 8.4
+          },
+          {
+            "date": "2026-11-02",
+            "sessions": 436,
+            "completed": 77,
+            "average_score": 18.9
+          },
+          {
+            "date": "2026-11-03",
+            "sessions": 563,
+            "completed": 58,
+            "average_score": 13
+          },
+          {
+            "date": "2026-11-04",
+            "sessions": 1478,
+            "completed": 55,
+            "average_score": 6.6
+          },
+          {
+            "date": "2026-11-05",
+            "sessions": 1580,
+            "completed": 106,
+            "average_score": 8.6
+          },
+          {
+            "date": "2026-11-06",
+            "sessions": 1198,
+            "completed": 174,
+            "average_score": 16.4
+          },
+          {
+            "date": "2026-11-07",
+            "sessions": 1056,
+            "completed": 186,
+            "average_score": 18.9
+          },
+          {
+            "date": "2026-11-08",
+            "sessions": 754,
+            "completed": 57,
+            "average_score": 9.5
+          },
+          {
+            "date": "2026-11-09",
+            "sessions": 978,
+            "completed": 79,
+            "average_score": 10.3
+          },
+          {
+            "date": "2026-11-10",
+            "sessions": 1042,
+            "completed": 83,
+            "average_score": 9.8
+          },
+          {
+            "date": "2026-11-11",
+            "sessions": 916,
+            "completed": 66,
+            "average_score": 9.5
+          },
+          {
+            "date": "2026-11-12",
+            "sessions": 971,
+            "completed": 80,
+            "average_score": 10
+          },
+          {
+            "date": "2026-11-13",
+            "sessions": 778,
+            "completed": 143,
+            "average_score": 19.6
+          },
+          {
+            "date": "2026-11-14",
+            "sessions": 808,
+            "completed": 181,
+            "average_score": 24.2
+          },
+          {
+            "date": "2026-11-15",
+            "sessions": 711,
+            "completed": 33,
+            "average_score": 7.3
+          },
+          {
+            "date": "2026-11-16",
+            "sessions": 766,
+            "completed": 186,
+            "average_score": 25.5
+          },
+          {
+            "date": "2026-11-17",
+            "sessions": 600,
+            "completed": 112,
+            "average_score": 20.5
+          },
+          {
+            "date": "2026-11-18",
+            "sessions": 779,
+            "completed": 252,
+            "average_score": 33.4
+          },
+          {
+            "date": "2026-11-19",
+            "sessions": 563,
+            "completed": 212,
+            "average_score": 36.7
+          },
+          {
+            "date": "2026-11-20",
+            "sessions": 530,
+            "completed": 147,
+            "average_score": 27.4
+          },
+          {
+            "date": "2026-11-21",
+            "sessions": 491,
+            "completed": 68,
+            "average_score": 14.6
+          },
+          {
+            "date": "2026-11-22",
+            "sessions": 560,
+            "completed": 64,
+            "average_score": 11.9
+          },
+          {
+            "date": "2026-11-23",
+            "sessions": 402,
+            "completed": 106,
+            "average_score": 25.7
+          },
+          {
+            "date": "2026-11-24",
+            "sessions": 521,
+            "completed": 109,
+            "average_score": 20.8
+          },
+          {
+            "date": "2026-11-25",
+            "sessions": 655,
+            "completed": 144,
+            "average_score": 22.7
+          },
+          {
+            "date": "2026-11-26",
+            "sessions": 651,
+            "completed": 244,
+            "average_score": 37.2
+          },
+          {
+            "date": "2026-11-27",
+            "sessions": 264,
+            "completed": 136,
+            "average_score": 51.1
+          },
+          {
+            "date": "2026-11-28",
+            "sessions": 178,
+            "completed": 102,
+            "average_score": 56.4
+          },
+          {
+            "date": "2026-11-29",
+            "sessions": 192,
+            "completed": 14,
+            "average_score": 8.8
+          },
+          {
+            "date": "2026-11-30",
+            "sessions": 578,
+            "completed": 171,
+            "average_score": 29
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "election",
+            "attempts": 67338,
+            "accuracy_percent": 2.8,
+            "average_response_time_ms": 625
+          },
+          {
+            "category": "north-central",
+            "attempts": 57999,
+            "accuracy_percent": 15.6,
+            "average_response_time_ms": 2481
+          },
+          {
+            "category": "africa",
+            "attempts": 43900,
+            "accuracy_percent": 1.2,
+            "average_response_time_ms": 504
+          },
+          {
+            "category": "south-west",
+            "attempts": 13029,
+            "accuracy_percent": 60.7,
+            "average_response_time_ms": 4601
+          },
+          {
+            "category": "north-west",
+            "attempts": 11177,
+            "accuracy_percent": 67.3,
+            "average_response_time_ms": 3580
+          },
+          {
+            "category": "north-east",
+            "attempts": 9836,
+            "accuracy_percent": 38.4,
+            "average_response_time_ms": 2775
+          },
+          {
+            "category": "south-east",
+            "attempts": 8805,
+            "accuracy_percent": 58.8,
+            "average_response_time_ms": 4158
+          },
+          {
+            "category": "south-south",
+            "attempts": 6689,
+            "accuracy_percent": 56.7,
+            "average_response_time_ms": 4732
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "novDirectory": {
+        "summary": {
+          "period_days": 30,
+          "period_from": "2026-11-01",
+          "period_to": "2026-11-30",
+          "total_players": 275282,
+          "new_players": 131950,
+          "active_players": 8553,
+          "inactive_players": 266729,
+          "engaged_players": 12363,
+          "never_played_players": 262919,
+          "returning_players": 8148,
+          "vas_players": 266417,
+          "non_vas_players": 8865,
+          "total_sessions": 34395,
+          "average_sessions_per_player": 0.1,
+          "active_rate_percent": 3.1,
+          "engagement_rate_percent": 4.5,
+          "returning_rate_percent": 65.9,
+          "wallet_balances": [
+            {
+              "currency": "NGN",
+              "balance_minor": 1371000
+            }
+          ],
+          "registration_channels": [
+            {
+              "channel": "phone",
+              "players": 275282,
+              "share_percent": 100
+            }
+          ],
+          "sign_up_channels": [
+            {
+              "channel": "web",
+              "players": 275277,
+              "share_percent": 100
+            },
+            {
+              "channel": "mobile",
+              "players": 5,
+              "share_percent": 0
+            }
+          ],
+          "play_channels": [
+            {
+              "mix": "mobile_only",
+              "players": 5,
+              "share_percent": 0
+            },
+            {
+              "mix": "web_only",
+              "players": 8548,
+              "share_percent": 3.1
+            },
+            {
+              "mix": "both",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "other",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "none",
+              "players": 266729,
+              "share_percent": 96.9
+            }
+          ]
+        }
+      },
+      "octAnalytics": {
+        "summary": {
+          "total_sessions": 10046,
+          "unique_players_count": 3236,
+          "completed_sessions": 2547,
+          "active_sessions": 0,
+          "completion_rate_percent": 25.4,
+          "pass_rate_percent": 34.8,
+          "average_score": 27.9,
+          "total_questions": 90905,
+          "accuracy_percent": 31.1,
+          "average_response_time_ms": 3355,
+          "total_points": 280219,
+          "powerups_used": 2814,
+          "answer_mismatch_sessions": 0,
+          "answer_mismatch_players": 0,
+          "total_resource_spent": 25841,
+          "vas_sessions": 5899,
+          "regular_sessions": 4147,
+          "vas_players_count": 2935,
+          "regular_players_count": 301,
+          "unique_ip_addresses_count": 799,
+          "shared_ip_addresses_count": 26
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 2737
+          },
+          {
+            "status": "completed",
+            "total": 2547
+          },
+          {
+            "status": "failed",
+            "total": 4762
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-10-01",
+            "sessions": 271,
+            "completed": 33,
+            "average_score": 16.7
+          },
+          {
+            "date": "2026-10-02",
+            "sessions": 137,
+            "completed": 3,
+            "average_score": 7.6
+          },
+          {
+            "date": "2026-10-03",
+            "sessions": 394,
+            "completed": 97,
+            "average_score": 28.8
+          },
+          {
+            "date": "2026-10-04",
+            "sessions": 226,
+            "completed": 4,
+            "average_score": 7
+          },
+          {
+            "date": "2026-10-05",
+            "sessions": 230,
+            "completed": 23,
+            "average_score": 18.7
+          },
+          {
+            "date": "2026-10-06",
+            "sessions": 177,
+            "completed": 22,
+            "average_score": 20.5
+          },
+          {
+            "date": "2026-10-07",
+            "sessions": 197,
+            "completed": 26,
+            "average_score": 18.6
+          },
+          {
+            "date": "2026-10-08",
+            "sessions": 201,
+            "completed": 28,
+            "average_score": 21
+          },
+          {
+            "date": "2026-10-09",
+            "sessions": 251,
+            "completed": 44,
+            "average_score": 23.1
+          },
+          {
+            "date": "2026-10-10",
+            "sessions": 681,
+            "completed": 339,
+            "average_score": 52.9
+          },
+          {
+            "date": "2026-10-11",
+            "sessions": 156,
+            "completed": 5,
+            "average_score": 6.2
+          },
+          {
+            "date": "2026-10-12",
+            "sessions": 339,
+            "completed": 6,
+            "average_score": 4.3
+          },
+          {
+            "date": "2026-10-13",
+            "sessions": 465,
+            "completed": 8,
+            "average_score": 5.3
+          },
+          {
+            "date": "2026-10-14",
+            "sessions": 422,
+            "completed": 41,
+            "average_score": 13.5
+          },
+          {
+            "date": "2026-10-15",
+            "sessions": 465,
+            "completed": 121,
+            "average_score": 27.8
+          },
+          {
+            "date": "2026-10-16",
+            "sessions": 374,
+            "completed": 80,
+            "average_score": 24
+          },
+          {
+            "date": "2026-10-17",
+            "sessions": 460,
+            "completed": 153,
+            "average_score": 35.3
+          },
+          {
+            "date": "2026-10-18",
+            "sessions": 178,
+            "completed": 0,
+            "average_score": 3.9
+          },
+          {
+            "date": "2026-10-19",
+            "sessions": 220,
+            "completed": 1,
+            "average_score": 3.3
+          },
+          {
+            "date": "2026-10-20",
+            "sessions": 389,
+            "completed": 6,
+            "average_score": 5.1
+          },
+          {
+            "date": "2026-10-21",
+            "sessions": 482,
+            "completed": 54,
+            "average_score": 13.7
+          },
+          {
+            "date": "2026-10-22",
+            "sessions": 637,
+            "completed": 274,
+            "average_score": 42.7
+          },
+          {
+            "date": "2026-10-23",
+            "sessions": 494,
+            "completed": 252,
+            "average_score": 51.2
+          },
+          {
+            "date": "2026-10-24",
+            "sessions": 530,
+            "completed": 311,
+            "average_score": 57.3
+          },
+          {
+            "date": "2026-10-25",
+            "sessions": 1,
+            "completed": 0,
+            "average_score": 30
+          },
+          {
+            "date": "2026-10-27",
+            "sessions": 117,
+            "completed": 5,
+            "average_score": 8.3
+          },
+          {
+            "date": "2026-10-28",
+            "sessions": 77,
+            "completed": 0,
+            "average_score": 3.9
+          },
+          {
+            "date": "2026-10-29",
+            "sessions": 134,
+            "completed": 52,
+            "average_score": 40.9
+          },
+          {
+            "date": "2026-10-30",
+            "sessions": 565,
+            "completed": 283,
+            "average_score": 50.1
+          },
+          {
+            "date": "2026-10-31",
+            "sessions": 776,
+            "completed": 276,
+            "average_score": 35.3
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "north-central",
+            "attempts": 23991,
+            "accuracy_percent": 13.9,
+            "average_response_time_ms": 2792
+          },
+          {
+            "category": "south-west",
+            "attempts": 23022,
+            "accuracy_percent": 66.9,
+            "average_response_time_ms": 5783
+          },
+          {
+            "category": "africa",
+            "attempts": 22648,
+            "accuracy_percent": 1.5,
+            "average_response_time_ms": 522
+          },
+          {
+            "category": "south-east",
+            "attempts": 5864,
+            "accuracy_percent": 44.7,
+            "average_response_time_ms": 4525
+          },
+          {
+            "category": "south-south",
+            "attempts": 5341,
+            "accuracy_percent": 46,
+            "average_response_time_ms": 4639
+          },
+          {
+            "category": "north-west",
+            "attempts": 5147,
+            "accuracy_percent": 53.2,
+            "average_response_time_ms": 4614
+          },
+          {
+            "category": "north-east",
+            "attempts": 4892,
+            "accuracy_percent": 28.2,
+            "average_response_time_ms": 3671
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "novMobile": {
+        "summary": {
+          "total_sessions": 31,
+          "unique_players_count": 5,
+          "completed_sessions": 1,
+          "active_sessions": 0,
+          "completion_rate_percent": 3.2,
+          "pass_rate_percent": 3.3,
+          "average_score": 6.7,
+          "total_questions": 821,
+          "accuracy_percent": 6.2,
+          "average_response_time_ms": 1379,
+          "total_points": 207,
+          "powerups_used": 5,
+          "answer_mismatch_sessions": 0,
+          "answer_mismatch_players": 0,
+          "total_resource_spent": 60,
+          "vas_sessions": 0,
+          "regular_sessions": 31,
+          "vas_players_count": 0,
+          "regular_players_count": 5,
+          "unique_ip_addresses_count": 13,
+          "shared_ip_addresses_count": 0
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 1
+          },
+          {
+            "status": "completed",
+            "total": 1
+          },
+          {
+            "status": "failed",
+            "total": 29
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-19",
+            "sessions": 9,
+            "completed": 0,
+            "average_score": 10.2
+          },
+          {
+            "date": "2026-11-20",
+            "sessions": 3,
+            "completed": 0,
+            "average_score": 6.3
+          },
+          {
+            "date": "2026-11-24",
+            "sessions": 2,
+            "completed": 0,
+            "average_score": 5
+          },
+          {
+            "date": "2026-11-25",
+            "sessions": 3,
+            "completed": 0,
+            "average_score": 4
+          },
+          {
+            "date": "2026-11-26",
+            "sessions": 12,
+            "completed": 1,
+            "average_score": 5.3
+          },
+          {
+            "date": "2026-11-27",
+            "sessions": 2,
+            "completed": 0,
+            "average_score": 5
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "election",
+            "attempts": 415,
+            "accuracy_percent": 7.2,
+            "average_response_time_ms": 1291
+          },
+          {
+            "category": "africa",
+            "attempts": 296,
+            "accuracy_percent": 3,
+            "average_response_time_ms": 786
+          },
+          {
+            "category": "south-west",
+            "attempts": 40,
+            "accuracy_percent": 22.5,
+            "average_response_time_ms": 4523
+          },
+          {
+            "category": "north-central",
+            "attempts": 30,
+            "accuracy_percent": 10,
+            "average_response_time_ms": 3361
+          },
+          {
+            "category": "north-east",
+            "attempts": 20,
+            "accuracy_percent": 0,
+            "average_response_time_ms": 1255
+          },
+          {
+            "category": "south-south",
+            "attempts": 10,
+            "accuracy_percent": 0,
+            "average_response_time_ms": 2821
+          },
+          {
+            "category": "north-west",
+            "attempts": 10,
+            "accuracy_percent": 0,
+            "average_response_time_ms": 2836
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      },
+      "novFinance": {
+        "totals": [
+          {
+            "currency": "NGN",
+            "paid_in_minor": 17980000,
+            "rewards_credited_minor": 36000000,
+            "withdrawn_minor": 37000000,
+            "earnings_minor": 18100000,
+            "net_flow_minor": -19020000,
+            "channels": [
+              "mobile",
+              "web"
+            ]
+          }
+        ],
+        "apps": [
+          {
+            "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+            "app": {
+              "name": "Fifty-Fifty",
+              "slug": "fifty-fifty"
+            },
+            "currency": "NGN",
+            "paid_in_minor": 17980000,
+            "rewards_credited_minor": 36000000,
+            "withdrawn_minor": 37000000,
+            "earnings_minor": 18100000,
+            "net_flow_minor": -19020000
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ],
+        "filters": {
+          "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+          "from": "2026-11-01",
+          "to": "2026-11-30",
+          "channel": null,
+          "registered_from": null,
+          "registered_to": null
+        }
+      },
+      "novRegularAnalytics": {
+        "summary": {
+          "total_sessions": 4578,
+          "unique_players_count": 86,
+          "completed_sessions": 3443,
+          "active_sessions": 0,
+          "completion_rate_percent": 75.2,
+          "pass_rate_percent": 83.8,
+          "average_score": 73.3,
+          "total_questions": 49125,
+          "accuracy_percent": 70.3,
+          "average_response_time_ms": 3730,
+          "total_points": 335753,
+          "powerups_used": 3434,
+          "answer_mismatch_sessions": 486,
+          "answer_mismatch_players": 4,
+          "total_resource_spent": 6811,
+          "vas_sessions": 0,
+          "regular_sessions": 4578,
+          "vas_players_count": 0,
+          "regular_players_count": 86,
+          "unique_ip_addresses_count": 382,
+          "shared_ip_addresses_count": 49
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 468
+          },
+          {
+            "status": "completed",
+            "total": 3443
+          },
+          {
+            "status": "failed",
+            "total": 667
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-01",
+            "sessions": 34,
+            "completed": 28,
+            "average_score": 81.2
+          },
+          {
+            "date": "2026-11-02",
+            "sessions": 97,
+            "completed": 77,
+            "average_score": 74.5
+          },
+          {
+            "date": "2026-11-03",
+            "sessions": 75,
+            "completed": 58,
+            "average_score": 75.7
+          },
+          {
+            "date": "2026-11-04",
+            "sessions": 79,
+            "completed": 54,
+            "average_score": 68
+          },
+          {
+            "date": "2026-11-05",
+            "sessions": 139,
+            "completed": 105,
+            "average_score": 70.7
+          },
+          {
+            "date": "2026-11-06",
+            "sessions": 209,
+            "completed": 173,
+            "average_score": 81.1
+          },
+          {
+            "date": "2026-11-07",
+            "sessions": 300,
+            "completed": 185,
+            "average_score": 60.7
+          },
+          {
+            "date": "2026-11-08",
+            "sessions": 61,
+            "completed": 56,
+            "average_score": 88.4
+          },
+          {
+            "date": "2026-11-09",
+            "sessions": 94,
+            "completed": 76,
+            "average_score": 80.9
+          },
+          {
+            "date": "2026-11-10",
+            "sessions": 98,
+            "completed": 81,
+            "average_score": 81.2
+          },
+          {
+            "date": "2026-11-11",
+            "sessions": 90,
+            "completed": 64,
+            "average_score": 69.3
+          },
+          {
+            "date": "2026-11-12",
+            "sessions": 101,
+            "completed": 79,
+            "average_score": 74.5
+          },
+          {
+            "date": "2026-11-13",
+            "sessions": 197,
+            "completed": 142,
+            "average_score": 69.6
+          },
+          {
+            "date": "2026-11-14",
+            "sessions": 220,
+            "completed": 181,
+            "average_score": 80.3
+          },
+          {
+            "date": "2026-11-15",
+            "sessions": 33,
+            "completed": 31,
+            "average_score": 89.1
+          },
+          {
+            "date": "2026-11-16",
+            "sessions": 214,
+            "completed": 184,
+            "average_score": 83.5
+          },
+          {
+            "date": "2026-11-17",
+            "sessions": 139,
+            "completed": 111,
+            "average_score": 78.5
+          },
+          {
+            "date": "2026-11-18",
+            "sessions": 352,
+            "completed": 252,
+            "average_score": 71.1
+          },
+          {
+            "date": "2026-11-19",
+            "sessions": 318,
+            "completed": 211,
+            "average_score": 63.9
+          },
+          {
+            "date": "2026-11-20",
+            "sessions": 202,
+            "completed": 147,
+            "average_score": 70.3
+          },
+          {
+            "date": "2026-11-21",
+            "sessions": 86,
+            "completed": 66,
+            "average_score": 76.4
+          },
+          {
+            "date": "2026-11-22",
+            "sessions": 99,
+            "completed": 63,
+            "average_score": 60.6
+          },
+          {
+            "date": "2026-11-23",
+            "sessions": 140,
+            "completed": 105,
+            "average_score": 72.4
+          },
+          {
+            "date": "2026-11-24",
+            "sessions": 143,
+            "completed": 107,
+            "average_score": 73
+          },
+          {
+            "date": "2026-11-25",
+            "sessions": 196,
+            "completed": 144,
+            "average_score": 72.4
+          },
+          {
+            "date": "2026-11-26",
+            "sessions": 299,
+            "completed": 243,
+            "average_score": 79.1
+          },
+          {
+            "date": "2026-11-27",
+            "sessions": 203,
+            "completed": 135,
+            "average_score": 66.3
+          },
+          {
+            "date": "2026-11-28",
+            "sessions": 128,
+            "completed": 102,
+            "average_score": 78.1
+          },
+          {
+            "date": "2026-11-29",
+            "sessions": 26,
+            "completed": 14,
+            "average_score": 56.1
+          },
+          {
+            "date": "2026-11-30",
+            "sessions": 206,
+            "completed": 169,
+            "average_score": 80
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "election",
+            "attempts": 10745,
+            "accuracy_percent": 10.4,
+            "average_response_time_ms": 1101
+          },
+          {
+            "category": "south-west",
+            "attempts": 8559,
+            "accuracy_percent": 88.6,
+            "average_response_time_ms": 5675
+          },
+          {
+            "category": "north-west",
+            "attempts": 8117,
+            "accuracy_percent": 90.4,
+            "average_response_time_ms": 3963
+          },
+          {
+            "category": "north-central",
+            "attempts": 7489,
+            "accuracy_percent": 85.1,
+            "average_response_time_ms": 3421
+          },
+          {
+            "category": "south-east",
+            "attempts": 5345,
+            "accuracy_percent": 92.6,
+            "average_response_time_ms": 5054
+          },
+          {
+            "category": "south-south",
+            "attempts": 4009,
+            "accuracy_percent": 91,
+            "average_response_time_ms": 6075
+          },
+          {
+            "category": "north-east",
+            "attempts": 3836,
+            "accuracy_percent": 89.3,
+            "average_response_time_ms": 3336
+          },
+          {
+            "category": "africa",
+            "attempts": 1025,
+            "accuracy_percent": 8.3,
+            "average_response_time_ms": 873
+          }
+        ],
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      }
+    },
+    "treasure-hunt": {
+      "name": "Treasure Hunt",
+      "id": "716fa5ff-af89-43d0-a58b-41e0c5b39eb0",
+      "novAnalytics": {
+        "summary": {
+          "total_sessions": 9,
+          "unique_players_count": 4,
+          "completed_sessions": 9,
+          "active_sessions": 0,
+          "completion_rate_percent": 100,
+          "pass_rate_percent": 100,
+          "average_score": 13.3,
+          "total_questions": 90,
+          "accuracy_percent": 13.3,
+          "average_response_time_ms": 2343,
+          "total_points": 120,
+          "powerups_used": 0,
+          "answer_mismatch_sessions": 0,
+          "answer_mismatch_players": 0,
+          "total_resource_spent": 0,
+          "vas_sessions": 0,
+          "regular_sessions": 9,
+          "vas_players_count": 0,
+          "regular_players_count": 4,
+          "unique_ip_addresses_count": 4,
+          "shared_ip_addresses_count": 0
+        },
+        "status_distribution": [
+          {
+            "status": "completed",
+            "total": 9
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-11-22",
+            "sessions": 2,
+            "completed": 2,
+            "average_score": 10
+          },
+          {
+            "date": "2026-11-23",
+            "sessions": 3,
+            "completed": 3,
+            "average_score": 13.3
+          },
+          {
+            "date": "2026-11-26",
+            "sessions": 1,
+            "completed": 1,
+            "average_score": 40
+          },
+          {
+            "date": "2026-11-30",
+            "sessions": 3,
+            "completed": 3,
+            "average_score": 6.7
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "general",
+            "attempts": 90,
+            "accuracy_percent": 13.3,
+            "average_response_time_ms": 2343
+          }
+        ],
+        "channels": [
+          "web"
+        ]
+      },
+      "novDirectory": {
+        "summary": {
+          "period_days": 30,
+          "period_from": "2026-11-01",
+          "period_to": "2026-11-30",
+          "total_players": 28,
+          "new_players": 6,
+          "active_players": 4,
+          "inactive_players": 24,
+          "engaged_players": 12,
+          "never_played_players": 16,
+          "returning_players": 9,
+          "vas_players": 13,
+          "non_vas_players": 15,
+          "total_sessions": 51,
+          "average_sessions_per_player": 1.8,
+          "active_rate_percent": 14.3,
+          "engagement_rate_percent": 42.9,
+          "returning_rate_percent": 75,
+          "wallet_balances": [
+            {
+              "currency": "NGN",
+              "balance_minor": 0
+            }
+          ],
+          "registration_channels": [
+            {
+              "channel": "phone",
+              "players": 28,
+              "share_percent": 100
+            }
+          ],
+          "sign_up_channels": [
+            {
+              "channel": "web",
+              "players": 28,
+              "share_percent": 100
+            }
+          ],
+          "play_channels": [
+            {
+              "mix": "mobile_only",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "web_only",
+              "players": 4,
+              "share_percent": 14.3
+            },
+            {
+              "mix": "both",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "other",
+              "players": 0,
+              "share_percent": 0
+            },
+            {
+              "mix": "none",
+              "players": 24,
+              "share_percent": 85.7
+            }
+          ]
+        }
+      },
+      "octAnalytics": {
+        "summary": {
+          "total_sessions": 31,
+          "unique_players_count": 7,
+          "completed_sessions": 28,
+          "active_sessions": 0,
+          "completion_rate_percent": 90.3,
+          "pass_rate_percent": 100,
+          "average_score": 9.7,
+          "total_questions": 280,
+          "accuracy_percent": 10.7,
+          "average_response_time_ms": 1611,
+          "total_points": 300,
+          "powerups_used": 0,
+          "answer_mismatch_sessions": 0,
+          "answer_mismatch_players": 0,
+          "total_resource_spent": 0,
+          "vas_sessions": 0,
+          "regular_sessions": 31,
+          "vas_players_count": 0,
+          "regular_players_count": 7,
+          "unique_ip_addresses_count": 7,
+          "shared_ip_addresses_count": 0
+        },
+        "status_distribution": [
+          {
+            "status": "abandoned",
+            "total": 3
+          },
+          {
+            "status": "completed",
+            "total": 28
+          }
+        ],
+        "activity_trend": [
+          {
+            "date": "2026-10-27",
+            "sessions": 2,
+            "completed": 2,
+            "average_score": 5
+          },
+          {
+            "date": "2026-10-28",
+            "sessions": 7,
+            "completed": 7,
+            "average_score": 8.6
+          },
+          {
+            "date": "2026-10-29",
+            "sessions": 22,
+            "completed": 19,
+            "average_score": 10.5
+          }
+        ],
+        "category_performance": [
+          {
+            "category": "general",
+            "attempts": 280,
+            "accuracy_percent": 10.7,
+            "average_response_time_ms": 1611
+          }
+        ],
+        "channels": [
+          "web"
+        ]
+      },
+      "novFinance": {
+        "totals": [],
+        "apps": [],
+        "channels": [
+          "web"
+        ],
+        "filters": {
+          "app_id": "716fa5ff-af89-43d0-a58b-41e0c5b39eb0",
+          "from": "2026-11-01",
+          "to": "2026-11-30",
+          "channel": null,
+          "registered_from": null,
+          "registered_to": null
+        }
+      }
+    }
+  }
+}

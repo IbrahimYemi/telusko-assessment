@@ -1,0 +1,201 @@
+{
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/powerups",
+  "extracted_at": "2026-12-15T13:02:04.448368+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16425-0567-731a-adfa-e2fb65817238",
+        "app_id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+        "app": {
+          "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+          "name": "2CanPlay",
+          "slug": "2canplay",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a621-559d-705c-b791-2c91620d9575",
+        "tenant_powerup": {
+          "id": "01a0a621-559d-705c-b791-2c91620d9575",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-03f5-7250-8b7e-98fabb0dce79",
+          "name": "Skip Question",
+          "slug": "skip_question",
+          "effect_type": "question_modifier",
+          "default_config": {
+            "action": "skip"
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 1,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": true,
+        "price_minor": 5000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-22T15:05:10.000000Z",
+        "updated_at": "2026-10-22T15:05:10.000000Z"
+      },
+      {
+        "id": "01a16425-6b7d-716a-8c4e-c9c9327e4476",
+        "app_id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+        "app": {
+          "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+          "name": "2CanPlay",
+          "slug": "2canplay",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a621-818e-71c5-ac78-0912e54f841c",
+        "tenant_powerup": {
+          "id": "01a0a621-818e-71c5-ac78-0912e54f841c",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-040c-726c-b3d1-65e2cfb85be5",
+          "name": "Time Freeze",
+          "slug": "time_freeze",
+          "effect_type": "time_modifier",
+          "default_config": {
+            "value": 15
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 1,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": true,
+        "price_minor": 5000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-22T15:05:36.000000Z",
+        "updated_at": "2026-10-22T15:05:36.000000Z"
+      },
+      {
+        "id": "01a168a5-70c3-7150-a5be-d8214aa85cbd",
+        "app_id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+        "app": {
+          "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+          "name": "2CanPlay",
+          "slug": "2canplay",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a168a5-70bf-7362-a735-484d8feb6cb3",
+        "tenant_powerup": {
+          "id": "01a168a5-70bf-7362-a735-484d8feb6cb3",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a168a5-70ba-71f7-8a18-5fbec0698020",
+          "name": "2CanPlay Standard Trivia Category Reroll",
+          "slug": "managed-category-reroll-01a168a570a470399a6afff9a34cc07b",
+          "effect_type": "navigation_reroll",
+          "default_config": {
+            "filter": "category"
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Category Reroll",
+          "purpose": "category_reroll",
+          "managed_by": "experience_navigation_reroll_purchase",
+          "experience_id": "01a168a5-70a4-7039-9a6a-fff9a34cc07b",
+          "immediate_consumption": true
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-23T12:03:55.000000Z",
+        "updated_at": "2026-10-23T12:03:55.000000Z"
+      },
+      {
+        "id": "01a16424-c589-721a-884f-7ce1c960976d",
+        "app_id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+        "app": {
+          "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+          "name": "2CanPlay",
+          "slug": "2canplay",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a620-e3de-7255-8041-0a55e567c5fb",
+        "tenant_powerup": {
+          "id": "01a0a620-e3de-7255-8041-0a55e567c5fb",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-0400-72ee-bfb4-c1d8ab05a2e9",
+          "name": "Fifty-Fifty",
+          "slug": "fifty_fifty",
+          "effect_type": "question_modifier",
+          "default_config": {
+            "value": 2,
+            "action": "fifty_fifty"
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 1,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": true,
+        "price_minor": 5000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-22T15:04:53.000000Z",
+        "updated_at": "2026-10-26T14:57:16.000000Z"
+      },
+      {
+        "id": "01a1689e-433c-72e3-ab9a-8c235368d01c",
+        "app_id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+        "app": {
+          "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+          "name": "2CanPlay",
+          "slug": "2canplay",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a0a620-b4b7-7251-8a89-e3af3325be20",
+        "tenant_powerup": {
+          "id": "01a0a620-b4b7-7251-8a89-e3af3325be20",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a0a5f1-0412-709c-97a3-020698bdeb46",
+          "name": "Double Points",
+          "slug": "double_points",
+          "effect_type": "score_modifier",
+          "default_config": {
+            "value": 2
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 1,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": [],
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-23T11:56:04.000000Z",
+        "updated_at": "2026-10-26T14:57:04.000000Z"
+      }
+    ]
+  }
+}

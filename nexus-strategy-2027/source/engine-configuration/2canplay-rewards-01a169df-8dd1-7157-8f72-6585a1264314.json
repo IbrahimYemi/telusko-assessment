@@ -1,0 +1,145 @@
+{
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "leaderboard": "2canplay AIRTEL daily",
+  "route": "/app/leaderboards/01a169df-8dd1-7157-8f72-6585a1264314/reward-rules",
+  "extracted_at": "2026-12-15T13:04:54.480896+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16e63-7731-73c1-9876-27eb7a86223b",
+        "leaderboard_id": "01a169df-8dd1-7157-8f72-6585a1264314",
+        "leaderboard": {
+          "id": "01a169df-8dd1-7157-8f72-6585a1264314",
+          "name": "2canplay AIRTEL daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 1,
+        "rank_to": 1,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:49:34.000000Z",
+        "updated_at": "2026-10-24T14:49:34.000000Z"
+      },
+      {
+        "id": "01a16e63-7731-73c1-9876-27eb7b5b3b29",
+        "leaderboard_id": "01a169df-8dd1-7157-8f72-6585a1264314",
+        "leaderboard": {
+          "id": "01a169df-8dd1-7157-8f72-6585a1264314",
+          "name": "2canplay AIRTEL daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 2,
+        "rank_to": 2,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:49:34.000000Z",
+        "updated_at": "2026-10-24T14:49:34.000000Z"
+      },
+      {
+        "id": "01a16e63-7731-73c1-9876-27eb7bbbe3ce",
+        "leaderboard_id": "01a169df-8dd1-7157-8f72-6585a1264314",
+        "leaderboard": {
+          "id": "01a169df-8dd1-7157-8f72-6585a1264314",
+          "name": "2canplay AIRTEL daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 3,
+        "rank_to": 3,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:49:34.000000Z",
+        "updated_at": "2026-10-24T14:49:34.000000Z"
+      },
+      {
+        "id": "01a16e63-7731-73c1-9876-27eb7cafcf32",
+        "leaderboard_id": "01a169df-8dd1-7157-8f72-6585a1264314",
+        "leaderboard": {
+          "id": "01a169df-8dd1-7157-8f72-6585a1264314",
+          "name": "2canplay AIRTEL daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 4,
+        "rank_to": 4,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:49:34.000000Z",
+        "updated_at": "2026-10-24T14:49:34.000000Z"
+      },
+      {
+        "id": "01a16e63-7731-73c1-9876-27eb7d08d6ef",
+        "leaderboard_id": "01a169df-8dd1-7157-8f72-6585a1264314",
+        "leaderboard": {
+          "id": "01a169df-8dd1-7157-8f72-6585a1264314",
+          "name": "2canplay AIRTEL daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 5,
+        "rank_to": 5,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:49:34.000000Z",
+        "updated_at": "2026-10-24T14:49:34.000000Z"
+      }
+    ]
+  }
+}

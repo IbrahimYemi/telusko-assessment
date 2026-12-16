@@ -1,0 +1,110 @@
+{
+  "app": {
+    "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+    "name": "Fifty-Fifty",
+    "slug": "fifty-fifty",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/leaderboards",
+  "extracted_at": "2026-12-15T13:02:45.727013+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a1081c-854d-7320-b2b0-4004bf0cee2e",
+        "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+        "app": {
+          "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+          "name": "Fifty-Fifty",
+          "slug": "fifty-fifty",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "GH Fifty fifty weekly leaderboard",
+        "scope": "global",
+        "audience_rules": {
+          "countries": [
+            "GH"
+          ]
+        },
+        "entry_rules": [],
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative"
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-10-04T00:00",
+          "recurrence": "continuous",
+          "winner_count": 10,
+          "duration_seconds": 604800
+        },
+        "settlement_mode": "manual",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 3,
+        "is_active": false,
+        "can_permanently_delete": true,
+        "created_at": "2026-10-04T18:10:49.000000Z",
+        "updated_at": "2026-10-23T06:48:32.000000Z"
+      },
+      {
+        "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+        "app": {
+          "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+          "name": "Fifty-Fifty",
+          "slug": "fifty-fifty",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "NG Fifty fifty weekly leaderboard",
+        "scope": "global",
+        "audience_rules": {
+          "countries": [
+            "NG"
+          ],
+          "telco_providers": []
+        },
+        "entry_rules": [],
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative"
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-09-20T00:00",
+          "recurrence": "continuous",
+          "winner_count": 10,
+          "duration_seconds": 604800
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 3,
+        "is_active": true,
+        "can_permanently_delete": false,
+        "created_at": "2026-09-24T18:11:54.000000Z",
+        "updated_at": "2026-10-20T15:08:44.000000Z"
+      }
+    ]
+  }
+}

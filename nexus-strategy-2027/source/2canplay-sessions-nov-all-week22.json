@@ -1,0 +1,170 @@
+{
+  "extracted_at": "2026-12-15T10:50:09.832425+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-22",
+    "to": "2026-11-30"
+  },
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 51367,
+        "unique_players_count": 13512,
+        "completed_sessions": 6049,
+        "active_sessions": 0,
+        "completion_rate_percent": 11.8,
+        "pass_rate_percent": 12.9,
+        "average_score": 30.2,
+        "total_questions": 467120,
+        "accuracy_percent": 16.6,
+        "average_response_time_ms": 1720,
+        "total_points": 1549550,
+        "powerups_used": 9574,
+        "answer_mismatch_sessions": 2010,
+        "answer_mismatch_players": 7,
+        "total_resource_spent": 51383,
+        "vas_sessions": 43556,
+        "regular_sessions": 7811,
+        "vas_players_count": 13304,
+        "regular_players_count": 208,
+        "unique_ip_addresses_count": 12813,
+        "shared_ip_addresses_count": 1201
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 4655
+        },
+        {
+          "status": "completed",
+          "total": 6049
+        },
+        {
+          "status": "failed",
+          "total": 40663
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-11-22",
+          "sessions": 6675,
+          "completed": 716,
+          "average_score": 26.2
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 5804,
+          "completed": 675,
+          "average_score": 29
+        },
+        {
+          "date": "2026-11-24",
+          "sessions": 6201,
+          "completed": 681,
+          "average_score": 27.3
+        },
+        {
+          "date": "2026-11-25",
+          "sessions": 6148,
+          "completed": 631,
+          "average_score": 25.8
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 4993,
+          "completed": 632,
+          "average_score": 32.3
+        },
+        {
+          "date": "2026-11-27",
+          "sessions": 5490,
+          "completed": 644,
+          "average_score": 29.8
+        },
+        {
+          "date": "2026-11-28",
+          "sessions": 3321,
+          "completed": 732,
+          "average_score": 60
+        },
+        {
+          "date": "2026-11-29",
+          "sessions": 4466,
+          "completed": 667,
+          "average_score": 37.8
+        },
+        {
+          "date": "2026-11-30",
+          "sessions": 8269,
+          "completed": 671,
+          "average_score": 22.4
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "religion",
+          "attempts": 53210,
+          "accuracy_percent": 39,
+          "average_response_time_ms": 2543
+        },
+        {
+          "category": "nutrition",
+          "attempts": 42520,
+          "accuracy_percent": 22.4,
+          "average_response_time_ms": 1950
+        },
+        {
+          "category": "other-sports",
+          "attempts": 39730,
+          "accuracy_percent": 17.5,
+          "average_response_time_ms": 1823
+        },
+        {
+          "category": "history",
+          "attempts": 39140,
+          "accuracy_percent": 16.8,
+          "average_response_time_ms": 1755
+        },
+        {
+          "category": "language",
+          "attempts": 38220,
+          "accuracy_percent": 12.1,
+          "average_response_time_ms": 1605
+        },
+        {
+          "category": "general-knowledge",
+          "attempts": 37860,
+          "accuracy_percent": 13.1,
+          "average_response_time_ms": 1601
+        },
+        {
+          "category": "mythology-and-philosophy",
+          "attempts": 37390,
+          "accuracy_percent": 14.8,
+          "average_response_time_ms": 1594
+        },
+        {
+          "category": "current-affairs",
+          "attempts": 36800,
+          "accuracy_percent": 10.2,
+          "average_response_time_ms": 1457
+        }
+      ],
+      "channels": [
+        "mobile",
+        "web"
+      ]
+    }
+  }
+}

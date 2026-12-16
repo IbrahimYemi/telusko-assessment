@@ -1,0 +1,182 @@
+[
+  {
+    "name": "2CanPlay Web",
+    "months": [
+      220100.0,
+      176300.0,
+      157550.0,
+      208800.0,
+      221600.0,
+      547850.0,
+      774310.0,
+      671586.0,
+      859350.0,
+      892546.0,
+      667086.0
+    ],
+    "jan_nov": 5397078.0,
+    "h1": 1532200.0,
+    "jul_nov": 3864878.0,
+    "monthly_pace_change_pct": 202.69244223991646
+  },
+  {
+    "name": "2CanPlay Mobile",
+    "months": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "jan_nov": 0,
+    "h1": 0,
+    "jul_nov": 0,
+    "monthly_pace_change_pct": null
+  },
+  {
+    "name": "SpinAndWin",
+    "months": [
+      142800.0,
+      125200.0,
+      132900.0,
+      185400.0,
+      129310.0,
+      134500.0,
+      199800.0,
+      144450.0,
+      216198.0,
+      257628.0,
+      293861.0
+    ],
+    "jan_nov": 1962047.0,
+    "h1": 850110.0,
+    "jul_nov": 1111937.0,
+    "monthly_pace_change_pct": 56.95902883156296
+  },
+  {
+    "name": "Football Mania Web",
+    "months": [
+      291900.0,
+      566000.0,
+      594600.0,
+      605000.0,
+      593200.0,
+      731150.0,
+      866900.0,
+      1290350.0,
+      1616300.0,
+      1696000.0,
+      1464773.0
+    ],
+    "jan_nov": 10316173.0,
+    "h1": 3381850.0,
+    "jul_nov": 6934323.0,
+    "monthly_pace_change_pct": 146.054307553558
+  },
+  {
+    "name": "Football Mania Mobile",
+    "months": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      136365.0,
+      286022.0,
+      525941.0
+    ],
+    "jan_nov": 948328.0,
+    "h1": 0,
+    "jul_nov": 948328.0,
+    "monthly_pace_change_pct": null
+  },
+  {
+    "name": "Wheel of Fortune",
+    "months": [
+      null,
+      null,
+      192000.0,
+      308850.0,
+      393250.0,
+      595120.0,
+      786950.0,
+      581900.0,
+      793850.0,
+      499350.0,
+      466755.0
+    ],
+    "jan_nov": 4618025.0,
+    "h1": 1489220.0,
+    "jul_nov": 3128805.0,
+    "monthly_pace_change_pct": 152.11627563422462
+  },
+  {
+    "name": "EduMillionaire",
+    "months": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      24500.0,
+      62400.0,
+      40500.0
+    ],
+    "jan_nov": 127400.0,
+    "h1": 0,
+    "jul_nov": 127400.0,
+    "monthly_pace_change_pct": null
+  },
+  {
+    "name": "Fifty Fifty",
+    "months": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      75699.0,
+      64899.0
+    ],
+    "jan_nov": 140598.0,
+    "h1": 0,
+    "jul_nov": 140598.0,
+    "monthly_pace_change_pct": null
+  },
+  {
+    "name": "Football Frenzy",
+    "months": [
+      20700.0,
+      29400.0,
+      32900.0,
+      33700.0,
+      17500.0,
+      20500.0,
+      33400.0,
+      45800.0,
+      37000.0,
+      42400.0,
+      44700.0
+    ],
+    "jan_nov": 358000.0,
+    "h1": 154700.0,
+    "jul_nov": 203300.0,
+    "monthly_pace_change_pct": 57.69877181641889
+  }
+]

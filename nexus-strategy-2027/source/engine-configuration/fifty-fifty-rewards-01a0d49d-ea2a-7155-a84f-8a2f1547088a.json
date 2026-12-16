@@ -1,0 +1,270 @@
+{
+  "app": {
+    "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+    "name": "Fifty-Fifty",
+    "slug": "fifty-fifty",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "leaderboard": "NG Fifty fifty weekly leaderboard",
+  "route": "/app/leaderboards/01a0d49d-ea2a-7155-a84f-8a2f1547088a/reward-rules",
+  "extracted_at": "2026-12-15T13:05:00.085610+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a10194-8516-719b-97bf-502b7e7af7fa",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 1,
+        "rank_to": 1,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:33.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      },
+      {
+        "id": "01a10194-ee2b-706c-9d01-408f7713881f",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 2,
+        "rank_to": 2,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:59.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      },
+      {
+        "id": "01a10194-ee2f-70a6-abb4-7b4aa7689eed",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 3,
+        "rank_to": 3,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:59.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      },
+      {
+        "id": "01a10194-ee33-708f-ae9f-e92095f61920",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 4,
+        "rank_to": 4,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:59.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      },
+      {
+        "id": "01a10194-ee37-73ec-b71e-d274f1e17912",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 5,
+        "rank_to": 5,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:59.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      },
+      {
+        "id": "01a10194-ee3b-71c2-b00b-2020b29680bc",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 6,
+        "rank_to": 6,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:59.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      },
+      {
+        "id": "01a10194-ee41-7140-8fce-9f3d13036694",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 7,
+        "rank_to": 7,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:59.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      },
+      {
+        "id": "01a10194-ee48-705f-90cb-ed58535ed705",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 8,
+        "rank_to": 8,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:59.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      },
+      {
+        "id": "01a10194-ee4b-73b3-b55b-c673f817b450",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 9,
+        "rank_to": 9,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:59.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      },
+      {
+        "id": "01a10194-ee4e-7326-a137-98be3c374c51",
+        "leaderboard_id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+        "leaderboard": {
+          "id": "01a0d49d-ea2a-7155-a84f-8a2f1547088a",
+          "name": "NG Fifty fifty weekly leaderboard",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+        "reward": {
+          "id": "01a10193-fc1a-73f5-8466-d5c6dc93e654",
+          "name": "Cash Payout Reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 10,
+        "rank_to": 10,
+        "minimum_score": 25000,
+        "quantity": 50,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-03T11:44:59.000000Z",
+        "updated_at": "2026-12-08T15:04:57.000000Z"
+      }
+    ]
+  }
+}

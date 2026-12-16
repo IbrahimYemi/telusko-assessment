@@ -1,0 +1,434 @@
+{
+  "extracted_at": "2026-12-15T13:05:32.084152+00:00",
+  "route": "/app/apps",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+        "name": "2CanPlay",
+        "slug": "2canplay",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": true,
+          "session": 1,
+          "point": 0,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": {
+          "experience_id": null,
+          "allowed_categories": [],
+          "play_window_minutes": 60,
+          "allowed_difficulties": [],
+          "invitation_ttl_minutes": 360,
+          "allowed_question_counts": [],
+          "max_open_duels_per_player": 5,
+          "allowed_time_limits_seconds": []
+        },
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "name": "9ja Wheel of Fortune",
+        "slug": "9ja-wheel-of-fortune",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": [],
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+        "name": "Cash Rush",
+        "slug": "cash-rush",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": true,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": [],
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "50c13570-9e74-4f5b-8e44-9424ff328637",
+        "name": "EduMillionaire",
+        "slug": "edumillionaire",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": [],
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "01a10bb7-266f-7081-a54d-9e25278a0182",
+        "name": "Fifity Fifity International",
+        "slug": "fifty-fifty-intl",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": {
+          "experience_id": "01a0f1fa-c508-73aa-b14e-9510b4533b74",
+          "allowed_categories": [
+            "middle-ghana",
+            "north-ghana",
+            "south-ghana"
+          ],
+          "play_window_minutes": 60,
+          "allowed_difficulties": [
+            1,
+            3,
+            5
+          ],
+          "invitation_ttl_minutes": 360,
+          "allowed_question_counts": [
+            13
+          ],
+          "max_open_duels_per_player": 5,
+          "allowed_time_limits_seconds": [
+            13
+          ]
+        },
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+        "name": "Fifty-Fifty",
+        "slug": "fifty-fifty",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": {
+          "experience_id": "01a0f1fa-c508-73aa-b14e-9510b4533b74",
+          "allowed_categories": [
+            "middle-ghana",
+            "north-ghana",
+            "south-ghana"
+          ],
+          "play_window_minutes": 60,
+          "allowed_difficulties": [
+            1,
+            3,
+            5
+          ],
+          "invitation_ttl_minutes": 360,
+          "allowed_question_counts": [
+            10
+          ],
+          "max_open_duels_per_player": 5,
+          "allowed_time_limits_seconds": [
+            10
+          ]
+        },
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+        "name": "Football Frenzy",
+        "slug": "football-frenzy",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": [],
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+        "name": "Football Mania",
+        "slug": "football-mania",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": true,
+          "session": 1,
+          "point": 0,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": {
+          "experience_id": "019fb7da-1a34-721f-b464-64ee8883124c",
+          "allowed_categories": [
+            "Football",
+            "General Knowledge",
+            "Pop Culture",
+            "bundesliga",
+            "champions-league",
+            "la-liga",
+            "ligue-1",
+            "premier-league",
+            "serie-a"
+          ],
+          "play_window_minutes": 60,
+          "allowed_difficulties": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "invitation_ttl_minutes": 360,
+          "allowed_question_counts": [
+            10
+          ],
+          "max_open_duels_per_player": 5,
+          "allowed_time_limits_seconds": [
+            12
+          ]
+        },
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+        "name": "MindQuest",
+        "slug": "mindquest",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": [],
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "name": "Naija-66-campaign",
+        "slug": "naija-66-campaign",
+        "is_active": false,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": {
+          "experience_id": "01a0a9bf-7e5b-7034-aa27-2b1c223960b6",
+          "allowed_categories": [
+            "independence"
+          ],
+          "play_window_minutes": 60,
+          "allowed_difficulties": [
+            1,
+            3,
+            5
+          ],
+          "invitation_ttl_minutes": 360,
+          "allowed_question_counts": [
+            10
+          ],
+          "max_open_duels_per_player": 5,
+          "allowed_time_limits_seconds": [
+            15
+          ]
+        },
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "01a0d883-30ba-732a-ac9b-548b550bb061",
+        "name": "Prod Test Environment",
+        "slug": "prod-test",
+        "is_active": false,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": {
+          "experience_id": "01a0d89b-22ff-72c7-babb-51a5f050527c",
+          "allowed_categories": [
+            "civics",
+            "culture",
+            "economy",
+            "food",
+            "general knowledge",
+            "geography",
+            "history",
+            "languages",
+            "literature",
+            "music",
+            "sports",
+            "tourism"
+          ],
+          "play_window_minutes": 60,
+          "allowed_difficulties": [
+            1,
+            3,
+            5
+          ],
+          "invitation_ttl_minutes": 360,
+          "allowed_question_counts": [
+            10
+          ],
+          "max_open_duels_per_player": 5,
+          "allowed_time_limits_seconds": [
+            15
+          ]
+        },
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+        "name": "RepYourClub",
+        "slug": "repyourclub",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": [],
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "fd41debf-2086-4dc8-975f-4e4fe228135b",
+        "name": "Spin n Win",
+        "slug": "spin-n-win",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": [],
+        "affiliation_config": {
+          "enabled": false
+        }
+      },
+      {
+        "id": "716fa5ff-af89-43d0-a58b-41e0c5b39eb0",
+        "name": "Treasure Hunt",
+        "slug": "treasure-hunt",
+        "is_active": true,
+        "streak_config": {
+          "is_enabled": false,
+          "session": 1,
+          "point": 1,
+          "recovery": {
+            "is_enabled": false,
+            "resource_cost_per_day": 1,
+            "maximum_days": 1
+          }
+        },
+        "allow_player_duels": false,
+        "duel_config": [],
+        "affiliation_config": {
+          "enabled": false
+        }
+      }
+    ]
+  }
+}

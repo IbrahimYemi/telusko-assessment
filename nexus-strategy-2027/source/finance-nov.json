@@ -1,0 +1,152 @@
+{
+  "success": true,
+  "status": 200,
+  "message": "Success",
+  "data": {
+    "totals": [
+      {
+        "currency": "NGN",
+        "paid_in_minor": 715524000,
+        "rewards_credited_minor": 1502800000,
+        "withdrawn_minor": 1554250000,
+        "earnings_minor": 724070000,
+        "net_flow_minor": -838726000,
+        "channels": [
+          "mobile",
+          "web"
+        ]
+      }
+    ],
+    "apps": [
+      {
+        "app_id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+        "app": {
+          "name": "2CanPlay",
+          "slug": "2canplay"
+        },
+        "currency": "NGN",
+        "paid_in_minor": 258770000,
+        "rewards_credited_minor": 514800000,
+        "withdrawn_minor": 551800000,
+        "earnings_minor": 261165000,
+        "net_flow_minor": -293030000
+      },
+      {
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune"
+        },
+        "currency": "NGN",
+        "paid_in_minor": 10259100,
+        "rewards_credited_minor": 37000000,
+        "withdrawn_minor": 37000000,
+        "earnings_minor": 9950000,
+        "net_flow_minor": -26740900
+      },
+      {
+        "app_id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+        "app": {
+          "name": "Cash Rush",
+          "slug": "cash-rush"
+        },
+        "currency": "NGN",
+        "paid_in_minor": 480000,
+        "rewards_credited_minor": 3000000,
+        "withdrawn_minor": 3000000,
+        "earnings_minor": 480000,
+        "net_flow_minor": -2520000
+      },
+      {
+        "app_id": "50c13570-9e74-4f5b-8e44-9424ff328637",
+        "app": {
+          "name": "EduMillionaire",
+          "slug": "edumillionaire"
+        },
+        "currency": "NGN",
+        "paid_in_minor": 5290000,
+        "rewards_credited_minor": 19000000,
+        "withdrawn_minor": 19000000,
+        "earnings_minor": 4680000,
+        "net_flow_minor": -13710000
+      },
+      {
+        "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+        "app": {
+          "name": "Fifty-Fifty",
+          "slug": "fifty-fifty"
+        },
+        "currency": "NGN",
+        "paid_in_minor": 17980000,
+        "rewards_credited_minor": 36000000,
+        "withdrawn_minor": 37000000,
+        "earnings_minor": 18100000,
+        "net_flow_minor": -19020000
+      },
+      {
+        "app_id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+        "app": {
+          "name": "Football Frenzy",
+          "slug": "football-frenzy"
+        },
+        "currency": "NGN",
+        "paid_in_minor": 8530000,
+        "rewards_credited_minor": 0,
+        "withdrawn_minor": 0,
+        "earnings_minor": 8530000,
+        "net_flow_minor": 8530000
+      },
+      {
+        "app_id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+        "app": {
+          "name": "Football Mania",
+          "slug": "football-mania"
+        },
+        "currency": "NGN",
+        "paid_in_minor": 125061900,
+        "rewards_credited_minor": 419500000,
+        "withdrawn_minor": 431500000,
+        "earnings_minor": 132555000,
+        "net_flow_minor": -306438100
+      },
+      {
+        "app_id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+        "app": {
+          "name": "MindQuest",
+          "slug": "mindquest"
+        },
+        "currency": "NGN",
+        "paid_in_minor": 120000,
+        "rewards_credited_minor": 0,
+        "withdrawn_minor": 0,
+        "earnings_minor": 80000,
+        "net_flow_minor": 120000
+      },
+      {
+        "app_id": "fd41debf-2086-4dc8-975f-4e4fe228135b",
+        "app": {
+          "name": "Spin n Win",
+          "slug": "spin-n-win"
+        },
+        "currency": "NGN",
+        "paid_in_minor": 289033000,
+        "rewards_credited_minor": 473500000,
+        "withdrawn_minor": 474950000,
+        "earnings_minor": 288530000,
+        "net_flow_minor": -185917000
+      }
+    ],
+    "channels": [
+      "mobile",
+      "web"
+    ],
+    "filters": {
+      "app_id": null,
+      "from": "2026-11-01",
+      "to": "2026-11-30",
+      "channel": null,
+      "registered_from": null,
+      "registered_to": null
+    }
+  }
+}

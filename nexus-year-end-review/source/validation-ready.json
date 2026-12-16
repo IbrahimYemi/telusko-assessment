@@ -1,0 +1,710 @@
+{
+  "schemaVersion": "presentation-finalization.v1",
+  "finalSha256": "9e0a5eb5525cee1784bd3eac9970d7c6f3f215edf7bada12c256fd9fbc9465c8",
+  "byteCount": 164658,
+  "packageIntegrity": {
+    "chart_count": 8,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 23,
+    "relationship_part_count": 66,
+    "slide_count": 23,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {
+        "ppt/embeddings/chart-data-snapshot-001.xlsx": 9,
+        "ppt/embeddings/chart-data-snapshot-002.xlsx": 17,
+        "ppt/embeddings/chart-data-snapshot-003.xlsx": 7,
+        "ppt/embeddings/chart-data-snapshot-004.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-005.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-006.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-007.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-008.xlsx": 31
+      },
+      "checked_text_script_count": 645,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Arial"
+      ],
+      "observed_font_use_counts": {
+        "Arial": 645
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Arial"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    },
+    "semantic_headings_checked_by_slide": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 4,
+      "5": 4,
+      "6": 3,
+      "7": 4,
+      "8": 4,
+      "9": 4,
+      "10": 4,
+      "11": 4,
+      "12": 4,
+      "13": 3,
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 2,
+      "19": 6,
+      "20": 2,
+      "21": 2,
+      "22": 2,
+      "23": 2
+    },
+    "slide_count": 23,
+    "slide_size_in": [
+      13.3333,
+      7.5
+    ],
+    "speaker_notes_slides_checked": 23,
+    "subtitle_rules": {
+      "checked_slides": 23,
+      "matched_rules": [],
+      "passed": true,
+      "performed": true,
+      "template_sha256": null
+    },
+    "warning_count": 2,
+    "warnings": [
+      {
+        "kind": "full_width_table_with_metric_row",
+        "metric_ids": [
+          "6",
+          "9"
+        ],
+        "review": "Try the table on the left at the same type size. Group related measures and stack the supporting topics on the right. Keep a full-width table when the brief, template or legibility requires it.",
+        "slide": 8,
+        "table_id": "5"
+      },
+      {
+        "kind": "full_width_table_with_metric_row",
+        "metric_ids": [
+          "6",
+          "9"
+        ],
+        "review": "Try the table on the left at the same type size. Group related measures and stack the supporting topics on the right. Keep a full-width table when the brief, template or legibility requires it.",
+        "slide": 11,
+        "table_id": "5"
+      }
+    ],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "chart_workbook_text_uses": {
+        "ppt/embeddings/chart-data-snapshot-001.xlsx": 9,
+        "ppt/embeddings/chart-data-snapshot-002.xlsx": 17,
+        "ppt/embeddings/chart-data-snapshot-003.xlsx": 7,
+        "ppt/embeddings/chart-data-snapshot-004.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-005.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-006.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-007.xlsx": 13,
+        "ppt/embeddings/chart-data-snapshot-008.xlsx": 31
+      },
+      "checked_text_script_count": 645,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Arial"
+      ],
+      "observed_font_use_counts": {
+        "Arial": 645
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Arial"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    }
+  },
+  "fontSelection": {
+    "basis": "design",
+    "approvedFamilies": [
+      "Arial"
+    ],
+    "scriptFonts": {},
+    "userRequestQuoteSha256": null,
+    "referenceSha256": null,
+    "referenceFontsVerifiedInEncodedText": false,
+    "chart_workbook_text_uses": {
+      "ppt/embeddings/chart-data-snapshot-001.xlsx": 9,
+      "ppt/embeddings/chart-data-snapshot-002.xlsx": 17,
+      "ppt/embeddings/chart-data-snapshot-003.xlsx": 7,
+      "ppt/embeddings/chart-data-snapshot-004.xlsx": 13,
+      "ppt/embeddings/chart-data-snapshot-005.xlsx": 13,
+      "ppt/embeddings/chart-data-snapshot-006.xlsx": 13,
+      "ppt/embeddings/chart-data-snapshot-007.xlsx": 13,
+      "ppt/embeddings/chart-data-snapshot-008.xlsx": 31
+    },
+    "checked_text_script_count": 645,
+    "native_font_rendering_verified": false,
+    "observed_font_families": [
+      "Arial"
+    ],
+    "observed_font_use_counts": {
+      "Arial": 645
+    },
+    "passed": true,
+    "performed": true,
+    "primary_font_families": [
+      "Arial"
+    ],
+    "size_grid": {
+      "increment_pt": 0.5,
+      "nonconforming_uses": 0,
+      "passed": true,
+      "preserved_source_uses": 0
+    }
+  },
+  "firstPartyImport": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 23,
+    "sha256": "9e0a5eb5525cee1784bd3eac9970d7c6f3f215edf7bada12c256fd9fbc9465c8",
+    "runtimeNodeModules": "/Users/ibrahimsarafadeen/Library/Application Support/Codex/artifact-sessions/runtime-generations/generation-SEm5fm/runtime/node_modules",
+    "nodeExecutable": "/Users/ibrahimsarafadeen/Library/Application Support/Codex/artifact-sessions/runtime-generations/generation-SEm5fm/runtime/bin/node"
+  },
+  "nativeTableArithmetic": {
+    "performed": true,
+    "checked_column_count": 0,
+    "checks": [],
+    "claim_boundary": "Displayed-value arithmetic with rounding tolerance; not source-data verification.",
+    "eligible_table_count": 0,
+    "finding_count": 0,
+    "findings": [],
+    "native_table_count": 16,
+    "passed": true,
+    "schema_version": "presentation-native-table-arithmetic.v1",
+    "skipped_tables": [
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 3,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 6,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 7,
+        "table": 1
+      },
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 8,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 10,
+        "table": 1
+      },
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 11,
+        "table": 1
+      },
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 12,
+        "table": 1
+      },
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 13,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 15,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 16,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 17,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 18,
+        "table": 1
+      },
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 20,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 21,
+        "table": 1
+      },
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 22,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 23,
+        "table": 1
+      }
+    ],
+    "slide_count": 23,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "nativeChartTitles": {
+    "performed": true,
+    "checks": [
+      {
+        "chart": 1,
+        "slide": 4,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 5,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 6,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 7,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 9,
+        "status": "absent"
+      },
+      {
+        "chart": 2,
+        "slide": 9,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 10,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 12,
+        "status": "absent"
+      }
+    ],
+    "finding_count": 0,
+    "findings": [],
+    "native_chart_count": 8,
+    "native_powerpoint_verified": false,
+    "passed": true,
+    "presentation_sha256": "9e0a5eb5525cee1784bd3eac9970d7c6f3f215edf7bada12c256fd9fbc9465c8",
+    "review_items": [],
+    "schema_version": "presentation-native-chart-titles.v1",
+    "slide_count": 23,
+    "source_text_emitted": false,
+    "unresolved_linked_title_count": 0
+  },
+  "sourceDerivedPolicyFlags": [
+    "--expected-slide-size-emu",
+    "12192000,6858000",
+    "--validate-bullet-geometry",
+    "--require-native-table-slide",
+    "3",
+    "--require-native-table-slide",
+    "6",
+    "--require-native-table-slide",
+    "7",
+    "--require-native-table-slide",
+    "8",
+    "--require-native-table-slide",
+    "10",
+    "--require-native-table-slide",
+    "11",
+    "--require-native-table-slide",
+    "12",
+    "--require-native-table-slide",
+    "13",
+    "--require-native-table-slide",
+    "15",
+    "--require-native-table-slide",
+    "16",
+    "--require-native-table-slide",
+    "17",
+    "--require-native-table-slide",
+    "18",
+    "--require-native-table-slide",
+    "20",
+    "--require-native-table-slide",
+    "21",
+    "--require-native-table-slide",
+    "22",
+    "--require-native-table-slide",
+    "23",
+    "--cover-role",
+    "cover",
+    "--require-semantic-heading-punctuation",
+    "--approved-font-family",
+    "Arial",
+    "--check-subtitle-rules"
+  ],
+  "nativeChartValidation": {
+    "detectedOwnerSlides": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      12
+    ],
+    "detectedChartCount": 8,
+    "targetApplication": "portable",
+    "sourceChartOwnersExplicitlyDeclared": true,
+    "validatorRan": true,
+    "passed": true
+  },
+  "nativeQuantitativeCharts": {
+    "report": {
+      "claim_boundary": "OOXML/workbook structural validation only; source provenance and native PowerPoint opening remain separate checks.",
+      "expected_quantitative_chart_slides": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12
+      ],
+      "failed_slide_count": 0,
+      "failed_slides": [],
+      "formal_human_reviewed": false,
+      "native_application_open_verified": false,
+      "package_sha256": "9e0a5eb5525cee1784bd3eac9970d7c6f3f215edf7bada12c256fd9fbc9465c8",
+      "passed": true,
+      "results": [
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 3,
+              "series_formula_count": 2,
+              "workbook_numeric_cell_count": 3
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 4,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 6,
+              "series_formula_count": 4,
+              "workbook_numeric_cell_count": 6
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 5,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 2,
+              "series_formula_count": 2,
+              "workbook_numeric_cell_count": 2
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 6,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 4,
+              "series_formula_count": 4,
+              "workbook_numeric_cell_count": 4
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 7,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 4,
+              "series_formula_count": 4,
+              "workbook_numeric_cell_count": 4
+            },
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 4,
+              "series_formula_count": 4,
+              "workbook_numeric_cell_count": 4
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 2,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 9,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 4,
+              "series_formula_count": 4,
+              "workbook_numeric_cell_count": 4
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 10,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "lineChart"
+              ],
+              "numeric_cache_point_count": 28,
+              "series_formula_count": 2,
+              "workbook_numeric_cell_count": 28
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 12,
+          "status": "passed"
+        }
+      ],
+      "schema_version": "owner-private.quantitative-chart-native-gate.v1",
+      "slide_count": 23,
+      "source_attachments_accessed": false,
+      "validated_slide_count": 7
+    },
+    "exitCode": 0,
+    "validatedSlideCount": 7,
+    "requiredOwnerSlides": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      12
+    ],
+    "approvedSourceFigureExceptionSlides": []
+  },
+  "chartDataPackaging": {
+    "conversion": "chart_data_snapshot",
+    "converted_chart_count": 8,
+    "converted_charts": [
+      {
+        "chart_part": "ppt/slides/charts/chart1.xml",
+        "owner_slide": 4,
+        "point_count": 3,
+        "series_count": 1,
+        "source_note": "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2026, B3:L4 and B13:L13",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-001.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart2.xml",
+        "owner_slide": 5,
+        "point_count": 6,
+        "series_count": 2,
+        "source_note": "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2026, B3:L4 and B13:L13",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-002.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart3.xml",
+        "owner_slide": 6,
+        "point_count": 2,
+        "series_count": 1,
+        "source_note": "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet Actual & Target, K4:M4 and K6:M6",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-003.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart4.xml",
+        "owner_slide": 7,
+        "point_count": 4,
+        "series_count": 2,
+        "source_note": "https://docs.google.com/spreadsheets/d/1j3ndJhjtu_P0POy0qHIaKek_YbYS0GBCfdB-AkVwcfg/edit, Overall numbers, D5:D6 and F5:F6",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-004.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart5.xml",
+        "owner_slide": 9,
+        "point_count": 4,
+        "series_count": 2,
+        "source_note": "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay and fifty-fifty, November 2026; period-active players by player_type. 2CanPlay counts from /app/players full-month summary. Extracted 6 December 2026. App scope and channel are separate from player type.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-005.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart6.xml",
+        "owner_slide": 9,
+        "point_count": 4,
+        "series_count": 2,
+        "source_note": "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay and fifty-fifty, November 2026; started sessions by player_type. Extracted 6 December 2026. App scope and channel are separate from player type.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-006.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart7.xml",
+        "owner_slide": 10,
+        "point_count": 4,
+        "series_count": 2,
+        "source_note": "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay and fifty-fifty, November 2026; sessions / unique active players by classification. 2CanPlay active counts from /app/players full-month summary. Extracted 6 December 2026. App scope and channel are separate from player type.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-007.xlsx"
+      },
+      {
+        "chart_part": "ppt/slides/charts/chart8.xml",
+        "owner_slide": 12,
+        "point_count": 14,
+        "series_count": 1,
+        "source_note": "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay, November 2026, channel=mobile; daily activity trend. Extracted 6 December 2026. App scope and channel are separate from player type.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-008.xlsx"
+      }
+    ],
+    "detected_chart_owner_slides": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      12
+    ],
+    "experimental": true,
+    "input_sha256": "ab6b244e18e00b494ea71da63df59b662fb46b518f6bde5af2a21dfbcd4786c7",
+    "new_formulas_describe_snapshot_only": true,
+    "output_bytes": 164658,
+    "output_sha256": "9e0a5eb5525cee1784bd3eac9970d7c6f3f215edf7bada12c256fd9fbc9465c8",
+    "portable_chart_validation_passed": true,
+    "portable_validated_owner_slides": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      12
+    ],
+    "preserved_existing_workbook_chart_count": 0,
+    "preserved_existing_workbook_charts": [],
+    "schema_version": "experimental.literal-chart-workbook-snapshot.v1",
+    "source_formula_required_slides": [],
+    "source_formulas_preserved": false,
+    "source_workbook_preserved": false,
+    "source_workbook_required_slides": []
+  }
+}

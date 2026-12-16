@@ -1,0 +1,188 @@
+{
+  "app": {
+    "id": "fd41debf-2086-4dc8-975f-4e4fe228135b",
+    "name": "Spin n Win",
+    "slug": "spin-n-win",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/experiences",
+  "extracted_at": "2026-12-15T13:03:36.973305+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16e51-3160-700f-a45f-92fbb39a93ff",
+        "app_id": "fd41debf-2086-4dc8-975f-4e4fe228135b",
+        "app": {
+          "id": "fd41debf-2086-4dc8-975f-4e4fe228135b",
+          "name": "Spin n Win",
+          "slug": "spin-n-win",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Spin n Win Standard Trivia",
+        "slug": "spin-n-win-standard",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "type": "resource"
+          },
+          "session": {
+            "shuffle": false,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 180
+          },
+          "navigation": {
+            "category": null,
+            "language": "en",
+            "reroll_purchase": {
+              "filter": "category",
+              "enabled": true,
+              "app_powerup_id": "01a16e51-3178-721e-b140-563fd00b9343",
+              "price_minor": 10000,
+              "price_currency": "NGN"
+            },
+            "selectable_filters": [
+              "category"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 1,
+            "max_played": 50
+          },
+          "failure_rule": {
+            "max_wrong": 1
+          }
+        },
+        "total_plays_allowed": 50,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": false,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_position_rules",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 70644,
+        "unique_players_count": 11674,
+        "position_rules": [
+          {
+            "position": 0,
+            "points": 10,
+            "difficulty": 1,
+            "category": null,
+            "subcategory": null
+          },
+          {
+            "position": 1,
+            "points": 10,
+            "difficulty": 1,
+            "category": null,
+            "subcategory": null
+          },
+          {
+            "position": 2,
+            "points": 10,
+            "difficulty": 1,
+            "category": null,
+            "subcategory": null
+          },
+          {
+            "position": 3,
+            "points": 10,
+            "difficulty": 1,
+            "category": null,
+            "subcategory": null
+          },
+          {
+            "position": 4,
+            "points": 20,
+            "difficulty": 2,
+            "category": null,
+            "subcategory": null
+          },
+          {
+            "position": 5,
+            "points": 20,
+            "difficulty": 2,
+            "category": null,
+            "subcategory": null
+          },
+          {
+            "position": 6,
+            "points": 20,
+            "difficulty": 2,
+            "category": null,
+            "subcategory": null
+          },
+          {
+            "position": 7,
+            "points": 30,
+            "difficulty": 3,
+            "category": null,
+            "subcategory": null
+          },
+          {
+            "position": 8,
+            "points": 30,
+            "difficulty": 3,
+            "category": null,
+            "subcategory": null
+          },
+          {
+            "position": 9,
+            "points": 30,
+            "difficulty": 3,
+            "category": null,
+            "subcategory": null
+          }
+        ],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a1dc01-6f79-710d-bb33-859d4f9cb99e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "SpinAndWin - ALL",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 72583,
+            "created_at": "2026-11-14T21:40:44.000000Z",
+            "updated_at": "2026-11-16T10:30:53.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-10-24T14:29:37.000000Z",
+        "updated_at": "2026-10-26T12:34:29.000000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "extracted_at": "2026-12-15T10:44:06.569620+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "app": {
+    "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+    "name": "Football Mania",
+    "slug": "football-mania",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 31649,
+        "unique_players_count": 927,
+        "completed_sessions": 30692,
+        "active_sessions": 0,
+        "completion_rate_percent": 97,
+        "pass_rate_percent": 100,
+        "average_score": 78.6,
+        "total_questions": 306920,
+        "accuracy_percent": 80.4,
+        "average_response_time_ms": 7927,
+        "total_points": 2486910,
+        "powerups_used": 2772,
+        "answer_mismatch_sessions": 7424,
+        "answer_mismatch_players": 13,
+        "total_resource_spent": 9494700,
+        "vas_sessions": 1474,
+        "regular_sessions": 30175,
+        "vas_players_count": 729,
+        "regular_players_count": 198,
+        "unique_ip_addresses_count": 1629,
+        "shared_ip_addresses_count": 156
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 957
+        },
+        {
+          "status": "completed",
+          "total": 30692
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-11-01",
+          "sessions": 1121,
+          "completed": 1112,
+          "average_score": 73.7
+        },
+        {
+          "date": "2026-11-02",
+          "sessions": 1038,
+          "completed": 1020,
+          "average_score": 75
+        },
+        {
+          "date": "2026-11-03",
+          "sessions": 1304,
+          "completed": 1277,
+          "average_score": 70.5
+        },
+        {
+          "date": "2026-11-04",
+          "sessions": 1947,
+          "completed": 1441,
+          "average_score": 45.5
+        },
+        {
+          "date": "2026-11-05",
+          "sessions": 1314,
+          "completed": 1238,
+          "average_score": 69.3
+        },
+        {
+          "date": "2026-11-06",
+          "sessions": 1178,
+          "completed": 1103,
+          "average_score": 65.7
+        },
+        {
+          "date": "2026-11-07",
+          "sessions": 696,
+          "completed": 680,
+          "average_score": 64.6
+        },
+        {
+          "date": "2026-11-08",
+          "sessions": 1367,
+          "completed": 1335,
+          "average_score": 77.7
+        },
+        {
+          "date": "2026-11-09",
+          "sessions": 795,
+          "completed": 777,
+          "average_score": 54
+        },
+        {
+          "date": "2026-11-10",
+          "sessions": 944,
+          "completed": 935,
+          "average_score": 57.2
+        },
+        {
+          "date": "2026-11-11",
+          "sessions": 920,
+          "completed": 903,
+          "average_score": 72.6
+        },
+        {
+          "date": "2026-11-12",
+          "sessions": 937,
+          "completed": 936,
+          "average_score": 74.4
+        },
+        {
+          "date": "2026-11-13",
+          "sessions": 720,
+          "completed": 714,
+          "average_score": 73.9
+        },
+        {
+          "date": "2026-11-14",
+          "sessions": 1050,
+          "completed": 1041,
+          "average_score": 85.6
+        },
+        {
+          "date": "2026-11-15",
+          "sessions": 1297,
+          "completed": 1280,
+          "average_score": 85.8
+        },
+        {
+          "date": "2026-11-16",
+          "sessions": 1400,
+          "completed": 1387,
+          "average_score": 89.4
+        },
+        {
+          "date": "2026-11-17",
+          "sessions": 999,
+          "completed": 991,
+          "average_score": 88.6
+        },
+        {
+          "date": "2026-11-18",
+          "sessions": 872,
+          "completed": 864,
+          "average_score": 87.5
+        },
+        {
+          "date": "2026-11-19",
+          "sessions": 1096,
+          "completed": 1092,
+          "average_score": 89.1
+        },
+        {
+          "date": "2026-11-20",
+          "sessions": 1090,
+          "completed": 1080,
+          "average_score": 88.3
+        },
+        {
+          "date": "2026-11-21",
+          "sessions": 1045,
+          "completed": 1032,
+          "average_score": 91.5
+        },
+        {
+          "date": "2026-11-22",
+          "sessions": 1211,
+          "completed": 1203,
+          "average_score": 92.3
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 1178,
+          "completed": 1172,
+          "average_score": 91.1
+        },
+        {
+          "date": "2026-11-24",
+          "sessions": 862,
+          "completed": 852,
+          "average_score": 91.1
+        },
+        {
+          "date": "2026-11-25",
+          "sessions": 691,
+          "completed": 683,
+          "average_score": 87.3
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 620,
+          "completed": 617,
+          "average_score": 81.9
+        },
+        {
+          "date": "2026-11-27",
+          "sessions": 538,
+          "completed": 533,
+          "average_score": 80.9
+        },
+        {
+          "date": "2026-11-28",
+          "sessions": 509,
+          "completed": 499,
+          "average_score": 79.9
+        },
+        {
+          "date": "2026-11-29",
+          "sessions": 1524,
+          "completed": 1514,
+          "average_score": 90.8
+        },
+        {
+          "date": "2026-11-30",
+          "sessions": 1386,
+          "completed": 1381,
+          "average_score": 92.1
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "ligue-1",
+          "attempts": 54580,
+          "accuracy_percent": 79.5,
+          "average_response_time_ms": 11750
+        },
+        {
+          "category": "la-liga",
+          "attempts": 54379,
+          "accuracy_percent": 81.8,
+          "average_response_time_ms": 7913
+        },
+        {
+          "category": "serie-a",
+          "attempts": 54273,
+          "accuracy_percent": 82.1,
+          "average_response_time_ms": 6575
+        },
+        {
+          "category": "bundesliga",
+          "attempts": 54079,
+          "accuracy_percent": 81.1,
+          "average_response_time_ms": 6573
+        },
+        {
+          "category": "premier-league",
+          "attempts": 53947,
+          "accuracy_percent": 82.1,
+          "average_response_time_ms": 7531
+        },
+        {
+          "category": "uefa",
+          "attempts": 15022,
+          "accuracy_percent": 68.4,
+          "average_response_time_ms": 6983
+        },
+        {
+          "category": "afcon",
+          "attempts": 15005,
+          "accuracy_percent": 77.4,
+          "average_response_time_ms": 6676
+        },
+        {
+          "category": "world-cup",
+          "attempts": 5635,
+          "accuracy_percent": 79.3,
+          "average_response_time_ms": 6668
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

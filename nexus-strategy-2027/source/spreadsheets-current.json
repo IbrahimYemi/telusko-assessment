@@ -1,0 +1,2252 @@
+{
+  "MOM Rev 2025": {
+    "created_time": "2026-10-06T13:03:12.436Z",
+    "modified_time": "2026-12-07T12:34:42.320Z",
+    "range": "'MOM Rev 2025'!A1:Z60",
+    "majorDimension": "ROWS",
+    "values": [
+      [
+        "Table 1: 2025 revenue (₦), with Mobile and Web separated",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "MARKOV GAMES — 2026 Revenue Report (YTD)"
+      ],
+      [
+        "Game",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December",
+        "TOTAL"
+      ],
+      [
+        "2CanPlay Web",
+        "₦220,100",
+        "₦176,300",
+        "₦157,550",
+        "₦208,800",
+        "₦221,600",
+        "₦547,850",
+        "₦774,310",
+        "₦671,586",
+        "₦859,350",
+        "₦892,546",
+        "₦667,086",
+        "₦785,894",
+        "₦6,182,972"
+      ],
+      [
+        "2CanPlay Mobile",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "₦278,956",
+        "₦278,956"
+      ],
+      [
+        "SpinAndWin",
+        "₦142,800",
+        "₦125,200",
+        "₦132,900",
+        "₦185,400",
+        "₦129,310",
+        "₦134,500",
+        "₦199,800",
+        "₦144,450",
+        "₦216,198",
+        "₦257,628",
+        "₦293,861",
+        "₦437,784",
+        "₦2,399,831"
+      ],
+      [
+        "Football Mania Web",
+        "₦291,900",
+        "₦566,000",
+        "₦594,600",
+        "₦605,000",
+        "₦593,200",
+        "₦731,150",
+        "₦866,900",
+        "₦1,290,350",
+        "₦1,616,300",
+        "₦1,696,000",
+        "₦1,464,773",
+        "₦1,293,600",
+        "₦11,609,773"
+      ],
+      [
+        "Football Mania Mobile",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "₦136,365",
+        "₦286,022",
+        "₦525,941",
+        "₦363,685",
+        "₦1,312,013"
+      ],
+      [
+        "Wheel of Fortune",
+        "–",
+        "–",
+        "₦192,000",
+        "₦308,850",
+        "₦393,250",
+        "₦595,120",
+        "₦786,950",
+        "₦581,900",
+        "₦793,850",
+        "₦499,350",
+        "₦466,755",
+        "₦513,524",
+        "₦5,131,549"
+      ],
+      [
+        "EduMillionaire",
+        null,
+        null,
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "₦24,500",
+        "₦62,400",
+        "₦40,500",
+        "₦22,800",
+        "₦150,200"
+      ],
+      [
+        "Fifty Fifty",
+        null,
+        null,
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "₦75,699",
+        "₦64,899",
+        "₦87,896",
+        "₦228,494"
+      ],
+      [
+        "Football Frenzy",
+        "₦20,700",
+        "₦29,400",
+        "₦32,900",
+        "₦33,700",
+        "₦17,500",
+        "₦20,500",
+        "₦33,400",
+        "₦45,800",
+        "₦37,000",
+        "₦42,400",
+        "₦44,700",
+        "₦51,900",
+        "₦409,900"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "₦27,703,688"
+      ],
+      [
+        "2025 revenue (₦), with Mobile and Web combined"
+      ],
+      [],
+      [
+        "Game",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December",
+        "TOTAL"
+      ],
+      [
+        "2CanPlay (Mobile + Web)",
+        "₦220,100",
+        "₦176,300",
+        "₦157,550",
+        "₦208,800",
+        "₦221,600",
+        "₦547,850",
+        "₦774,310",
+        "₦671,586",
+        "₦859,350",
+        "₦892,546",
+        "₦667,086",
+        "₦1,064,850",
+        "₦6,461,928"
+      ],
+      [
+        "SpinAndWin",
+        "₦142,800",
+        "₦125,200",
+        "₦132,900",
+        "₦185,400",
+        "₦129,310",
+        "₦134,500",
+        "₦199,800",
+        "₦144,450",
+        "₦216,198",
+        "₦257,628",
+        "₦293,861",
+        "₦437,784",
+        "₦2,399,831"
+      ],
+      [
+        "Football Mania (Web + Mobile)",
+        "₦291,900",
+        "₦566,000",
+        "₦594,600",
+        "₦605,000",
+        "₦593,200",
+        "₦731,150",
+        "₦866,900",
+        "₦1,290,350",
+        "₦1,752,665",
+        "₦1,982,022",
+        "₦1,990,714",
+        "₦1,657,285",
+        "₦12,921,786"
+      ],
+      [
+        "Wheel of Fortune",
+        "–",
+        "–",
+        "₦192,000",
+        "₦308,850",
+        "₦393,250",
+        "₦595,120",
+        "₦786,950",
+        "₦581,900",
+        "₦793,850",
+        "₦499,350",
+        "₦466,755",
+        "₦513,524",
+        "₦5,131,549"
+      ],
+      [
+        "EduMillionaire",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "₦24,500",
+        "₦62,400",
+        "₦40,500",
+        "₦22,800",
+        "₦150,200"
+      ],
+      [
+        "Fifty Fifty",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "–",
+        "₦75,699",
+        "₦64,899",
+        "₦87,896",
+        "₦228,494"
+      ],
+      [
+        "Football Frenzy",
+        "₦20,700",
+        "₦29,400",
+        "₦32,900",
+        "₦33,700",
+        "₦17,500",
+        "₦20,500",
+        "₦33,400",
+        "₦45,800",
+        "₦37,000",
+        "₦42,400",
+        "₦44,700",
+        "₦51,900",
+        "₦409,900"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "₦27,703,688"
+      ]
+    ]
+  },
+  "MOM Rev 2026": {
+    "created_time": "2026-10-06T13:03:12.436Z",
+    "modified_time": "2026-12-07T12:34:42.320Z",
+    "range": "'MOM Rev 2026'!A1:Z65",
+    "majorDimension": "ROWS",
+    "values": [
+      [
+        "MARKOV GAMES — 2026 Revenue Report (YTD)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "MARKOV GAMES — 2026 Revenue Report (YTD)"
+      ],
+      [
+        "OK",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      [
+        "2CanPlay Mobile",
+        "₦559,000",
+        "₦244,000",
+        "₦254,000",
+        "₦145,000",
+        "₦377,000",
+        "₦472,000",
+        "₦383,000",
+        "₦357,000",
+        "₦292,000",
+        "₦141,000",
+        "₦30,900",
+        "-"
+      ],
+      [
+        "2CanPlay Web",
+        "₦1,027,000",
+        "₦964,000",
+        "₦1,131,000",
+        "₦633,000",
+        "₦890,000",
+        "₦669,000",
+        "₦1,067,000",
+        "₦687,000",
+        "₦1,275,000",
+        "₦900,110",
+        "₦2,569,800",
+        "-"
+      ],
+      [
+        "Football Mania Web",
+        "₦967,000",
+        "₦461,000",
+        "₦525,000",
+        "₦728,000",
+        "₦1,457,000",
+        "₦2,235,000",
+        "₦3,656,000",
+        "₦1,550,000",
+        "₦1,425,000",
+        "₦1,132,500",
+        "₦1,242,619",
+        "-"
+      ],
+      [
+        "Football Mania Mobile",
+        "₦1,562,000",
+        "₦1,666,000",
+        "₦1,711,000",
+        "₦2,255,000",
+        "₦1,679,000",
+        "₦766,000",
+        "₦322,000",
+        "₦57,000",
+        "₦13,000",
+        "₦6,000",
+        "₦32,233",
+        "-"
+      ],
+      [
+        "SpinnWin",
+        "₦679,000",
+        "₦595,000",
+        "₦753,000",
+        "₦787,000",
+        "₦632,000",
+        "₦782,000",
+        "₦1,690,000",
+        "₦1,509,000",
+        "₦1,327,000",
+        "₦1,728,900",
+        "₦2,890,330",
+        "-"
+      ],
+      [
+        "Wheel of Fortune",
+        "₦524,000",
+        "₦508,000",
+        "₦513,000",
+        "₦490,000",
+        "₦537,000",
+        "₦511,000",
+        "₦328,000",
+        "₦47,000",
+        "₦79,000",
+        "₦72,400",
+        "₦102,591",
+        "-"
+      ],
+      [
+        "Football Frenzy",
+        "₦78,000",
+        "₦52,000",
+        "₦98,000",
+        "₦292,000",
+        "₦209,000",
+        "₦184,000",
+        "₦215,000",
+        "₦253,000",
+        "₦240,000",
+        "₦120,800",
+        "₦85,300",
+        "-"
+      ],
+      [
+        "EduMillionaire",
+        "₦44,000",
+        "₦55,000",
+        "₦32,000",
+        "₦27,000",
+        "₦33,000",
+        "₦22,000",
+        "₦27,000",
+        "₦27,000",
+        "₦28,000",
+        "₦25,400",
+        "₦52,900",
+        "-"
+      ],
+      [
+        "Cash Rush",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "₦4,800",
+        "-"
+      ],
+      [
+        "MindQuest",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "₦1,200",
+        "-"
+      ],
+      [
+        "Fifty Fifty",
+        "₦20,000",
+        "₦20,000",
+        "₦12,000",
+        "₦48,000",
+        "₦41,000",
+        "₦5,000",
+        "₦15,000",
+        "₦37,000",
+        "₦17,000",
+        "₦180,100",
+        "₦177,800",
+        "-"
+      ],
+      [
+        "TOTAL",
+        "₦5,460,000",
+        "₦4,565,000",
+        "₦5,029,000",
+        "₦5,405,000",
+        "₦5,855,000",
+        "₦5,646,000",
+        "₦7,703,000",
+        "₦4,524,000",
+        "₦4,696,000",
+        "₦4,307,210",
+        "₦7,190,473",
+        "-"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        " "
+      ],
+      [],
+      [],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "₦60,380,683"
+      ]
+    ]
+  },
+  "Payout Combined 2026": {
+    "created_time": "2026-10-06T13:03:12.436Z",
+    "modified_time": "2026-12-07T12:34:42.320Z",
+    "range": "'Payout Combined 2026'!A1:Z100",
+    "majorDimension": "ROWS",
+    "values": [
+      [
+        "Game Payouts Combined – 2026 (₦)"
+      ],
+      [],
+      [],
+      [
+        "Combined payouts, all networks"
+      ],
+      [
+        "Product",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Total (Jan–Aug)"
+      ],
+      [
+        "2CanPlay",
+        "₦7,436,570",
+        "₦5,993,063",
+        "₦7,299,734",
+        "₦6,254,223",
+        "₦7,727,899",
+        "₦6,388,651",
+        "₦6,087,086",
+        "₦5,427,366",
+        "₦4,563,992",
+        "₦4,492,920",
+        "₦5,108,000"
+      ],
+      [
+        "Football Mania",
+        "₦5,223,402",
+        "₦5,920,708",
+        "₦7,262,365",
+        "₦7,029,397",
+        "₦7,450,154",
+        "₦6,976,499",
+        "₦7,418,950",
+        "₦5,043,252",
+        "₦3,859,934",
+        "₦3,804,725",
+        "₦4,145,000"
+      ],
+      [
+        "Wheel of Fortune",
+        "₦3,409,347",
+        "₦3,718,989",
+        "₦5,177,350",
+        "₦4,091,024",
+        "₦5,173,722",
+        "₦4,430,350",
+        "₦3,165,103",
+        "₦275,000",
+        "₦395,500",
+        "₦325,000",
+        "₦370,000"
+      ],
+      [
+        "Spin and Win",
+        "₦3,982,090",
+        "₦4,239,390",
+        "₦5,351,658",
+        "₦4,189,162",
+        "₦5,191,075",
+        "₦4,173,978",
+        "₦3,965,056",
+        "₦4,467,746",
+        "₦3,896,572",
+        "₦4,075,000",
+        "₦5,635,000"
+      ],
+      [
+        "Edumillionaire",
+        "₦390,000",
+        "₦405,000",
+        "₦400,000",
+        "₦436,000",
+        "₦410,000",
+        "₦500,000",
+        "₦270,000",
+        "₦527,709",
+        "₦500,000",
+        "₦490,000",
+        "₦190,000"
+      ],
+      [
+        "Fifty-Fifty",
+        "₦370,000",
+        "₦405,000",
+        "₦400,000",
+        "₦436,000",
+        "₦410,000",
+        "₦500,000",
+        "₦270,000",
+        "₦527,709",
+        "₦460,000",
+        "₦340,000",
+        "₦410,000"
+      ],
+      [
+        "Cash Rush",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "₦30,000"
+      ],
+      [
+        "MindQuest",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "₦0"
+      ],
+      [
+        "Football Frenzy",
+        "₦461,402",
+        "₦347,599",
+        "₦453,484",
+        "₦402,870",
+        "₦490,376",
+        "₦395,388",
+        "₦385,178",
+        "₦416,688",
+        "₦521,181",
+        "₦318,399",
+        "₦437,893"
+      ],
+      [
+        "Grand Total",
+        "₦21,272,811",
+        "₦21,029,749",
+        "₦26,344,591",
+        "₦22,838,676",
+        "₦26,853,226",
+        "₦23,364,866",
+        "₦21,561,373",
+        "₦16,685,470",
+        "₦14,197,179",
+        "₦13,846,044",
+        "₦16,325,893",
+        "₦0"
+      ]
+    ]
+  },
+  "Payouts 2026": {
+    "created_time": "2026-10-06T13:03:12.436Z",
+    "modified_time": "2026-12-07T12:34:42.320Z",
+    "range": "'Payouts 2026'!A1:Z100",
+    "majorDimension": "ROWS",
+    "values": [
+      [
+        "Game Payouts by Product – 2026"
+      ],
+      [],
+      [],
+      [
+        "1.  PAYOUTS WITHOUT GLO"
+      ],
+      [
+        "Product",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+        "Total (Jan–Aug)"
+      ],
+      [
+        "2 Can Play",
+        "6,641,570",
+        "5,368,063",
+        "6,614,734",
+        "5,509,223",
+        "6,932,899",
+        "5,663,651",
+        "5,372,086",
+        "4,837,366",
+        "4023992"
+      ],
+      [
+        "Football Mania",
+        "3,843,402",
+        "4,660,708",
+        "5,832,365",
+        "5,594,397",
+        "6,020,154",
+        "6,531,499",
+        "7,418,950",
+        "4,713,252",
+        "3084934"
+      ],
+      [
+        "Wheel of Fortune",
+        "3,409,347",
+        "3,718,989",
+        "5,177,350",
+        "4,091,024",
+        "5,173,722",
+        "4,430,350",
+        "3,165,103",
+        "275,000",
+        "395,500"
+      ],
+      [
+        "SpinnWin",
+        "3,982,090",
+        "4,239,390",
+        "5,351,658",
+        "4,189,162",
+        "5,191,075",
+        "4,173,978",
+        "3,965,056",
+        "4,467,746",
+        "3,896,572"
+      ],
+      [
+        "Edumillionaire",
+        "390,000",
+        "405,000",
+        "400,000",
+        "436,000",
+        "410,000",
+        "500,000",
+        "270,000",
+        "527,709",
+        "500,000"
+      ],
+      [
+        "Fifty Fifty",
+        "370,000",
+        "405,000",
+        "400,000",
+        "436,000",
+        "410,000",
+        "500,000",
+        "270,000",
+        "527,709",
+        "460,000"
+      ],
+      [
+        "Football Frenzy",
+        "461,402",
+        "347,599",
+        "453,484",
+        "402,870",
+        "490,376",
+        "395,388",
+        "385,178",
+        "416,688",
+        "521,181"
+      ],
+      [
+        "Subtotal – games",
+        "19,097,811",
+        "19,144,749",
+        "24,229,591",
+        "20,658,676",
+        "24,628,226",
+        "22,194,866",
+        "20,846,373",
+        "15,765,470",
+        "12,882,179",
+        "–",
+        "–",
+        "–"
+      ],
+      [],
+      [
+        "2.  GLO PAYOUTS"
+      ],
+      [
+        "Product",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      [
+        "2 Can Play Glo",
+        "795,000",
+        "625,000",
+        "685,000",
+        "745,000",
+        "795,000",
+        "725,000",
+        "715,000",
+        "590,000",
+        "540,000"
+      ],
+      [
+        "Football Mania Glo",
+        "1,380,000",
+        "1,260,000",
+        "1,430,000",
+        "1,435,000",
+        "1,430,000",
+        "445,000",
+        "–",
+        "330,000",
+        "775,000"
+      ],
+      [
+        "Total Glo",
+        "2,175,000",
+        "1,885,000",
+        "2,115,000",
+        "2,180,000",
+        "2,225,000",
+        "1,170,000",
+        "715,000",
+        "920,000",
+        "1,315,000",
+        "–",
+        "–",
+        "–"
+      ],
+      [],
+      [],
+      [
+        "Product + its Glo payout"
+      ],
+      [
+        "2 Can Play + Glo",
+        "7,436,570",
+        "5,993,063",
+        "7,299,734",
+        "6,254,223",
+        "7,727,899",
+        "6,388,651",
+        "6,087,086",
+        "5,427,366",
+        "4,563,992",
+        "–",
+        "–",
+        "–",
+        null,
+        null,
+        "0.0%"
+      ],
+      [
+        "Football Mania + Glo",
+        "5,223,402",
+        "5,920,708",
+        "7,262,365",
+        "7,029,397",
+        "7,450,154",
+        "6,976,499",
+        "7,418,950",
+        "5,043,252",
+        "3,859,934",
+        "–",
+        "–",
+        "–",
+        null,
+        null,
+        "0.0%"
+      ]
+    ]
+  },
+  "Actual & Target": {
+    "created_time": "2026-10-06T13:03:12.436Z",
+    "modified_time": "2026-12-07T12:34:42.320Z",
+    "range": "'Actual & Target'!A1:AE100",
+    "majorDimension": "ROWS",
+    "values": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "100"
+      ],
+      [
+        "IN-APP GROWTH REVENUE PROJECTION (₦)"
+      ],
+      [
+        null,
+        "AUGUST TARGET",
+        "AUGUST ACTUAL",
+        "AUGUST GROWTH %",
+        "SEPTEMBER TARGET",
+        "SEPTEMBER ACTUAL",
+        "SEPTEMBER GROWTH %",
+        "OCTOBER TARGET",
+        "OCTOBER ACTUAL",
+        "OCTOBER GROWTH %",
+        "NOVEMBER TARGET",
+        "NOVEMBER ACTUAL",
+        "NOVEMBER GROWTH %",
+        "DECEMBER TARGET",
+        "DECEMBER ACTUAL",
+        "DECEMBER GROWTH %"
+      ],
+      [
+        "2CANPLAY",
+        "₦5,500,000",
+        "₦1,044,000",
+        "-81%",
+        "₦6,500,000",
+        "₦1,567,000",
+        "-76%",
+        "₦8,000,000",
+        "₦1,041,110",
+        "-87%",
+        "₦10,000,000",
+        "₦2,600,700",
+        "-74%",
+        "₦12,000,000"
+      ],
+      [
+        "EDUMILLIONIARE",
+        "₦400,000",
+        "₦27,000",
+        "-93%",
+        "₦550,000",
+        "₦28,000",
+        "-95%",
+        "₦750,000",
+        "₦25,400",
+        "-97%",
+        "₦1,000,000",
+        "₦52,900",
+        "-95%",
+        "₦1,200,000"
+      ],
+      [
+        "FIFTY-FIFTY",
+        "₦120,000",
+        "₦37,000",
+        "-69%",
+        "₦200,000",
+        "₦17,000",
+        "-92%",
+        "₦350,000",
+        "₦180,100",
+        "-49%",
+        "₦550,000",
+        "₦177,800",
+        "-68%",
+        "₦800,000"
+      ],
+      [
+        "MIND QUEST",
+        "₦50,000",
+        "₦0",
+        "-100%",
+        "₦120,000",
+        "₦0",
+        "-100%",
+        "₦200,000",
+        "₦0",
+        "-100%",
+        "₦500,000",
+        "₦1,200",
+        "-100%",
+        "₦750,000"
+      ],
+      [
+        "FOOTBALL MANIA",
+        "₦10,050,000",
+        "₦1,607,000",
+        "-84%",
+        "₦15,000,000",
+        "₦1,438,000",
+        "-90%",
+        "₦17,000,000",
+        "₦1,138,500",
+        "-93%",
+        "₦20,000,000",
+        "₦1,274,852",
+        "-94%",
+        "₦25,000,000"
+      ],
+      [
+        "CASH RUSH",
+        "₦65,000",
+        "₦0",
+        "-100%",
+        "₦150,000",
+        "₦0",
+        "-100%",
+        "₦500,000",
+        "₦400",
+        "-100%",
+        "₦1,000,000",
+        "₦4,800",
+        "-100%",
+        "₦1,200,000"
+      ],
+      [
+        "SPIN N WIN",
+        "₦550,000",
+        "₦1,509,000",
+        "174%",
+        "₦800,000",
+        "₦1,327,000",
+        "66%",
+        "₦1,000,000",
+        "₦1,728,900",
+        "73%",
+        "₦1,200,000",
+        "₦2,890,330",
+        "141%",
+        "₦1,500,000"
+      ],
+      [
+        "REPYOURCLUB",
+        "₦200,000",
+        "₦0",
+        "-100%",
+        "₦450,000",
+        "₦0",
+        "-100%",
+        "₦700,000",
+        "₦0",
+        "-100%",
+        "₦1,000,000",
+        "₦0",
+        "-100%",
+        "₦1,200,000"
+      ],
+      [
+        "WHEEL OF FORTUNE",
+        "₦0",
+        "₦47,000",
+        null,
+        null,
+        "₦79,000",
+        null,
+        null,
+        "₦72,400",
+        null,
+        null,
+        "₦102,591"
+      ],
+      [
+        "FOOTBALL FRENZY",
+        "₦0",
+        "₦253,000",
+        null,
+        null,
+        "₦240,000",
+        null,
+        null,
+        "₦120,800",
+        null,
+        null,
+        "₦85,300"
+      ],
+      [
+        "TOTAL",
+        "₦16,935,000",
+        "₦4,524,000",
+        "-73%",
+        "₦23,770,000",
+        "₦4,696,000",
+        "-80%",
+        "₦28,500,000",
+        "₦4,307,610",
+        "-84.89%",
+        "₦35,250,000",
+        "₦7,190,473",
+        "-₦1",
+        "₦43,650,000"
+      ]
+    ]
+  },
+  "Product scorecard": {
+    "created_time": "2026-10-06T13:03:12.436Z",
+    "modified_time": "2026-12-07T12:34:42.320Z",
+    "range": "'Product scorecard'!A1:Z100",
+    "majorDimension": "ROWS",
+    "values": [
+      [
+        "Product Retention Scorecard: DAU/MAU, D7 & D30 Retention"
+      ],
+      [],
+      [],
+      [
+        "H1: 2025 vs 2026"
+      ],
+      [
+        "Product",
+        "Baseline (H1 2025)",
+        null,
+        null,
+        "Current Actual (H1 Jun 2026)",
+        null,
+        null,
+        "Change vs Baseline (pp)",
+        null,
+        null,
+        "Signal"
+      ],
+      [
+        "Product",
+        "DAU/MAU",
+        "D7",
+        "D30",
+        "DAU/MAU",
+        "D7",
+        "D30",
+        "DAU/MAU",
+        "D7",
+        "D30",
+        "Status (DAU/MAU)"
+      ],
+      [
+        "Football Mania Web",
+        "8.50%",
+        "9.75%",
+        "6.28%",
+        "9.76%",
+        "18.63%",
+        "13.27%",
+        "+1.26%",
+        "+8.88%",
+        "+6.99%",
+        "▲ Improved"
+      ],
+      [
+        "Football Mania Mobile",
+        "3.80%",
+        "0.99%",
+        "0.37%",
+        "3.86%",
+        "2.44%",
+        "1.14%",
+        "+0.06%",
+        "+1.45%",
+        "+0.77%",
+        "► Flat"
+      ],
+      [
+        "2CanPlay Web",
+        "3.30%",
+        "0.07%",
+        "0.05%",
+        "4.13%",
+        "0.51%",
+        "0.28%",
+        "+0.83%",
+        "+0.44%",
+        "+0.23%",
+        "▲ Improved"
+      ],
+      [
+        "2CanPlay Mobile",
+        "11.80%",
+        "1.76%",
+        "0.42%",
+        "2.87%",
+        "1.34%",
+        "0.39%",
+        "-8.93%",
+        "-0.42%",
+        "-0.03%",
+        "▼ Declined"
+      ],
+      [
+        "Spin n Win Web",
+        "3.63%",
+        "0.15%",
+        "0.08%",
+        "3.52%",
+        "0.19%",
+        "0.10%",
+        "-0.11%",
+        "+0.04%",
+        "+0.02%",
+        "► Flat"
+      ],
+      [
+        "Wheel of Fortune Web",
+        "13.82%",
+        "1.29%",
+        "0.93%",
+        "10.97%",
+        "17.14%",
+        "17.14%",
+        "-2.85%",
+        "+15.85%",
+        "+16.21%",
+        "▼ Declined"
+      ],
+      [
+        "Edumillionaire Web",
+        "6.60%",
+        "0.59%",
+        "0.48%",
+        "3.45%",
+        "0.03%",
+        "0.03%",
+        "-3.15%",
+        "-0.56%",
+        "-0.45%",
+        "▼ Declined"
+      ],
+      [
+        "Football Frenzy Web",
+        "11.06%",
+        "38.38%",
+        "31.07%",
+        "3.37%",
+        "0.14%",
+        "0.09%",
+        "-7.69%",
+        "-38.24%",
+        "-30.98%",
+        "▼ Declined"
+      ],
+      [],
+      [
+        " h1-h3 2025 vs H1-H3 2026"
+      ],
+      [
+        "Product",
+        "Baseline (H3 2025)",
+        null,
+        null,
+        "Current (H3 2026) H1 - sept 2026",
+        null,
+        null,
+        "Change vs Baseline (pp)",
+        null,
+        null,
+        "Signal"
+      ],
+      [
+        "Product",
+        "DAU/MAU",
+        "D7",
+        "D30",
+        "DAU/MAU",
+        "D7",
+        "D30",
+        "DAU/MAU",
+        "D7",
+        "D30",
+        "Status (DAU/MAU)"
+      ],
+      [
+        "Football Mania Web",
+        "8.32%",
+        "7.65%",
+        "4.88%",
+        "8.49%",
+        "16.57%",
+        "0.23%",
+        "+0.17%",
+        "+8.92%",
+        "-4.65%",
+        "► Flat"
+      ],
+      [
+        "Football Mania Mobile",
+        "3.80%",
+        "0.99%",
+        "0.37%",
+        "3.82%",
+        "2.44%",
+        "1.13%",
+        "+0.02%",
+        "+1.45%",
+        "+0.76%",
+        "► Flat"
+      ],
+      [
+        "2CanPlay Web",
+        "3.27%",
+        "0.08%",
+        "0.04%",
+        "4.05%",
+        "0.36%",
+        "0.23%",
+        "+0.78%",
+        "+0.28%",
+        "+0.19%",
+        "▲ Improved"
+      ],
+      [
+        "2CanPlay Mobile",
+        "11.80%",
+        "1.76%",
+        "0.42%",
+        "2.95%",
+        "1.34%",
+        "0.39%",
+        "-8.85%",
+        "-0.42%",
+        "-0.03%",
+        "▼ Declined"
+      ],
+      [
+        "Spin n Win Web",
+        "3.44%",
+        "0.82%",
+        "0.68%",
+        "3.38%",
+        "0.55%",
+        "0.41%",
+        "-0.06%",
+        "-0.27%",
+        "-0.27%",
+        "► Flat"
+      ],
+      [
+        "Wheel of Fortune Web",
+        "19.01%",
+        "6.70%",
+        "3.83%",
+        "11.39%",
+        "2.97%",
+        "1.88%",
+        "-7.62%",
+        "-3.73%",
+        "-1.95%",
+        "▼ Declined"
+      ],
+      [
+        "Edumillionaire Web",
+        "33.30%",
+        "3.70%",
+        "3.29%",
+        "3.04%",
+        "0.46%",
+        "0.34%",
+        "-30.26%",
+        "-3.24%",
+        "-2.95%",
+        "▼ Declined"
+      ],
+      [
+        "Football Frenzy Web",
+        "10.73%",
+        "42.7",
+        "33.66%",
+        "10.73%",
+        "0.14%",
+        "0.10%",
+        "0.00%",
+        "-4269.86%",
+        "-33.56%",
+        "► Flat"
+      ]
+    ]
+  },
+  "Product Status": {
+    "created_time": "2026-12-05T08:55:55.116Z",
+    "modified_time": "2026-12-05T08:59:03.145Z",
+    "range": "'Product Status'!A1:AD110",
+    "majorDimension": "ROWS",
+    "values": [
+      [
+        "Hypothesis-Driven Product Development: (Bringing Quality experiments into the product pipeline)"
+      ],
+      [],
+      [
+        "Product",
+        "Feature/Experiment",
+        "Status",
+        "Engineer",
+        "Due for Launch",
+        "Column 6",
+        "Column 7"
+      ],
+      [
+        "2CanPlay Web & Mobile",
+        "Welcome Bonuses and Subscription removal on web and mobile",
+        "Launched",
+        "Tomiwa and Elizabeth",
+        "N/A"
+      ],
+      [
+        null,
+        "Weekly Payout Automation",
+        "Launched",
+        "Tomiwa.",
+        "N/A"
+      ],
+      [
+        null,
+        "SSL (Single sign-in) for security",
+        "Launched",
+        "Adedoyin",
+        "N/A"
+      ],
+      [
+        null,
+        "OTP + PIN security flow, subscription removal.",
+        "Launched",
+        "Ovie, Elizabeth, Olumide",
+        "June"
+      ],
+      [
+        null,
+        "Secure leaderboard validation and Anti cheating Controls (Hashing)",
+        "Launched",
+        "Tomiwa and Elizabeth",
+        "July"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n",
+        "Launched",
+        "Tomiwa and Elizabeth",
+        "October"
+      ],
+      [
+        null,
+        "Daily Activity/ Levels system for stickineses wired with push notification; Target- +20% return-to-app rate",
+        "Launched",
+        "Elizabeth",
+        "November"
+      ],
+      [
+        null,
+        "Store implementation for bulk Lives and purchase.",
+        "Launched",
+        "Tomiwa",
+        "November"
+      ],
+      [
+        null,
+        "International Market Launch (Suadi Arabia and South Africa)",
+        "Launched",
+        "Tomiwa",
+        "November"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [
+        null,
+        "Airtel Leaderboard",
+        "Launched"
+      ],
+      [
+        null,
+        "Multiplayer requirment set (Duel- 1v1 and Group)",
+        "Design Phase"
+      ],
+      [
+        null,
+        "Streaks",
+        "Launched"
+      ],
+      [],
+      [
+        "Football Mania Web & Mobile",
+        "Welcome Bonuses, and Subscription removal on web and mobile",
+        "Launched",
+        "Tomiwa, Segun",
+        "N/A"
+      ],
+      [
+        null,
+        "Weekly Payout Automation",
+        "Launched",
+        "Tomiwa",
+        "N/A"
+      ],
+      [
+        null,
+        "SSL (Single sign-in) for security",
+        "Launched",
+        "Adedoyin",
+        "N/A"
+      ],
+      [
+        null,
+        "Web UI update to mobile version",
+        "Launched",
+        "Tomiwa",
+        "N/A"
+      ],
+      [
+        null,
+        "OTP + PIN security flow",
+        "Launched",
+        "Tobi, Segun",
+        "June"
+      ],
+      [
+        null,
+        "World-cup build + livescore",
+        "Launched",
+        "Tomiwa, Segun, Adedoyin",
+        "June"
+      ],
+      [
+        null,
+        "Iteration to the OTP + PIN flow",
+        "Launched",
+        null,
+        "June"
+      ],
+      [
+        null,
+        "Secure leaderboard validation and Anti cheating Controls (Hashing)",
+        "Launched",
+        null,
+        "July"
+      ],
+      [
+        null,
+        null,
+        "Launched",
+        null,
+        "August"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n(Web)",
+        "Launched",
+        "Tomiwa",
+        "October"
+      ],
+      [
+        null,
+        "International Market Launch (Suadi Arabia and South Africa)",
+        "Launched",
+        "Tomiwa",
+        "November"
+      ],
+      [
+        null,
+        "Mobile App New Direction Set with product requirements ready for build. Blocked by Design resources.",
+        "Blocked",
+        "Segun"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [],
+      [
+        "Spin n Win",
+        "Weekly Payout Automation",
+        "Launched",
+        "Tomiwa",
+        "N/A"
+      ],
+      [
+        null,
+        "SSL (Single sign-in) for security",
+        "Launched",
+        "Adedoyin",
+        "N/A"
+      ],
+      [
+        null,
+        "Secure leaderboard validation and Anti cheating Controls (Hashing)",
+        "Launched"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n(Web)",
+        "Launched",
+        "Tomiwa",
+        "October"
+      ],
+      [
+        null,
+        "OTP + PIN security flow, subscription removal",
+        "Launched",
+        "Ovie, Elizabeth, Olumide",
+        "June"
+      ],
+      [
+        null,
+        "Store implementation for bulk Lives and purchase.",
+        "Launched",
+        "Tomiwa",
+        "November"
+      ],
+      [
+        null,
+        "Airtel Leaderboard",
+        "Launched"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [],
+      [
+        "Wheel of Fortune",
+        "Weekly Payout Automation",
+        "Launched",
+        "Tomiwa",
+        "N/A"
+      ],
+      [
+        null,
+        "SSL (Single sign-in) for security",
+        "Launched",
+        "Adedoyin",
+        "N/A"
+      ],
+      [
+        null,
+        "Weekly Payout reduction and user complaint address",
+        "Launched"
+      ],
+      [
+        null,
+        "Secure leaderboard validation and Anti cheating Controls (Hashing)",
+        "Launched"
+      ],
+      [
+        null,
+        "OTP + PIN security flow, Subscription removal",
+        "Launched",
+        "Ovie, Elizabeth, Olumide",
+        "June"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n(Web)",
+        "Launched",
+        "Tomiwa",
+        "October"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [],
+      [
+        "Football Frenzy",
+        "Additional Coins Package Tiers",
+        "Launched",
+        "Tobi ",
+        "N/A"
+      ],
+      [
+        null,
+        "SSL (Single sign-in) for security",
+        "Launched",
+        "Adedoyin",
+        "N/A"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n(Web)",
+        "Launched",
+        "Tomiwa",
+        "October"
+      ],
+      [
+        null,
+        "OTP + PIN security flow",
+        "Launched",
+        "Ovie, Elizabeth, Olumide",
+        "June"
+      ],
+      [
+        null,
+        "Airtel Leaderboard",
+        "Launched",
+        null,
+        "October"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [],
+      [
+        "Edumillionaire",
+        "Guest mode Play (Enjoy gameplay before commiting) for adoption",
+        "Launched",
+        "Ovie, Femi, Nelson",
+        "Sept-Oct"
+      ],
+      [
+        null,
+        "Secure leaderboard validation and Anti cheating Controls (Hashing)",
+        "Launched",
+        "Ovie"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n(Web)",
+        "Launched",
+        "Ovie",
+        "October"
+      ],
+      [
+        null,
+        "OTP + PIN security flow",
+        "Launched",
+        "Ovie, Elizabeth, Olumide",
+        "June"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [],
+      [
+        "Fifty-Fifty",
+        "Secure leaderboard validation and Anti cheating Controls (Hashing)",
+        "Launched",
+        "Tobi"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n(Web)",
+        "Launched",
+        "Tobi, Elizabeth",
+        "October"
+      ],
+      [
+        null,
+        "OTP + PIN security flow, Subscription removal",
+        "Launched",
+        "Tobi, Elizabeth",
+        "June"
+      ],
+      [
+        null,
+        "Independence Day Campaign",
+        "Launched",
+        "Tobi"
+      ],
+      [
+        null,
+        "Mobile Build",
+        "Launched",
+        "Elizabeth, Femi",
+        "November"
+      ],
+      [
+        null,
+        "Civic Quest Launch",
+        "Launched",
+        "Tobi, ELizabeth"
+      ],
+      [
+        null,
+        "International Market Launch (Suadi Arabia and South Africa)",
+        "Launched",
+        "Tomiwa, Tobi",
+        "November"
+      ],
+      [
+        null,
+        "Multiplayer requirment set (Duel- 1v1 and Group)",
+        "In Development",
+        "Tobi"
+      ],
+      [
+        null,
+        "Web Deployment to the Markov Games Store",
+        "Launched",
+        "Tobi"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [],
+      [
+        "Rep Your Club",
+        "Initial Web Build including Guest Play.",
+        "Launched",
+        "Ovie, Adedoyin",
+        "June 3rd"
+      ],
+      [
+        null,
+        "OTP + PIN, email verification, subscription removal.",
+        "Launched"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n(Web)",
+        "Launched",
+        "Tobi, Elizabeth",
+        "October"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [
+        "Cash Rush",
+        "Initial Web Build",
+        "Launched",
+        "Tobi, Adedoyin",
+        "June"
+      ],
+      [
+        null,
+        "OTP + PIN, Google Sign-in, email verificattion, subscription removal.",
+        "Launched"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n(Web)",
+        "Launched",
+        "Tobi, Elizabeth",
+        "October"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [
+        "Mind Quest",
+        "Initial Web Build includes Guest Play",
+        "Launched",
+        "Ovie, Femi ",
+        "June"
+      ],
+      [
+        null,
+        "Application Migration to the New Engine. Application stability\n(Web)",
+        "Launched",
+        "Ovie, Femi ",
+        "October"
+      ],
+      [
+        null,
+        "Minimum Points Requirment for Leaderboard rewards (hence protecting payout surges against what is payed in)",
+        "Launched"
+      ],
+      [],
+      [
+        "All Games ",
+        "H5 Page",
+        "Launched",
+        "Tobi",
+        "N/A"
+      ],
+      [
+        null,
+        "Markov Games Store",
+        "Launched",
+        "Opeyemi"
+      ],
+      [
+        null,
+        "Email Marketing",
+        "Launched"
+      ],
+      [
+        null,
+        "MTN VAS retargetting (All live MTN services)  ",
+        "Launched",
+        "Ifeoluwa"
+      ],
+      [
+        null,
+        "Airtel VAS retargetting",
+        "Launched"
+      ],
+      [],
+      [
+        "Ultimate Challenge",
+        "Initial build with design-ituitiveness",
+        "In Development",
+        "Kip, Opeyemi",
+        "July/August"
+      ],
+      [],
+      [
+        "Treasure Hunt",
+        "Mechanism and stability rework",
+        "Launched",
+        "Kip, Opeyemi"
+      ],
+      [],
+      [
+        "Akada360",
+        "Go Live",
+        "In UAT"
+      ]
+    ]
+  },
+  "Overall numbers": {
+    "created_time": "2026-12-05T08:55:55.116Z",
+    "modified_time": "2026-12-05T08:59:03.145Z",
+    "range": "'Overall numbers'!A1:AD110",
+    "majorDimension": "ROWS",
+    "values": [
+      [
+        "FINANCIAL  (30%)"
+      ],
+      [
+        "KPI / Objective",
+        "Quarterly Target",
+        "Baseline (EOY 2025- nov numbers)",
+        "Current Actual (H1, Jun 2026)",
+        "(Q3 2026)",
+        "Baseline( EOY -nov 2026 numbers)",
+        "EOY- nov 2025 → 2026",
+        "Status"
+      ],
+      [
+        "Achieve ≥10% improvement in key metrics (DAU/MAU, user retention) ",
+        ">2.5% metric increment quarterly",
+        "Football Mania Web:\n\nDAU/MAU 8.5%,\n\nD7/D30 = 9.75%/6.28%",
+        "Football Mania Web: DAU/MAU= 9.76%, D7/D30= 18.63%/13.27%",
+        "Football Mania Web: DAU/MAU= 8.32%, D7/D30= 7.65%/4.88%",
+        "Football Mania Web:\n\nDAU/MAU 8.3%,\n\nD7/D30 = 19.97%/16.22%",
+        "Football Mania Web:\n\nDAU/MAU 8.5% → 8.3%,\n\nD7/D30 = 9.75% → 19.97% / 6.28% → 16.22%",
+        "▼ 2.4%\n\n▲ 104.8%"
+      ],
+      [
+        null,
+        null,
+        "Football Mania Mobile:\n\nDAU/MAU 3.96%,\n\nD7/D30 = 0.99%/0.37%",
+        "Football Mania Mobile: DAU/MAU= 3.86, D7/D30= 2.44%/1.14%",
+        "Football Mania Mobile: DAU/MAU= 3.80%, D7/D30= 0.99%/0.37%",
+        "Football Mania Mobile:\n\nDAU/MAU 3.8%,\n\nD7/D30 = 2.37%/1.08%",
+        "Football Mania Mobile:\n\nDAU/MAU 3.96% → 3.8%,\n\nD7/D30 = 0.99% → 2.37% / 0.37% → 1.08%",
+        "▼4.0%\n\n▲ 139.4%"
+      ],
+      [
+        null,
+        null,
+        "2CanPlay Web:\n\nDAU/MAU 3.3%,\n\nD7/D30 = 0.07%/0.05%",
+        "2CanPlay Web: DAU/MAU= 4.13, D7/D30= 0.51%/0.28%",
+        "2CanPlay Web: DAU/MAU= 3.27%, D7/D30= 0.08%/0.04%",
+        "2CanPlay Web:\n\nDAU/MAU 4.9%,\n\nD7/D30 = 0.28%/0.24%",
+        "2CanPlay Web:\n\nDAU/MAU 3.3% → 4.9%,\n\nD7/D30 = 0.07% → 0.28% / 0.05% → 0.24%",
+        "▲ 48.5%\n\n▲ 300.0%"
+      ],
+      [
+        null,
+        null,
+        "2CanPlay Mobile:(app launched Dec)",
+        "2CanPlay Mobile: DAU/MAU= 2.87, D7/D30= 1.34%/0.39%",
+        "2CanPlay Mobile: DAU/MAU= 11.80%, D7/D30= 1.76%/0.42%",
+        "2CanPlay Mobile:\n\nDAU/MAU 3.0%,\n\nD7/D30 = 1.34%/0.38%",
+        "2CanPlay Mobile:\n\nDAU/MAU → 3.0%,\n\nD7/D30 =  → 1.34% / 0.38%",
+        "\"New in 2026\""
+      ],
+      [
+        null,
+        null,
+        "Spin n Win Web:\n\nDAU/MAU 3.63%,\n\nD7/D30 = 0.15%/0.08%",
+        "Spin n Win Web: DAU/MAU= 3.52%, D7/D30= 0.19%/0.10%",
+        "Spin n Win Web: DAU/MAU= 3.44%, D7/D30= 0.82%/0.68%",
+        "Spin n Win Web:\n\nDAU/MAU 3.43%,\n\nD7/D30 = 1.94%/0.95%",
+        "Spin n Win Web:\n\nDAU/MAU 3.63% → 3.43%,\n\nD7/D30 = 0.15% → 1.94% / 0.08% → 0.95%",
+        "▼ 5.5%\n\n▲ 1193.3%"
+      ],
+      [
+        null,
+        null,
+        "Wheel of Fortune Web:\n\nDAU/MAU 13.82%,\n\nD7/D30 = 1.29%/0.93%",
+        "Wheel of Fortune Web: DAU/MAU= 10.97%, D7/D30= 17.14%/17.14%",
+        "Wheel of Fortune Web: DAU/MAU= 19.01%, D7/D30= 6.70%/3.83%",
+        "Wheel of Fortune Web:\n\nDAU/MAU 0.43%,\n\nD7/D30 = 5.14%/3.37%",
+        "Wheel of Fortune Web:\n\nDAU/MAU 13.82% → 0.43%,\n\nD7/D30 = 1.29% → 5.14% / 0.93% → 3.37%",
+        "▼ 96.9%\n\n▲ 298.4%"
+      ],
+      [
+        null,
+        null,
+        "Edumillionaire Web:\n\nDAU/MAU 6.6%,\n\nD7/D30 = 0.59%/0.48%",
+        "Edumillionaire Web: DAU/MAU= 3.45%, D7/D30= 0.03%/0.03%",
+        "Edumillionaire Web: DAU/MAU= 33.30%, D7/D30= 3.70%/3.29%",
+        "Edumillionaire Web:\n\nDAU/MAU 3.31%,\n\nD7/D30 = 2.46%/1.77%",
+        "Edumillionaire Web:\n\nDAU/MAU 6.6% → 3.31%,\n\nD7/D30 = 0.59% → 2.46% / 0.48% → 1.77%",
+        "▼ 49.8%\n\n▲ 316.9%"
+      ],
+      [
+        null,
+        null,
+        "Football Frenzy Web:\n\nDAU/MAU 10.05%,\n\nD7/D30 = 37.81%/29.07%",
+        "Football Frenzy Web: DAU/MAU= 3.37%, D7/D30= 0.14%/0.09%",
+        "Football Frenzy Web: DAU/MAU= 10.73%, D7/D30= 42.7%/33.66%",
+        "Football Frenzy Web:\n\nDAU/MAU 3.4%,\n\nD7/D30 = 0.14%/0.10%",
+        "Football Frenzy Web:\n\nDAU/MAU 10.05% → 3.4%,\n\nD7/D30 = 37.81% → 0.14% / 29.07% → 0.10%",
+        "▼66.2%%\n\n▼ 99.6%"
+      ],
+      [
+        null,
+        null,
+        "Fifty-Fifty:\nDAU/MAU 15.51%,\nD7/D30 = 17.28%/19.6%",
+        null,
+        null,
+        "Fifty-Fifty:\nDAU/MAU 3.89%,\nD7/D30 = 0.14%/0.11%",
+        "Fifty-Fifty Web:\nDAU/MAU 15.51% → 3.89%\nD7/D30 = 17.28% → 0.14% / 19.6% → 0.11%",
+        "▼74.9%\n▼99.2%"
+      ],
+      [
+        "3X revenue growth attributable to experiments and dashboard-driven decisions by 31st Dec",
+        "300% revenue increment on 2025 baseline",
+        "Football Mania Web: N10,316,173",
+        "Football Mania Web: ₦5,949,197",
+        "Football Mania Web: ₦6,631,000",
+        "Football Mania Web: ₦15,379,119",
+        "Football Mania Web: Revenue ₦10.32M → ₦15.38M",
+        "▲ 125.9%"
+      ],
+      [
+        null,
+        null,
+        "Football Mania Mobile:₦948,328",
+        "Football Mania mobile: ₦6,195,952",
+        "Football Mania Mobile: ₦392,000",
+        "Football Mania Mobile: ₦10,069,233",
+        "Football Mania Mobile: Revenue ₦0.95M → ₦10.07M",
+        "▲ 961.8%"
+      ],
+      [
+        null,
+        null,
+        "2CanPlay Web:  N5,397,078",
+        "2CanPlay Web:  ₦5,271,924",
+        "2CanPlay Web: ₦3,029,000",
+        "2CanPlay Web: ₦11,812,910",
+        "2CanPlay Web: Revenue ₦5.40M → ₦11.81M",
+        "▲ 118.9%"
+      ],
+      [
+        null,
+        null,
+        "2CanPlay Mobile:₦ 0",
+        "2CanPlay Mobile:  -",
+        "2CanPlay Mobile: ₦1,032,000",
+        "2CanPlay Mobile: ₦3,254,900",
+        "2CanPlay Mobile: Revenue ₦0 → ₦3.25M (new in 2026)",
+        "n/a"
+      ],
+      [
+        null,
+        null,
+        "Spin n Win: ₦1,962,047",
+        "Spin n Win: 4,191,346",
+        "Spin n Win: ₦4,526,000",
+        "Spin n Win: ₦13,373,230",
+        "Spin n Win Web: Revenue ₦1.96M → ₦13.37M",
+        "▲ 581.6%"
+      ],
+      [
+        null,
+        null,
+        "Wheel of Fortune: ₦4,618,025",
+        "Wheel of Fortune: 3,061,841 ",
+        "Wheel of Fortune: ₦454,000",
+        "Wheel of Fortune: ₦3,711,991",
+        "Wheel of Fortune Web: Revenue ₦4.62M → ₦3.71M",
+        "▼ 19.6%"
+      ],
+      [
+        null,
+        null,
+        "Edumillionaire: ₦127,400",
+        "Edumillionaire: 212,398",
+        "Edumillionaire: ₦82,000",
+        "Edumillionaire: ₦373,300",
+        "EduMillionaire Web: Revenue ₦0.13M → ₦0.37M",
+        "▲ 193.0%"
+      ],
+      [
+        null,
+        null,
+        "Football Frenzy: ₦358,000",
+        "Football Frenzy: 907,400",
+        "Football Frenzy: ₦708,000",
+        "Football Frenzy: ₦1,827,100",
+        "Football Frenzy Web: Revenue ₦0.36M → ₦1.83M",
+        "▲ 410.4%"
+      ],
+      [
+        null,
+        null,
+        "Fifty-Fifty: ₦140,598",
+        "Fifty-Fifty: 145,396",
+        "Fifty-Fifty: ₦69,000",
+        "Fifty-Fifty: ₦572,900",
+        "Fifty-Fifty Web: Revenue ₦0.14M → ₦0.57M",
+        "▲ 307.5%"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Cash Rush: ₦4,800",
+        "No EOY 2025 baseline; 2026 value ₦4,800",
+        "n/a"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "MindQuest: ₦1,200",
+        "No EOY 2025 baseline; 2026 value ₦1,200",
+        "n/a"
+      ],
+      [
+        "Achieve ≥1.2X improvement in VAS revenue attributable to dashboard-driven decisions by 31st Dec",
+        "120% NET revenue increment on 2025 baseline",
+        "4.7 billion",
+        "57% net growth- 2.7 billion",
+        null,
+        "4.7 billion",
+        null,
+        "Nil"
+      ]
+    ]
+  }
+}

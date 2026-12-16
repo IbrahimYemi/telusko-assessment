@@ -1,0 +1,115 @@
+{
+  "app": {
+    "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+    "name": "Football Frenzy",
+    "slug": "football-frenzy",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/leaderboards",
+  "extracted_at": "2026-12-15T13:02:50.791193+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16a00-2e49-7382-8127-255e13d8c12f",
+        "app_id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+        "app": {
+          "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+          "name": "Football Frenzy",
+          "slug": "football-frenzy",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "Football Frenzy AIRTEL Weekly",
+        "scope": "global",
+        "audience_rules": {
+          "countries": [],
+          "telco_providers": [
+            "airtel"
+          ]
+        },
+        "entry_rules": [],
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative",
+          "accepts_collectibles": false
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-10-18T00:00",
+          "recurrence": "continuous",
+          "winner_count": 10,
+          "duration_seconds": 604800
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 10,
+        "is_active": true,
+        "can_permanently_delete": false,
+        "created_at": "2026-10-23T18:22:39.000000Z",
+        "updated_at": "2026-10-26T19:36:28.000000Z"
+      },
+      {
+        "id": "01a169ff-9b3e-719d-9a0c-048883435456",
+        "app_id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+        "app": {
+          "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+          "name": "Football Frenzy",
+          "slug": "football-frenzy",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "Football Frenzy Weekly",
+        "scope": "global",
+        "audience_rules": {
+          "countries": [],
+          "telco_providers": [
+            "mtn",
+            "glo",
+            "9mobile"
+          ]
+        },
+        "entry_rules": [],
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative",
+          "accepts_collectibles": false
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-10-18T00:00",
+          "recurrence": "continuous",
+          "winner_count": 10,
+          "duration_seconds": 604800
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 10,
+        "is_active": true,
+        "can_permanently_delete": false,
+        "created_at": "2026-10-23T18:22:01.000000Z",
+        "updated_at": "2026-10-26T19:36:52.000000Z"
+      }
+    ]
+  }
+}

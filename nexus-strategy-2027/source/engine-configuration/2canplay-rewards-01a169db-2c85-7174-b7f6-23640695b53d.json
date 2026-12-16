@@ -1,0 +1,270 @@
+{
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "leaderboard": "2Canplay Weekly",
+  "route": "/app/leaderboards/01a169db-2c85-7174-b7f6-23640695b53d/reward-rules",
+  "extracted_at": "2026-12-15T13:04:54.480222+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16e61-9521-723c-9437-804cb8d88274",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 1,
+        "rank_to": 1,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      },
+      {
+        "id": "01a16e61-9521-723c-9437-804cb8e63b74",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 2,
+        "rank_to": 2,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      },
+      {
+        "id": "01a16e61-9521-723c-9437-804cb9d2d787",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 3,
+        "rank_to": 3,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      },
+      {
+        "id": "01a16e61-9521-723c-9437-804cba125e1d",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 4,
+        "rank_to": 4,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      },
+      {
+        "id": "01a16e61-9521-723c-9437-804cba59f871",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 5,
+        "rank_to": 5,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      },
+      {
+        "id": "01a16e61-9521-723c-9437-804cbb112c06",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 6,
+        "rank_to": 6,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      },
+      {
+        "id": "01a16e61-9521-723c-9437-804cbb63bed9",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 7,
+        "rank_to": 7,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      },
+      {
+        "id": "01a16e61-9521-723c-9437-804cbc33f46e",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 8,
+        "rank_to": 8,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      },
+      {
+        "id": "01a16e61-9521-723c-9437-804cbc462c75",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 9,
+        "rank_to": 9,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      },
+      {
+        "id": "01a16e61-9521-723c-9437-804cbc861953",
+        "leaderboard_id": "01a169db-2c85-7174-b7f6-23640695b53d",
+        "leaderboard": {
+          "id": "01a169db-2c85-7174-b7f6-23640695b53d",
+          "name": "2Canplay Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 10,
+        "rank_to": 10,
+        "minimum_score": 35000,
+        "quantity": 70,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:47:31.000000Z",
+        "updated_at": "2026-10-24T14:47:31.000000Z"
+      }
+    ]
+  }
+}

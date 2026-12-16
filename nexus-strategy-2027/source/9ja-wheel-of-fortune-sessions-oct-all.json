@@ -1,0 +1,109 @@
+{
+  "extracted_at": "2026-12-15T10:50:14.063052+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "app": {
+    "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+    "name": "9ja Wheel of Fortune",
+    "slug": "9ja-wheel-of-fortune",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 397,
+        "unique_players_count": 20,
+        "completed_sessions": 197,
+        "active_sessions": 0,
+        "completion_rate_percent": 49.6,
+        "pass_rate_percent": 51.8,
+        "average_score": 217.1,
+        "total_questions": 3800,
+        "accuracy_percent": 54.7,
+        "average_response_time_ms": 2779,
+        "total_points": 35540,
+        "powerups_used": 0,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 397,
+        "vas_sessions": 14,
+        "regular_sessions": 383,
+        "vas_players_count": 1,
+        "regular_players_count": 19,
+        "unique_ip_addresses_count": 33,
+        "shared_ip_addresses_count": 3
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 17
+        },
+        {
+          "status": "completed",
+          "total": 197
+        },
+        {
+          "status": "failed",
+          "total": 183
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-26",
+          "sessions": 20,
+          "completed": 1,
+          "average_score": 30.4
+        },
+        {
+          "date": "2026-10-27",
+          "sessions": 39,
+          "completed": 17,
+          "average_score": 237.9
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 18,
+          "completed": 1,
+          "average_score": 19.4
+        },
+        {
+          "date": "2026-10-29",
+          "sessions": 77,
+          "completed": 33,
+          "average_score": 130.2
+        },
+        {
+          "date": "2026-10-30",
+          "sessions": 138,
+          "completed": 97,
+          "average_score": 293.2
+        },
+        {
+          "date": "2026-10-31",
+          "sessions": 105,
+          "completed": 48,
+          "average_score": 242.6
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "general",
+          "attempts": 3800,
+          "accuracy_percent": 54.7,
+          "average_response_time_ms": 2779
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

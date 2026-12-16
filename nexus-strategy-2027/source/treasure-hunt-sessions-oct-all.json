@@ -1,0 +1,87 @@
+{
+  "extracted_at": "2026-12-15T10:50:40.598125+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "app": {
+    "id": "716fa5ff-af89-43d0-a58b-41e0c5b39eb0",
+    "name": "Treasure Hunt",
+    "slug": "treasure-hunt",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 31,
+        "unique_players_count": 7,
+        "completed_sessions": 28,
+        "active_sessions": 0,
+        "completion_rate_percent": 90.3,
+        "pass_rate_percent": 100,
+        "average_score": 9.7,
+        "total_questions": 280,
+        "accuracy_percent": 10.7,
+        "average_response_time_ms": 1611,
+        "total_points": 300,
+        "powerups_used": 0,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 0,
+        "vas_sessions": 0,
+        "regular_sessions": 31,
+        "vas_players_count": 0,
+        "regular_players_count": 7,
+        "unique_ip_addresses_count": 7,
+        "shared_ip_addresses_count": 0
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 3
+        },
+        {
+          "status": "completed",
+          "total": 28
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-27",
+          "sessions": 2,
+          "completed": 2,
+          "average_score": 5
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 7,
+          "completed": 7,
+          "average_score": 8.6
+        },
+        {
+          "date": "2026-10-29",
+          "sessions": 22,
+          "completed": 19,
+          "average_score": 10.5
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "general",
+          "attempts": 280,
+          "accuracy_percent": 10.7,
+          "average_response_time_ms": 1611
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

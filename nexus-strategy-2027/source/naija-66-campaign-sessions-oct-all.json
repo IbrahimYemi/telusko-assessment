@@ -1,0 +1,117 @@
+{
+  "extracted_at": "2026-12-15T10:50:35.534539+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "app": {
+    "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+    "name": "Naija-66-campaign",
+    "slug": "naija-66-campaign",
+    "platform_type": "web",
+    "is_active": false,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 6761,
+        "unique_players_count": 681,
+        "completed_sessions": 6613,
+        "active_sessions": 0,
+        "completion_rate_percent": 97.8,
+        "pass_rate_percent": 100,
+        "average_score": 6.8,
+        "total_questions": 72743,
+        "accuracy_percent": 63.6,
+        "average_response_time_ms": 5551,
+        "total_points": 46283,
+        "powerups_used": 0,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 0,
+        "vas_sessions": 0,
+        "regular_sessions": 6761,
+        "vas_players_count": 0,
+        "regular_players_count": 681,
+        "unique_ip_addresses_count": 0,
+        "shared_ip_addresses_count": 0
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 148
+        },
+        {
+          "status": "completed",
+          "total": 6613
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-01",
+          "sessions": 6761,
+          "completed": 6613,
+          "average_score": 6.8
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "independence",
+          "attempts": 33689,
+          "accuracy_percent": 65.7,
+          "average_response_time_ms": 5581
+        },
+        {
+          "category": "N-Nigeria_Heritage_Fact_Bank",
+          "attempts": 20309,
+          "accuracy_percent": 55.3,
+          "average_response_time_ms": 5655
+        },
+        {
+          "category": "2 Options -01_Nigeria_History_Independence_Common_Facts",
+          "attempts": 7147,
+          "accuracy_percent": 68.7,
+          "average_response_time_ms": 5713
+        },
+        {
+          "category": "06_Nigeria_Sports_Arts_Entertainment_Common_Facts_V4_Clean",
+          "attempts": 3957,
+          "accuracy_percent": 61.9,
+          "average_response_time_ms": 5215
+        },
+        {
+          "category": "02_Nigeria_States_Geography_Common_Facts_",
+          "attempts": 3769,
+          "accuracy_percent": 77,
+          "average_response_time_ms": 4741
+        },
+        {
+          "category": "03_Nigeria_Culture_Peoples_Languages_Common_Facts",
+          "attempts": 1833,
+          "accuracy_percent": 71.8,
+          "average_response_time_ms": 5317
+        },
+        {
+          "category": "04_Nigeria_Food_Fashion_Lifestyle_Common_Facts",
+          "attempts": 1536,
+          "accuracy_percent": 69.7,
+          "average_response_time_ms": 5729
+        },
+        {
+          "category": "07_Nigeria_Education",
+          "attempts": 503,
+          "accuracy_percent": 55.5,
+          "average_response_time_ms": 6044
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

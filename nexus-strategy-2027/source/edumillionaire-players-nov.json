@@ -1,0 +1,101 @@
+{
+  "extracted_at": "2026-12-15T10:43:15.289797+00:00",
+  "route": "/app/players",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "per_page": 1
+  },
+  "app": {
+    "id": "50c13570-9e74-4f5b-8e44-9424ff328637",
+    "name": "EduMillionaire",
+    "slug": "edumillionaire",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "meta": {
+      "current_page": 1,
+      "per_page": 1,
+      "total": 161785,
+      "last_page": 161785,
+      "from": 1,
+      "to": 1
+    },
+    "summary": {
+      "period_days": 30,
+      "period_from": "2026-11-01",
+      "period_to": "2026-11-30",
+      "total_players": 161785,
+      "new_players": 80071,
+      "active_players": 1037,
+      "inactive_players": 160748,
+      "engaged_players": 1237,
+      "never_played_players": 160548,
+      "returning_players": 488,
+      "vas_players": 141450,
+      "non_vas_players": 20335,
+      "total_sessions": 5877,
+      "average_sessions_per_player": 0,
+      "active_rate_percent": 0.6,
+      "engagement_rate_percent": 0.8,
+      "returning_rate_percent": 39.5,
+      "wallet_balances": [
+        {
+          "currency": "NGN",
+          "balance_minor": 1034800
+        }
+      ],
+      "registration_channels": [
+        {
+          "channel": "phone",
+          "players": 161782,
+          "share_percent": 100
+        },
+        {
+          "channel": "store",
+          "players": 3,
+          "share_percent": 0
+        }
+      ],
+      "sign_up_channels": [
+        {
+          "channel": "web",
+          "players": 161785,
+          "share_percent": 100
+        }
+      ],
+      "play_channels": [
+        {
+          "mix": "mobile_only",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "web_only",
+          "players": 1037,
+          "share_percent": 0.6
+        },
+        {
+          "mix": "both",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "other",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "none",
+          "players": 160748,
+          "share_percent": 99.4
+        }
+      ]
+    }
+  }
+}

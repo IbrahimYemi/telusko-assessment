@@ -1,0 +1,234 @@
+{
+  "app": {
+    "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+    "name": "Football Mania",
+    "slug": "football-mania",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/leaderboards",
+  "extracted_at": "2026-12-15T13:02:57.388987+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a169fd-33dd-714b-83a5-fbbda48e147b",
+        "app_id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+        "app": {
+          "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+          "name": "Football Mania",
+          "slug": "football-mania",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "Football Mania AIRTEL daily",
+        "scope": "global",
+        "audience_rules": {
+          "countries": [],
+          "telco_providers": [
+            "airtel"
+          ]
+        },
+        "entry_rules": {
+          "age_gt": null,
+          "age_lt": null,
+          "gender": null,
+          "registration_days_gt": null,
+          "registration_days_lt": null
+        },
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative",
+          "accepts_collectibles": false
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-10-23T00:00",
+          "recurrence": "continuous",
+          "winner_count": 5,
+          "duration_seconds": 86400
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 10,
+        "is_active": false,
+        "can_permanently_delete": false,
+        "created_at": "2026-10-23T18:19:23.000000Z",
+        "updated_at": "2026-11-02T08:23:25.000000Z"
+      },
+      {
+        "id": "01a169fc-2e3e-7356-a3cc-4a86d57c7e96",
+        "app_id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+        "app": {
+          "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+          "name": "Football Mania",
+          "slug": "football-mania",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "Football Mania GLO daily",
+        "scope": "global",
+        "audience_rules": {
+          "countries": [],
+          "telco_providers": [
+            "glo"
+          ]
+        },
+        "entry_rules": {
+          "age_gt": null,
+          "age_lt": null,
+          "gender": null,
+          "registration_days_gt": null,
+          "registration_days_lt": null
+        },
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative",
+          "accepts_collectibles": false
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-10-23T00:00",
+          "recurrence": "continuous",
+          "winner_count": 5,
+          "duration_seconds": 86400
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 10,
+        "is_active": true,
+        "can_permanently_delete": false,
+        "created_at": "2026-10-23T18:18:17.000000Z",
+        "updated_at": "2026-10-30T15:49:03.000000Z"
+      },
+      {
+        "id": "01a169f8-86cb-71b0-951a-d870532eb3ed",
+        "app_id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+        "app": {
+          "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+          "name": "Football Mania",
+          "slug": "football-mania",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "Football Mania MTN daily",
+        "scope": "global",
+        "audience_rules": {
+          "countries": [],
+          "telco_providers": [
+            "mtn"
+          ]
+        },
+        "entry_rules": {
+          "age_gt": null,
+          "age_lt": null,
+          "gender": null,
+          "registration_days_gt": null,
+          "registration_days_lt": 68,
+          "progression_level_ids": null
+        },
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative",
+          "accepts_collectibles": false
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-10-23T00:00",
+          "recurrence": "continuous",
+          "winner_count": 10,
+          "duration_seconds": 86400
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 10,
+        "is_active": true,
+        "can_permanently_delete": false,
+        "created_at": "2026-10-23T18:14:17.000000Z",
+        "updated_at": "2026-11-24T13:14:24.000000Z"
+      },
+      {
+        "id": "01a169f5-3b93-7297-9336-c7301fe1148e",
+        "app_id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+        "app": {
+          "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+          "name": "Football Mania",
+          "slug": "football-mania",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "Football Mania Weekly",
+        "scope": "global",
+        "audience_rules": {
+          "countries": [],
+          "telco_providers": [
+            "mtn",
+            "9mobile",
+            "airtel"
+          ]
+        },
+        "entry_rules": {
+          "age_gt": null,
+          "age_lt": null,
+          "gender": null,
+          "registration_days_gt": null,
+          "registration_days_lt": null
+        },
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative",
+          "accepts_collectibles": false
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-10-18T00:00",
+          "recurrence": "continuous",
+          "winner_count": 10,
+          "duration_seconds": 604800
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 10,
+        "is_active": true,
+        "can_permanently_delete": false,
+        "created_at": "2026-10-23T18:10:41.000000Z",
+        "updated_at": "2026-10-30T15:49:18.000000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "app": {
+    "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+    "name": "Naija-66-campaign",
+    "slug": "naija-66-campaign",
+    "platform_type": "web",
+    "is_active": false,
+    "theme": null
+  },
+  "route": "/app/powerups",
+  "extracted_at": "2026-12-15T13:03:14.419366+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": []
+  }
+}

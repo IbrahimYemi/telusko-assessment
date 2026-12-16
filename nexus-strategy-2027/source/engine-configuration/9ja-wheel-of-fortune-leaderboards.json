@@ -1,0 +1,61 @@
+{
+  "app": {
+    "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+    "name": "9ja Wheel of Fortune",
+    "slug": "9ja-wheel-of-fortune",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/leaderboards",
+  "extracted_at": "2026-12-15T13:02:12.336292+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a169fe-650b-7331-8666-2afbdf593deb",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "experience_id": null,
+        "experience": null,
+        "event_id": null,
+        "event": null,
+        "community_id": null,
+        "community": null,
+        "parent_leaderboard_id": null,
+        "name": "Wheel Of Fortune Weekly",
+        "scope": "global",
+        "audience_rules": [],
+        "entry_rules": [],
+        "ranking_config": {
+          "direction": "desc",
+          "score_strategy": "cumulative",
+          "accepts_collectibles": false
+        },
+        "cycle_config": {
+          "timezone": "Africa/Lagos",
+          "starts_at": "2026-10-18T00:00",
+          "recurrence": "continuous",
+          "winner_count": 10,
+          "duration_seconds": 604800
+        },
+        "settlement_mode": "automatic",
+        "final_action": "direct_credit",
+        "notifications_enabled": true,
+        "minimum_entry_score": 10,
+        "is_active": true,
+        "can_permanently_delete": false,
+        "created_at": "2026-10-23T18:20:42.000000Z",
+        "updated_at": "2026-10-26T11:37:23.000000Z"
+      }
+    ]
+  }
+}

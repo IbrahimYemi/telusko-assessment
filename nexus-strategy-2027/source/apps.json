@@ -1,0 +1,119 @@
+{
+  "success": true,
+  "status": 200,
+  "message": "Success",
+  "data": [
+    {
+      "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+      "name": "2CanPlay",
+      "slug": "2canplay",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+      "name": "9ja Wheel of Fortune",
+      "slug": "9ja-wheel-of-fortune",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+      "name": "Cash Rush",
+      "slug": "cash-rush",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "50c13570-9e74-4f5b-8e44-9424ff328637",
+      "name": "EduMillionaire",
+      "slug": "edumillionaire",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "01a10bb7-266f-7081-a54d-9e25278a0182",
+      "name": "Fifity Fifity International",
+      "slug": "fifty-fifty-intl",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+      "name": "Fifty-Fifty",
+      "slug": "fifty-fifty",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+      "name": "Football Frenzy",
+      "slug": "football-frenzy",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+      "name": "Football Mania",
+      "slug": "football-mania",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+      "name": "MindQuest",
+      "slug": "mindquest",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+      "name": "Naija-66-campaign",
+      "slug": "naija-66-campaign",
+      "platform_type": "web",
+      "is_active": false,
+      "theme": null
+    },
+    {
+      "id": "01a0d883-30ba-732a-ac9b-548b550bb061",
+      "name": "Prod Test Environment",
+      "slug": "prod-test",
+      "platform_type": "web",
+      "is_active": false,
+      "theme": null
+    },
+    {
+      "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+      "name": "RepYourClub",
+      "slug": "repyourclub",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "fd41debf-2086-4dc8-975f-4e4fe228135b",
+      "name": "Spin n Win",
+      "slug": "spin-n-win",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    },
+    {
+      "id": "716fa5ff-af89-43d0-a58b-41e0c5b39eb0",
+      "name": "Treasure Hunt",
+      "slug": "treasure-hunt",
+      "platform_type": "web",
+      "is_active": true,
+      "theme": null
+    }
+  ]
+}

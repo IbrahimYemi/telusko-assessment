@@ -1,0 +1,148 @@
+{
+  "extracted_at": "2026-12-15T10:44:03.736849+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31",
+    "player_type": "regular"
+  },
+  "app": {
+    "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+    "name": "Football Mania",
+    "slug": "football-mania",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 4465,
+        "unique_players_count": 67,
+        "completed_sessions": 4387,
+        "active_sessions": 0,
+        "completion_rate_percent": 98.3,
+        "pass_rate_percent": 100,
+        "average_score": 68.2,
+        "total_questions": 43870,
+        "accuracy_percent": 68.8,
+        "average_response_time_ms": 7044,
+        "total_points": 304690,
+        "powerups_used": 518,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 1339500,
+        "vas_sessions": 0,
+        "regular_sessions": 4465,
+        "vas_players_count": 0,
+        "regular_players_count": 67,
+        "unique_ip_addresses_count": 197,
+        "shared_ip_addresses_count": 24
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 78
+        },
+        {
+          "status": "completed",
+          "total": 4387
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-26",
+          "sessions": 32,
+          "completed": 30,
+          "average_score": 30.3
+        },
+        {
+          "date": "2026-10-27",
+          "sessions": 697,
+          "completed": 653,
+          "average_score": 54.3
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 1011,
+          "completed": 1003,
+          "average_score": 69.5
+        },
+        {
+          "date": "2026-10-29",
+          "sessions": 1100,
+          "completed": 1084,
+          "average_score": 66
+        },
+        {
+          "date": "2026-10-30",
+          "sessions": 824,
+          "completed": 818,
+          "average_score": 72.7
+        },
+        {
+          "date": "2026-10-31",
+          "sessions": 801,
+          "completed": 799,
+          "average_score": 78.8
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "ligue-1",
+          "attempts": 6091,
+          "accuracy_percent": 63.2,
+          "average_response_time_ms": 7295
+        },
+        {
+          "category": "bundesliga",
+          "attempts": 6042,
+          "accuracy_percent": 65.7,
+          "average_response_time_ms": 7224
+        },
+        {
+          "category": "afcon",
+          "attempts": 5960,
+          "accuracy_percent": 78.1,
+          "average_response_time_ms": 6678
+        },
+        {
+          "category": "la-liga",
+          "attempts": 5958,
+          "accuracy_percent": 66.6,
+          "average_response_time_ms": 7112
+        },
+        {
+          "category": "uefa",
+          "attempts": 5895,
+          "accuracy_percent": 68.6,
+          "average_response_time_ms": 6992
+        },
+        {
+          "category": "serie-a",
+          "attempts": 5866,
+          "accuracy_percent": 67,
+          "average_response_time_ms": 7092
+        },
+        {
+          "category": "premier-league",
+          "attempts": 5864,
+          "accuracy_percent": 68.4,
+          "average_response_time_ms": 7081
+        },
+        {
+          "category": "world-cup",
+          "attempts": 2194,
+          "accuracy_percent": 80.6,
+          "average_response_time_ms": 6563
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

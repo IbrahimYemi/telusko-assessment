@@ -1,0 +1,96 @@
+{
+  "extracted_at": "2026-12-15T10:44:43.237254+00:00",
+  "route": "/app/players",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "per_page": 1
+  },
+  "app": {
+    "id": "fd41debf-2086-4dc8-975f-4e4fe228135b",
+    "name": "Spin n Win",
+    "slug": "spin-n-win",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "meta": {
+      "current_page": 1,
+      "per_page": 1,
+      "total": 519232,
+      "last_page": 519232,
+      "from": 1,
+      "to": 1
+    },
+    "summary": {
+      "period_days": 30,
+      "period_from": "2026-11-01",
+      "period_to": "2026-11-30",
+      "total_players": 519233,
+      "new_players": 213312,
+      "active_players": 9740,
+      "inactive_players": 509493,
+      "engaged_players": 11671,
+      "never_played_players": 507562,
+      "returning_players": 6832,
+      "vas_players": 499736,
+      "non_vas_players": 19497,
+      "total_sessions": 70589,
+      "average_sessions_per_player": 0.1,
+      "active_rate_percent": 1.9,
+      "engagement_rate_percent": 2.2,
+      "returning_rate_percent": 58.5,
+      "wallet_balances": [
+        {
+          "currency": "NGN",
+          "balance_minor": 2533900
+        }
+      ],
+      "registration_channels": [
+        {
+          "channel": "phone",
+          "players": 519233,
+          "share_percent": 100
+        }
+      ],
+      "sign_up_channels": [
+        {
+          "channel": "web",
+          "players": 519233,
+          "share_percent": 100
+        }
+      ],
+      "play_channels": [
+        {
+          "mix": "mobile_only",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "web_only",
+          "players": 9740,
+          "share_percent": 1.9
+        },
+        {
+          "mix": "both",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "other",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "none",
+          "players": 509493,
+          "share_percent": 98.1
+        }
+      ]
+    }
+  }
+}

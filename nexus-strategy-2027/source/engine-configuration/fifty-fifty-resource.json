@@ -1,0 +1,48 @@
+{
+  "app": {
+    "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+    "name": "Fifty-Fifty",
+    "slug": "fifty-fifty",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/resource",
+  "extracted_at": "2026-12-15T13:02:45.920035+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "id": "01a0d499-d497-7213-975b-988c0d52c9cd",
+      "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+      "app": {
+        "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+        "name": "Fifty-Fifty",
+        "slug": "fifty-fifty",
+        "platform_type": "web",
+        "is_active": true
+      },
+      "tenant_resource_id": "01a0a623-4a4f-7144-8c80-a3a92adff05e",
+      "tenant_resource": {
+        "id": "01a0a623-4a4f-7144-8c80-a3a92adff05e",
+        "is_active": true
+      },
+      "resource_definition": {
+        "id": "01a0a5f1-03eb-72db-9b9a-0fe761956602",
+        "name": "Lives",
+        "slug": "lives",
+        "type": "consumable",
+        "is_active": true
+      },
+      "player_starting_balance": 6,
+      "grants_starting_balance_to_guests": false,
+      "gameplay_config": [],
+      "price_minor": 50,
+      "price_currency": "NGN",
+      "is_purchasable": true,
+      "created_at": "2026-09-24T18:07:26.000000Z",
+      "updated_at": "2026-09-30T08:54:51.000000Z"
+    }
+  }
+}

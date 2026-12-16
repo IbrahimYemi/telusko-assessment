@@ -1,0 +1,101 @@
+{
+  "extracted_at": "2026-12-15T10:42:42.763564+00:00",
+  "route": "/app/players",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "per_page": 1
+  },
+  "app": {
+    "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+    "name": "9ja Wheel of Fortune",
+    "slug": "9ja-wheel-of-fortune",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "meta": {
+      "current_page": 1,
+      "per_page": 1,
+      "total": 3063,
+      "last_page": 3063,
+      "from": 1,
+      "to": 1
+    },
+    "summary": {
+      "period_days": 30,
+      "period_from": "2026-11-01",
+      "period_to": "2026-11-30",
+      "total_players": 3063,
+      "new_players": 1194,
+      "active_players": 79,
+      "inactive_players": 2984,
+      "engaged_players": 143,
+      "never_played_players": 2920,
+      "returning_players": 112,
+      "vas_players": 2695,
+      "non_vas_players": 368,
+      "total_sessions": 7425,
+      "average_sessions_per_player": 2.4,
+      "active_rate_percent": 2.6,
+      "engagement_rate_percent": 4.7,
+      "returning_rate_percent": 78.3,
+      "wallet_balances": [
+        {
+          "currency": "NGN",
+          "balance_minor": 4721500
+        }
+      ],
+      "registration_channels": [
+        {
+          "channel": "phone",
+          "players": 3059,
+          "share_percent": 99.9
+        },
+        {
+          "channel": "store",
+          "players": 4,
+          "share_percent": 0.1
+        }
+      ],
+      "sign_up_channels": [
+        {
+          "channel": "web",
+          "players": 3063,
+          "share_percent": 100
+        }
+      ],
+      "play_channels": [
+        {
+          "mix": "mobile_only",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "web_only",
+          "players": 79,
+          "share_percent": 2.6
+        },
+        {
+          "mix": "both",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "other",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "none",
+          "players": 2984,
+          "share_percent": 97.4
+        }
+      ]
+    }
+  }
+}

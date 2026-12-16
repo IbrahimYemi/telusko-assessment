@@ -1,0 +1,90 @@
+{
+  "extracted_at": "2026-12-15T10:44:57.519488+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "player_type": "regular"
+  },
+  "app": {
+    "id": "716fa5ff-af89-43d0-a58b-41e0c5b39eb0",
+    "name": "Treasure Hunt",
+    "slug": "treasure-hunt",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 9,
+        "unique_players_count": 4,
+        "completed_sessions": 9,
+        "active_sessions": 0,
+        "completion_rate_percent": 100,
+        "pass_rate_percent": 100,
+        "average_score": 13.3,
+        "total_questions": 90,
+        "accuracy_percent": 13.3,
+        "average_response_time_ms": 2343,
+        "total_points": 120,
+        "powerups_used": 0,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 0,
+        "vas_sessions": 0,
+        "regular_sessions": 9,
+        "vas_players_count": 0,
+        "regular_players_count": 4,
+        "unique_ip_addresses_count": 4,
+        "shared_ip_addresses_count": 0
+      },
+      "status_distribution": [
+        {
+          "status": "completed",
+          "total": 9
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-11-22",
+          "sessions": 2,
+          "completed": 2,
+          "average_score": 10
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 3,
+          "completed": 3,
+          "average_score": 13.3
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 1,
+          "completed": 1,
+          "average_score": 40
+        },
+        {
+          "date": "2026-11-30",
+          "sessions": 3,
+          "completed": 3,
+          "average_score": 6.7
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "general",
+          "attempts": 90,
+          "accuracy_percent": 13.3,
+          "average_response_time_ms": 2343
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

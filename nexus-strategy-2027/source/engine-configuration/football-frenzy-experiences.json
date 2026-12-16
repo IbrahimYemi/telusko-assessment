@@ -1,0 +1,592 @@
+{
+  "app": {
+    "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+    "name": "Football Frenzy",
+    "slug": "football-frenzy",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/experiences",
+  "extracted_at": "2026-12-15T13:02:50.769073+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16da7-6db1-722b-880d-d08171d66d5c",
+        "app_id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+        "app": {
+          "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+          "name": "Football Frenzy",
+          "slug": "football-frenzy",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Football Frenzy Easy",
+        "slug": "football-frenzy-easy",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "cost": 100,
+            "type": "resource"
+          },
+          "scoring": {
+            "correct": 5
+          },
+          "session": {
+            "shuffle": false,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 300
+          },
+          "navigation": {
+            "category": null,
+            "language": "en",
+            "difficulty": 1,
+            "selectable_filters": [
+              "category"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 1,
+            "max_played": 50
+          }
+        },
+        "total_plays_allowed": 50,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": false,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 2928,
+        "unique_players_count": 456,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a1698a-7941-71d3-a228-78b31e18e66f",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Afcon",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4993,
+            "created_at": "2026-10-23T16:14:05.000000Z",
+            "updated_at": "2026-10-23T16:14:05.000000Z"
+          },
+          {
+            "id": "01a1698e-387d-712a-9e9a-59b75733e3e8",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Bundesliga",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5000,
+            "created_at": "2026-10-23T16:18:10.000000Z",
+            "updated_at": "2026-10-23T16:18:10.000000Z"
+          },
+          {
+            "id": "01a1698f-8600-70cf-8a67-2798c3cd59ed",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Liga",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4998,
+            "created_at": "2026-10-23T16:19:36.000000Z",
+            "updated_at": "2026-10-23T16:19:36.000000Z"
+          },
+          {
+            "id": "01a16990-da42-721c-8dac-8b375df889e0",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Ligue",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4998,
+            "created_at": "2026-10-23T16:21:03.000000Z",
+            "updated_at": "2026-10-23T16:21:03.000000Z"
+          },
+          {
+            "id": "01a16992-4278-701d-871c-88b040769f76",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Premier",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4999,
+            "created_at": "2026-10-23T16:22:35.000000Z",
+            "updated_at": "2026-10-23T16:22:35.000000Z"
+          },
+          {
+            "id": "01a16993-8b45-706f-aaf0-20ba75d0089c",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Serie-A",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5000,
+            "created_at": "2026-10-23T16:23:59.000000Z",
+            "updated_at": "2026-10-23T16:23:59.000000Z"
+          },
+          {
+            "id": "01a16994-dd77-71d4-b25d-b5520c1be538",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-UEFA",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5000,
+            "created_at": "2026-10-23T16:25:26.000000Z",
+            "updated_at": "2026-10-23T16:25:26.000000Z"
+          },
+          {
+            "id": "01a16996-3a9e-713a-bd81-c7f32e66e21e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-World Cup",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 0,
+            "created_at": "2026-10-23T16:26:55.000000Z",
+            "updated_at": "2026-10-23T16:26:55.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-10-24T11:24:11.000000Z",
+        "updated_at": "2026-11-10T07:05:02.000000Z"
+      },
+      {
+        "id": "01a16da8-90ce-7227-a359-a6a444a57056",
+        "app_id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+        "app": {
+          "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+          "name": "Football Frenzy",
+          "slug": "football-frenzy",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Football Frenzy Hard",
+        "slug": "football-frenzy-easy-copy-2",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "cost": 300,
+            "type": "resource"
+          },
+          "scoring": {
+            "correct": 15
+          },
+          "session": {
+            "shuffle": false,
+            "time_limit_seconds": 15,
+            "submission_grace_period_seconds": 300
+          },
+          "navigation": {
+            "category": null,
+            "language": "en",
+            "difficulty": 3,
+            "selectable_filters": [
+              "category"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 1,
+            "max_played": 50
+          }
+        },
+        "total_plays_allowed": 50,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": false,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 4032,
+        "unique_players_count": 120,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a1698a-7941-71d3-a228-78b31e18e66f",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Afcon",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4993,
+            "created_at": "2026-10-23T16:14:05.000000Z",
+            "updated_at": "2026-10-23T16:14:05.000000Z"
+          },
+          {
+            "id": "01a1698e-387d-712a-9e9a-59b75733e3e8",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Bundesliga",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5000,
+            "created_at": "2026-10-23T16:18:10.000000Z",
+            "updated_at": "2026-10-23T16:18:10.000000Z"
+          },
+          {
+            "id": "01a1698f-8600-70cf-8a67-2798c3cd59ed",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Liga",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4998,
+            "created_at": "2026-10-23T16:19:36.000000Z",
+            "updated_at": "2026-10-23T16:19:36.000000Z"
+          },
+          {
+            "id": "01a16990-da42-721c-8dac-8b375df889e0",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Ligue",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4998,
+            "created_at": "2026-10-23T16:21:03.000000Z",
+            "updated_at": "2026-10-23T16:21:03.000000Z"
+          },
+          {
+            "id": "01a16992-4278-701d-871c-88b040769f76",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Premier",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4999,
+            "created_at": "2026-10-23T16:22:35.000000Z",
+            "updated_at": "2026-10-23T16:22:35.000000Z"
+          },
+          {
+            "id": "01a16993-8b45-706f-aaf0-20ba75d0089c",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Serie-A",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5000,
+            "created_at": "2026-10-23T16:23:59.000000Z",
+            "updated_at": "2026-10-23T16:23:59.000000Z"
+          },
+          {
+            "id": "01a16994-dd77-71d4-b25d-b5520c1be538",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-UEFA",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5000,
+            "created_at": "2026-10-23T16:25:26.000000Z",
+            "updated_at": "2026-10-23T16:25:26.000000Z"
+          },
+          {
+            "id": "01a16996-3a9e-713a-bd81-c7f32e66e21e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-World Cup",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 0,
+            "created_at": "2026-10-23T16:26:55.000000Z",
+            "updated_at": "2026-10-23T16:26:55.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-10-24T11:25:26.000000Z",
+        "updated_at": "2026-11-10T07:05:12.000000Z"
+      },
+      {
+        "id": "01a16da7-a8e7-70b5-9282-76719d2615f8",
+        "app_id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+        "app": {
+          "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+          "name": "Football Frenzy",
+          "slug": "football-frenzy",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Football Frenzy Medium",
+        "slug": "football-frenzy-easy-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "cost": 200,
+            "type": "resource"
+          },
+          "scoring": {
+            "correct": 10
+          },
+          "session": {
+            "shuffle": false,
+            "time_limit_seconds": 12,
+            "submission_grace_period_seconds": 300
+          },
+          "navigation": {
+            "category": null,
+            "language": "en",
+            "difficulty": 2,
+            "selectable_filters": [
+              "category"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 1,
+            "max_played": 50
+          }
+        },
+        "total_plays_allowed": 50,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": false,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 430,
+        "unique_players_count": 133,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a1698a-7941-71d3-a228-78b31e18e66f",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Afcon",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4993,
+            "created_at": "2026-10-23T16:14:05.000000Z",
+            "updated_at": "2026-10-23T16:14:05.000000Z"
+          },
+          {
+            "id": "01a1698e-387d-712a-9e9a-59b75733e3e8",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Bundesliga",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5000,
+            "created_at": "2026-10-23T16:18:10.000000Z",
+            "updated_at": "2026-10-23T16:18:10.000000Z"
+          },
+          {
+            "id": "01a1698f-8600-70cf-8a67-2798c3cd59ed",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Liga",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4998,
+            "created_at": "2026-10-23T16:19:36.000000Z",
+            "updated_at": "2026-10-23T16:19:36.000000Z"
+          },
+          {
+            "id": "01a16990-da42-721c-8dac-8b375df889e0",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Ligue",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4998,
+            "created_at": "2026-10-23T16:21:03.000000Z",
+            "updated_at": "2026-10-23T16:21:03.000000Z"
+          },
+          {
+            "id": "01a16992-4278-701d-871c-88b040769f76",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Premier",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 4999,
+            "created_at": "2026-10-23T16:22:35.000000Z",
+            "updated_at": "2026-10-23T16:22:35.000000Z"
+          },
+          {
+            "id": "01a16993-8b45-706f-aaf0-20ba75d0089c",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-Serie-A",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5000,
+            "created_at": "2026-10-23T16:23:59.000000Z",
+            "updated_at": "2026-10-23T16:23:59.000000Z"
+          },
+          {
+            "id": "01a16994-dd77-71d4-b25d-b5520c1be538",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-UEFA",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5000,
+            "created_at": "2026-10-23T16:25:26.000000Z",
+            "updated_at": "2026-10-23T16:25:26.000000Z"
+          },
+          {
+            "id": "01a16996-3a9e-713a-bd81-c7f32e66e21e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Footballfrenzy-World Cup",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 0,
+            "created_at": "2026-10-23T16:26:55.000000Z",
+            "updated_at": "2026-10-23T16:26:55.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-10-24T11:24:26.000000Z",
+        "updated_at": "2026-11-10T07:05:22.000000Z"
+      }
+    ]
+  }
+}

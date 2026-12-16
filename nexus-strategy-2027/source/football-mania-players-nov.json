@@ -1,0 +1,96 @@
+{
+  "extracted_at": "2026-12-15T10:43:59.184492+00:00",
+  "route": "/app/players",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "per_page": 1
+  },
+  "app": {
+    "id": "e3f737c1-0296-4fab-8e23-1bebeb6425d9",
+    "name": "Football Mania",
+    "slug": "football-mania",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "meta": {
+      "current_page": 1,
+      "per_page": 1,
+      "total": 56723,
+      "last_page": 56723,
+      "from": 1,
+      "to": 1
+    },
+    "summary": {
+      "period_days": 30,
+      "period_from": "2026-11-01",
+      "period_to": "2026-11-30",
+      "total_players": 56723,
+      "new_players": 13603,
+      "active_players": 927,
+      "inactive_players": 55796,
+      "engaged_players": 1060,
+      "never_played_players": 55663,
+      "returning_players": 553,
+      "vas_players": 31491,
+      "non_vas_players": 25232,
+      "total_sessions": 54005,
+      "average_sessions_per_player": 1,
+      "active_rate_percent": 1.6,
+      "engagement_rate_percent": 1.9,
+      "returning_rate_percent": 52.2,
+      "wallet_balances": [
+        {
+          "currency": "NGN",
+          "balance_minor": 8211400
+        }
+      ],
+      "registration_channels": [
+        {
+          "channel": "phone",
+          "players": 56723,
+          "share_percent": 100
+        }
+      ],
+      "sign_up_channels": [
+        {
+          "channel": "web",
+          "players": 56723,
+          "share_percent": 100
+        }
+      ],
+      "play_channels": [
+        {
+          "mix": "mobile_only",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "web_only",
+          "players": 927,
+          "share_percent": 1.6
+        },
+        {
+          "mix": "both",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "other",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "none",
+          "players": 55796,
+          "share_percent": 98.4
+        }
+      ]
+    }
+  }
+}

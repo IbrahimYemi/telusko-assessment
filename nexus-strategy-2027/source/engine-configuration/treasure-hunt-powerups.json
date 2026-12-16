@@ -1,0 +1,18 @@
+{
+  "app": {
+    "id": "716fa5ff-af89-43d0-a58b-41e0c5b39eb0",
+    "name": "Treasure Hunt",
+    "slug": "treasure-hunt",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/powerups",
+  "extracted_at": "2026-12-15T13:03:48.954834+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": []
+  }
+}

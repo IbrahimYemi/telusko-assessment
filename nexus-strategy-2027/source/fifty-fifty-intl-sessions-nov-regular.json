@@ -1,0 +1,136 @@
+{
+  "extracted_at": "2026-12-15T10:43:27.599945+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "player_type": "regular"
+  },
+  "app": {
+    "id": "01a10bb7-266f-7081-a54d-9e25278a0182",
+    "name": "Fifity Fifity International",
+    "slug": "fifty-fifty-intl",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 18,
+        "unique_players_count": 5,
+        "completed_sessions": 0,
+        "active_sessions": 0,
+        "completion_rate_percent": 0,
+        "pass_rate_percent": 0,
+        "average_score": 4.6,
+        "total_questions": 70,
+        "accuracy_percent": 12.9,
+        "average_response_time_ms": 1168,
+        "total_points": 83,
+        "powerups_used": 1,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 24,
+        "vas_sessions": 0,
+        "regular_sessions": 18,
+        "vas_players_count": 0,
+        "regular_players_count": 5,
+        "unique_ip_addresses_count": 6,
+        "shared_ip_addresses_count": 0
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 15
+        },
+        {
+          "status": "failed",
+          "total": 3
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-11-02",
+          "sessions": 1,
+          "completed": 0,
+          "average_score": 0
+        },
+        {
+          "date": "2026-11-04",
+          "sessions": 2,
+          "completed": 0,
+          "average_score": 21.5
+        },
+        {
+          "date": "2026-11-09",
+          "sessions": 14,
+          "completed": 0,
+          "average_score": 2.9
+        },
+        {
+          "date": "2026-11-12",
+          "sessions": 1,
+          "completed": 0,
+          "average_score": 0
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "southern-ghana",
+          "attempts": 19,
+          "accuracy_percent": 21.1,
+          "average_response_time_ms": 1880
+        },
+        {
+          "category": "central-region",
+          "attempts": 18,
+          "accuracy_percent": 27.8,
+          "average_response_time_ms": 2175
+        },
+        {
+          "category": "eastern-region",
+          "attempts": 10,
+          "accuracy_percent": 0,
+          "average_response_time_ms": 687
+        },
+        {
+          "category": "northern-region",
+          "attempts": 8,
+          "accuracy_percent": 0,
+          "average_response_time_ms": 0
+        },
+        {
+          "category": "northern-ghana",
+          "attempts": 6,
+          "accuracy_percent": 0,
+          "average_response_time_ms": 0
+        },
+        {
+          "category": "middle-ghana",
+          "attempts": 5,
+          "accuracy_percent": 0,
+          "average_response_time_ms": 0
+        },
+        {
+          "category": "western-and-southern-region",
+          "attempts": 3,
+          "accuracy_percent": 0,
+          "average_response_time_ms": 0
+        },
+        {
+          "category": "south-ghana",
+          "attempts": 1,
+          "accuracy_percent": 0,
+          "average_response_time_ms": 0
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

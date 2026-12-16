@@ -1,0 +1,499 @@
+{
+  "app": {
+    "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+    "name": "9ja Wheel of Fortune",
+    "slug": "9ja-wheel-of-fortune",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/powerups",
+  "extracted_at": "2026-12-15T13:02:16.958071+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16db4-2171-7248-8831-0b82492a8009",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-216e-70f6-bc8a-d368e71bb19f",
+        "tenant_powerup": {
+          "id": "01a16db4-216e-70f6-bc8a-d368e71bb19f",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-216a-7376-8536-586b2cd00c45",
+          "name": "Session Multiplier x0.5",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x0.5",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 0.5
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x0.5",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 0.5
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-217e-717d-85e0-aa58aaa22246",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-217c-73bc-a3db-0c510759857a",
+        "tenant_powerup": {
+          "id": "01a16db4-217c-73bc-a3db-0c510759857a",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-217a-707a-91e5-140c38e7b3dc",
+          "name": "Session Multiplier x0.75",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x0.75",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 0.75
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x0.75",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 0.75
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-2189-71f1-920d-0b444cae7bd8",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-2187-70c2-8e19-d713854a7393",
+        "tenant_powerup": {
+          "id": "01a16db4-2187-70c2-8e19-d713854a7393",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-2185-7237-a31d-3703a5491ac9",
+          "name": "Session Multiplier x1",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x1",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 1
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x1",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 1
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-2194-7099-9d89-03604904b719",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-2192-7268-9f9c-6ecceb0c3148",
+        "tenant_powerup": {
+          "id": "01a16db4-2192-7268-9f9c-6ecceb0c3148",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-2190-71bd-8ed7-cf2af7ba3100",
+          "name": "Session Multiplier x1.25",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x1.25",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 1.25
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x1.25",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 1.25
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-219f-709b-9995-359a3f4ca40b",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-219d-715b-8cbc-fc69db34ebc1",
+        "tenant_powerup": {
+          "id": "01a16db4-219d-715b-8cbc-fc69db34ebc1",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-219b-7101-9049-29673cabc1b4",
+          "name": "Session Multiplier x1.5",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x1.5",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 1.5
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x1.5",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 1.5
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-21ae-7064-bc2a-f1c62752a262",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-21ac-70fb-b8e0-5a0aaad86c4c",
+        "tenant_powerup": {
+          "id": "01a16db4-21ac-70fb-b8e0-5a0aaad86c4c",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-21a9-7062-99dd-6e2cd536dc71",
+          "name": "Session Multiplier x1.75",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x1.75",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 1.75
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x1.75",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 1.75
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-21bd-72d0-81ef-10e738651734",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-21bb-7029-b7c9-2f342f49d5b6",
+        "tenant_powerup": {
+          "id": "01a16db4-21bb-7029-b7c9-2f342f49d5b6",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-21b7-7088-84a6-4893932e28de",
+          "name": "Session Multiplier x2",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x2",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 2
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x2",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 2
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-21c8-71ef-aded-d9422f162480",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-21c7-7383-8381-0fceaa78124f",
+        "tenant_powerup": {
+          "id": "01a16db4-21c7-7383-8381-0fceaa78124f",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-21c5-7287-967e-224f05996198",
+          "name": "Session Multiplier x2.25",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x2.25",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 2.25
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x2.25",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 2.25
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-21d5-7251-991e-1e4ce7df0867",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-21d3-705a-a590-a0e4eed79979",
+        "tenant_powerup": {
+          "id": "01a16db4-21d3-705a-a590-a0e4eed79979",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-21d1-7337-b5a7-d83601c787da",
+          "name": "Session Multiplier x2.5",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x2.5",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 2.5
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x2.5",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 2.5
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-21e1-72c1-827d-25d25ab9261c",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-21df-705f-a3dc-0c604d1b48de",
+        "tenant_powerup": {
+          "id": "01a16db4-21df-705f-a3dc-0c604d1b48de",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-21de-73a8-b0c5-912a2313cba4",
+          "name": "Session Multiplier x2.75",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x2.75",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 2.75
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x2.75",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 2.75
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-21ed-7212-94d0-baf31555740f",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-21ec-7155-9fc6-9d0ec892c0ca",
+        "tenant_powerup": {
+          "id": "01a16db4-21ec-7155-9fc6-9d0ec892c0ca",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-21ea-7239-a1fa-6a53127480cc",
+          "name": "Session Multiplier x3",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x3",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 3
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x3",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 3
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      },
+      {
+        "id": "01a16db4-21fa-71d5-948c-37165c05004b",
+        "app_id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+        "app": {
+          "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+          "name": "9ja Wheel of Fortune",
+          "slug": "9ja-wheel-of-fortune",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "tenant_powerup_id": "01a16db4-21f8-72da-ac19-896f8cc62398",
+        "tenant_powerup": {
+          "id": "01a16db4-21f8-72da-ac19-896f8cc62398",
+          "is_active": true
+        },
+        "powerup_definition": {
+          "id": "01a16db4-21f6-7349-bba5-c7fa09563ee4",
+          "name": "Session Multiplier x3.25",
+          "slug": "managed-session-multiplier-01a16db4215f71f2b7e303b3a07e0d07-x3.25",
+          "effect_type": "session_multiplier",
+          "default_config": {
+            "value": 3.25
+          },
+          "is_active": true
+        },
+        "player_starting_quantity": 0,
+        "grants_starting_quantity_to_guests": false,
+        "display_config": {
+          "label": "Multiplier x3.25",
+          "managed_by": "experience_multiplier_purchase",
+          "experience_id": "01a16db4-215f-71f2-b7e3-03b3a07e0d07",
+          "multiplier_rate": 3.25
+        },
+        "is_active": true,
+        "price_minor": 10000,
+        "price_currency": "NGN",
+        "is_purchasable": true,
+        "created_at": "2026-10-24T11:38:04.000000Z",
+        "updated_at": "2026-10-24T11:38:04.000000Z"
+      }
+    ]
+  }
+}

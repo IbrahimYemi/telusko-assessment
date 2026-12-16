@@ -1,0 +1,145 @@
+{
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "leaderboard": "2canplay GLO daily",
+  "route": "/app/leaderboards/01a169de-4da5-7169-8d55-6a12af83d6df/reward-rules",
+  "extracted_at": "2026-12-15T13:04:54.486049+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16e64-6560-73bc-b240-d65374245980",
+        "leaderboard_id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+        "leaderboard": {
+          "id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+          "name": "2canplay GLO daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 1,
+        "rank_to": 1,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:50:35.000000Z",
+        "updated_at": "2026-10-24T14:50:35.000000Z"
+      },
+      {
+        "id": "01a16e64-6560-73bc-b240-d65375227151",
+        "leaderboard_id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+        "leaderboard": {
+          "id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+          "name": "2canplay GLO daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 2,
+        "rank_to": 2,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:50:35.000000Z",
+        "updated_at": "2026-10-24T14:50:35.000000Z"
+      },
+      {
+        "id": "01a16e64-6560-73bc-b240-d6537595938e",
+        "leaderboard_id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+        "leaderboard": {
+          "id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+          "name": "2canplay GLO daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 3,
+        "rank_to": 3,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:50:35.000000Z",
+        "updated_at": "2026-10-24T14:50:35.000000Z"
+      },
+      {
+        "id": "01a16e64-6560-73bc-b240-d6537662a81e",
+        "leaderboard_id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+        "leaderboard": {
+          "id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+          "name": "2canplay GLO daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 4,
+        "rank_to": 4,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:50:35.000000Z",
+        "updated_at": "2026-10-24T14:50:35.000000Z"
+      },
+      {
+        "id": "01a16e64-6560-73bc-b240-d65377165730",
+        "leaderboard_id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+        "leaderboard": {
+          "id": "01a169de-4da5-7169-8d55-6a12af83d6df",
+          "name": "2canplay GLO daily",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+        "reward": {
+          "id": "01a16422-2a7a-72d6-9e3b-06f01482c541",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 5,
+        "rank_to": 5,
+        "minimum_score": 2000,
+        "quantity": 4,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:50:35.000000Z",
+        "updated_at": "2026-10-24T14:50:35.000000Z"
+      }
+    ]
+  }
+}

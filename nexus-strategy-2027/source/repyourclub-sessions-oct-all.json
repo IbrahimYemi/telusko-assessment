@@ -1,0 +1,52 @@
+{
+  "extracted_at": "2026-12-15T10:50:39.057825+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "app": {
+    "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+    "name": "RepYourClub",
+    "slug": "repyourclub",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 0,
+        "unique_players_count": 0,
+        "completed_sessions": 0,
+        "active_sessions": 0,
+        "completion_rate_percent": 0,
+        "pass_rate_percent": 0,
+        "average_score": 0,
+        "total_questions": 0,
+        "accuracy_percent": 0,
+        "average_response_time_ms": 0,
+        "total_points": 0,
+        "powerups_used": 0,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 0,
+        "vas_sessions": 0,
+        "regular_sessions": 0,
+        "vas_players_count": 0,
+        "regular_players_count": 0,
+        "unique_ip_addresses_count": 0,
+        "shared_ip_addresses_count": 0
+      },
+      "status_distribution": [],
+      "activity_trend": [],
+      "category_performance": [],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "app": {
+    "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+    "name": "Fifty-Fifty",
+    "slug": "fifty-fifty",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/experiences",
+  "extracted_at": "2026-12-15T13:02:40.451393+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a1eee1-5a5e-71a7-a3a6-fbad6f71fd4a",
+        "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+        "app": {
+          "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+          "name": "Fifty-Fifty",
+          "slug": "fifty-fifty",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Civic Quest",
+        "slug": "civic-quest",
+        "type": "event",
+        "mechanics_config": {
+          "entry": {
+            "cost": 0
+          },
+          "powerup": {
+            "grants": [
+              {
+                "action": null,
+                "trigger": "consecutive_correct",
+                "quantity": 1,
+                "threshold": 3,
+                "app_powerup_id": "01a0d495-ad8d-71b9-8c85-617fb4db52fc",
+                "is_per_session": true,
+                "max_per_session": 16
+              }
+            ],
+            "allow_grants": true
+          },
+          "scoring": {
+            "correct": 2
+          },
+          "session": {
+            "shuffle": false,
+            "questions": 50,
+            "time_limit_seconds": 10,
+            "seen_question_continuation": {
+              "enabled": true,
+              "max_attempts": 48,
+              "reserve_percentage": 3
+            },
+            "submission_grace_period_seconds": 300
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 1
+          },
+          "failure_rule": {
+            "max_wrong": 3
+          }
+        },
+        "total_plays_allowed": 100,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": true,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 5298,
+        "unique_players_count": 2397,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a1e89e-ea2d-72bd-89ef-8cb2601c622b",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Fiftyfifty - Election [NEW]",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 49877,
+            "created_at": "2026-11-17T08:28:11.000000Z",
+            "updated_at": "2026-11-17T08:28:11.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-11-18T13:38:28.000000Z",
+        "updated_at": "2026-11-18T13:38:28.000000Z"
+      },
+      {
+        "id": "01a0d496-9d1b-71a0-91ee-4d0bcbfa66f5",
+        "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+        "app": {
+          "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+          "name": "Fifty-Fifty",
+          "slug": "fifty-fifty",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Country-zone game mode",
+        "slug": "country-zone",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "type": "resource"
+          },
+          "penalty": {
+            "wrong_answer_cost": 1
+          },
+          "powerup": {
+            "grants": [
+              {
+                "action": null,
+                "trigger": "consecutive_correct",
+                "quantity": 3,
+                "threshold": 3,
+                "app_powerup_id": "01a0d495-ad8d-71b9-8c85-617fb4db52fc",
+                "is_per_session": true,
+                "max_per_session": 3
+              }
+            ],
+            "enabled": true,
+            "allow_grants": true
+          },
+          "scoring": {
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "time_limit_seconds": 10,
+            "seen_question_continuation": {
+              "enabled": false
+            },
+            "submission_grace_period_seconds": 180
+          },
+          "navigation": {
+            "zone": null,
+            "country": null,
+            "category": null,
+            "language": "en",
+            "session_limit": {
+              "filter": "zone",
+              "max_sessions": null,
+              "max_questions": 100
+            },
+            "selectable_filters": [
+              "country",
+              "zone"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 1,
+            "max_played": null
+          },
+          "failure_rule": {
+            "max_wrong": 3,
+            "lives_based": false
+          },
+          "question_context": {
+            "enabled": false
+          }
+        },
+        "total_plays_allowed": null,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": false,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 32622,
+        "unique_players_count": 9485,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0f186-bd89-71db-b814-4bb022bedcb6",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+            "app": null,
+            "name": "Nigeria Zones Questions",
+            "visibility": "public",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 29539,
+            "created_at": "2026-09-30T08:55:34.000000Z",
+            "updated_at": "2026-09-30T08:55:34.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-24T18:03:55.000000Z",
+        "updated_at": "2026-10-22T14:40:37.000000Z"
+      },
+      {
+        "id": "01a0f1f4-0a76-7354-8f2c-7294e613c729",
+        "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+        "app": {
+          "id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+          "name": "Fifty-Fifty",
+          "slug": "fifty-fifty",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Quick Challenge",
+        "slug": "country-zone-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "type": "resource"
+          },
+          "penalty": {
+            "wrong_answer_cost": 1
+          },
+          "powerup": {
+            "grants": [
+              {
+                "action": null,
+                "trigger": "consecutive_correct",
+                "quantity": 3,
+                "threshold": 3,
+                "app_powerup_id": "01a0d495-ad8d-71b9-8c85-617fb4db52fc",
+                "is_per_session": true,
+                "max_per_session": 3
+              }
+            ],
+            "enabled": true,
+            "allow_grants": true
+          },
+          "scoring": {
+            "correct": 3,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 50,
+            "time_limit_seconds": 10,
+            "seen_question_continuation": {
+              "enabled": true,
+              "max_attempts": 45,
+              "reserve_percentage": 0
+            },
+            "submission_grace_period_seconds": 180
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 1,
+            "max_played": 300
+          },
+          "failure_rule": {
+            "max_wrong": 3,
+            "lives_based": false
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 300,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": true,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 3396,
+        "unique_players_count": 2223,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0f18b-a97e-72e0-b1d1-ba53d452aa59",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a99f-4ade-704b-9ebc-daf1f30df682",
+            "app": null,
+            "name": "Quickchallenge Questions",
+            "visibility": "public",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 5094,
+            "created_at": "2026-09-30T09:00:57.000000Z",
+            "updated_at": "2026-09-30T09:00:57.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-30T10:54:57.000000Z",
+        "updated_at": "2026-09-30T10:58:22.000000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "extracted_at": "2026-12-15T10:43:46.400497+00:00",
+  "route": "/app/players",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "per_page": 1
+  },
+  "app": {
+    "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+    "name": "Football Frenzy",
+    "slug": "football-frenzy",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "meta": {
+      "current_page": 1,
+      "per_page": 1,
+      "total": 383050,
+      "last_page": 383050,
+      "from": 1,
+      "to": 1
+    },
+    "summary": {
+      "period_days": 30,
+      "period_from": "2026-11-01",
+      "period_to": "2026-11-30",
+      "total_players": 383050,
+      "new_players": 153726,
+      "active_players": 417,
+      "inactive_players": 382633,
+      "engaged_players": 567,
+      "never_played_players": 382483,
+      "returning_players": 232,
+      "vas_players": 368813,
+      "non_vas_players": 14237,
+      "total_sessions": 7328,
+      "average_sessions_per_player": 0,
+      "active_rate_percent": 0.1,
+      "engagement_rate_percent": 0.1,
+      "returning_rate_percent": 40.9,
+      "wallet_balances": [],
+      "registration_channels": [
+        {
+          "channel": "phone",
+          "players": 383043,
+          "share_percent": 100
+        },
+        {
+          "channel": "store",
+          "players": 7,
+          "share_percent": 0
+        }
+      ],
+      "sign_up_channels": [
+        {
+          "channel": "web",
+          "players": 383050,
+          "share_percent": 100
+        }
+      ],
+      "play_channels": [
+        {
+          "mix": "mobile_only",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "web_only",
+          "players": 417,
+          "share_percent": 0.1
+        },
+        {
+          "mix": "both",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "other",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "none",
+          "players": 382633,
+          "share_percent": 99.9
+        }
+      ]
+    }
+  }
+}

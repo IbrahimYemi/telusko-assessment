@@ -1,0 +1,299 @@
+{
+  "app": {
+    "id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+    "name": "Cash Rush",
+    "slug": "cash-rush",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/experiences",
+  "extracted_at": "2026-12-15T13:02:17.073886+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16dc7-564f-70ee-b198-dda5dca88366",
+        "app_id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+        "app": {
+          "id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+          "name": "Cash Rush",
+          "slug": "cash-rush",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Cash Rush Finance Trivia Easy",
+        "slug": "cash-rush-standard",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "type": "resource"
+          },
+          "penalty": {
+            "wrong_answer_cost": 1
+          },
+          "session": {
+            "shuffle": false,
+            "time_limit_seconds": 15,
+            "submission_grace_period_seconds": 180
+          },
+          "navigation": {
+            "category": null,
+            "language": "en",
+            "difficulty": 1,
+            "selectable_filters": [
+              "category"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": null
+          }
+        },
+        "total_plays_allowed": null,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": false,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 1361,
+        "unique_players_count": 1025,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a17dbb-9211-7280-b55d-eda674236a2e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Cashrush",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 29903,
+            "created_at": "2026-10-27T14:20:07.000000Z",
+            "updated_at": "2026-10-27T14:20:07.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-10-24T11:59:02.000000Z",
+        "updated_at": "2026-10-24T11:59:02.000000Z"
+      },
+      {
+        "id": "01a16dc9-4cd0-730b-a615-5d58b41847a8",
+        "app_id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+        "app": {
+          "id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+          "name": "Cash Rush",
+          "slug": "cash-rush",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Cash Rush Finance Trivia Hard",
+        "slug": "cash-rush-standard-copy-2",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "type": "resource"
+          },
+          "penalty": {
+            "wrong_answer_cost": 1
+          },
+          "scoring": {
+            "correct": 30
+          },
+          "session": {
+            "shuffle": false,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 180
+          },
+          "navigation": {
+            "category": null,
+            "language": "en",
+            "difficulty": 3,
+            "selectable_filters": [
+              "category"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": null
+          }
+        },
+        "total_plays_allowed": null,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": false,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 611,
+        "unique_players_count": 212,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a17dbb-9211-7280-b55d-eda674236a2e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Cashrush",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 29903,
+            "created_at": "2026-10-27T14:20:07.000000Z",
+            "updated_at": "2026-10-27T14:20:07.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-10-24T12:01:11.000000Z",
+        "updated_at": "2026-10-24T12:01:51.000000Z"
+      },
+      {
+        "id": "01a16dc7-6e61-72b2-8baf-84dafb107762",
+        "app_id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+        "app": {
+          "id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+          "name": "Cash Rush",
+          "slug": "cash-rush",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Cash Rush Finance Trivia Medium",
+        "slug": "cash-rush-standard-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "type": "resource"
+          },
+          "penalty": {
+            "wrong_answer_cost": 1
+          },
+          "scoring": {
+            "correct": 20
+          },
+          "session": {
+            "shuffle": false,
+            "questions": 10,
+            "time_limit_seconds": 12,
+            "submission_grace_period_seconds": 180
+          },
+          "navigation": {
+            "category": null,
+            "language": "en",
+            "difficulty": 2,
+            "selectable_filters": [
+              "category"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": null
+          }
+        },
+        "total_plays_allowed": null,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": false,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 382,
+        "unique_players_count": 340,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a17dbb-9211-7280-b55d-eda674236a2e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "Cashrush",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 29903,
+            "created_at": "2026-10-27T14:20:07.000000Z",
+            "updated_at": "2026-10-27T14:20:07.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-10-24T11:59:08.000000Z",
+        "updated_at": "2026-10-24T12:00:48.000000Z"
+      }
+    ]
+  }
+}

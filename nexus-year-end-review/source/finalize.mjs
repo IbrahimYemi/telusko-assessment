@@ -1,0 +1,7 @@
+import fs from 'node:fs/promises';
+import {finalizePresentation} from '/Users/ibrahimsarafadeen/.codex/plugins/cache/openai-primary-runtime/presentations/26.1201.11735/skills/presentations/container_tools/artifact_tool_utils.mjs';
+const dir='/tmp/nexus-review';
+const skill='/Users/ibrahimsarafadeen/.codex/plugins/cache/openai-primary-runtime/presentations/26.1201.11735/skills/presentations';
+const req=JSON.parse(await fs.readFile(dir+'/build/requirements.json','utf8'));
+const result=await finalizePresentation({...req,workspaceDir:dir,candidatePath:dir+'/build/candidate.pptx',finalPath:dir+'/output/Nexus_Squad_2026_Year_End_Review_Ready.pptx',pythonExecutable:'/Users/ibrahimsarafadeen/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3',integrityValidatorPath:skill+'/container_tools/inspect_presentation_package_integrity.py',layoutValidatorPath:skill+'/container_tools/inspect_presentation_layout_geometry.py',layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-bullet-geometry',...req.requiredNativeTableOwnerSlides.flatMap(n=>['--require-native-table-slide',String(n)])],fontPolicy:{basis:'design',families:['Arial']},materializeLiteralChartWorkbooks:true,verifyArtifactToolImport:true,receiptPath:dir+'/build/validation-ready.json'});
+console.log(JSON.stringify({file:result.finalPath,slides:result.presentationLayout.slide_count,charts:result.nativeChartValidation.detectedChartCount,passed:result.nativeChartValidation.passed,warnings:result.presentationLayout.warnings}));

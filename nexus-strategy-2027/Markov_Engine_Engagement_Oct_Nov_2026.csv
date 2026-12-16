@@ -1,0 +1,15 @@
+app,slug,currently_active,nov_active,nov_vas_active,nov_regular_active,oct_regular_active,nov_sessions,nov_regular_sessions,oct_regular_sessions,nov_regular_completion_pct,new_records_nov_not_acquisition
+2CanPlay,2canplay,True,45630,44869,761,75,176165,27133,3864,68.8,170456
+9ja Wheel of Fortune,9ja-wheel-of-fortune,True,79,43,36,19,3504,3375,383,50.1,1194
+Cash Rush,cash-rush,True,22,12,10,2,102,83,8,83.1,47122
+EduMillionaire,edumillionaire,True,1037,968,69,25,3468,1995,602,87,80071
+Fifity Fifity International,fifty-fifty-intl,True,5,0,5,7,18,18,25,0,14
+Fifty-Fifty,fifty-fifty,True,8553,8467,86,301,21473,4578,4147,75.2,131950
+Football Frenzy,football-frenzy,True,417,372,45,20,3851,3142,400,98.3,153726
+Football Mania,football-mania,True,927,729,198,67,31649,30175,4465,99,13603
+MindQuest,mindquest,True,4,0,4,0,46,46,0,19.6,6
+Naija-66-campaign,naija-66-campaign,False,0,0,0,681,0,0,6761,0,0
+Prod Test Environment,prod-test,False,0,0,0,0,0,0,0,0,0
+RepYourClub,repyourclub,True,24,19,5,0,36,8,0,12.5,73532
+Spin n Win,spin-n-win,True,9740,9358,382,37,51971,19437,2859,80.1,213312
+Treasure Hunt,treasure-hunt,True,4,0,4,7,9,9,31,100,6

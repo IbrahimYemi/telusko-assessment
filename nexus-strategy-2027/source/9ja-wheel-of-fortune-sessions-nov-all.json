@@ -1,0 +1,247 @@
+{
+  "extracted_at": "2026-12-15T10:42:58.815492+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "app": {
+    "id": "2a7005f4-d7d8-45ff-bba7-7872cc2c285f",
+    "name": "9ja Wheel of Fortune",
+    "slug": "9ja-wheel-of-fortune",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 3504,
+        "unique_players_count": 79,
+        "completed_sessions": 1717,
+        "active_sessions": 0,
+        "completion_rate_percent": 49,
+        "pass_rate_percent": 51.1,
+        "average_score": 250.3,
+        "total_questions": 33620,
+        "accuracy_percent": 60.3,
+        "average_response_time_ms": 3609,
+        "total_points": 352890,
+        "powerups_used": 0,
+        "answer_mismatch_sessions": 397,
+        "answer_mismatch_players": 4,
+        "total_resource_spent": 3504,
+        "vas_sessions": 129,
+        "regular_sessions": 3375,
+        "vas_players_count": 43,
+        "regular_players_count": 36,
+        "unique_ip_addresses_count": 254,
+        "shared_ip_addresses_count": 24
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 142
+        },
+        {
+          "status": "completed",
+          "total": 1717
+        },
+        {
+          "status": "failed",
+          "total": 1645
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-11-01",
+          "sessions": 19,
+          "completed": 6,
+          "average_score": 115.4
+        },
+        {
+          "date": "2026-11-02",
+          "sessions": 8,
+          "completed": 1,
+          "average_score": 6.1
+        },
+        {
+          "date": "2026-11-04",
+          "sessions": 36,
+          "completed": 20,
+          "average_score": 229.5
+        },
+        {
+          "date": "2026-11-05",
+          "sessions": 88,
+          "completed": 54,
+          "average_score": 299.1
+        },
+        {
+          "date": "2026-11-06",
+          "sessions": 156,
+          "completed": 48,
+          "average_score": 185.6
+        },
+        {
+          "date": "2026-11-07",
+          "sessions": 162,
+          "completed": 84,
+          "average_score": 246.9
+        },
+        {
+          "date": "2026-11-08",
+          "sessions": 82,
+          "completed": 29,
+          "average_score": 209.5
+        },
+        {
+          "date": "2026-11-09",
+          "sessions": 21,
+          "completed": 10,
+          "average_score": 381.9
+        },
+        {
+          "date": "2026-11-10",
+          "sessions": 49,
+          "completed": 22,
+          "average_score": 170.9
+        },
+        {
+          "date": "2026-11-11",
+          "sessions": 20,
+          "completed": 7,
+          "average_score": 179.4
+        },
+        {
+          "date": "2026-11-12",
+          "sessions": 46,
+          "completed": 25,
+          "average_score": 265.5
+        },
+        {
+          "date": "2026-11-13",
+          "sessions": 67,
+          "completed": 20,
+          "average_score": 142.7
+        },
+        {
+          "date": "2026-11-14",
+          "sessions": 285,
+          "completed": 172,
+          "average_score": 322.6
+        },
+        {
+          "date": "2026-11-15",
+          "sessions": 101,
+          "completed": 72,
+          "average_score": 375
+        },
+        {
+          "date": "2026-11-16",
+          "sessions": 41,
+          "completed": 28,
+          "average_score": 324.3
+        },
+        {
+          "date": "2026-11-17",
+          "sessions": 42,
+          "completed": 22,
+          "average_score": 249.9
+        },
+        {
+          "date": "2026-11-18",
+          "sessions": 49,
+          "completed": 22,
+          "average_score": 175.9
+        },
+        {
+          "date": "2026-11-19",
+          "sessions": 25,
+          "completed": 15,
+          "average_score": 244.9
+        },
+        {
+          "date": "2026-11-20",
+          "sessions": 83,
+          "completed": 32,
+          "average_score": 203.8
+        },
+        {
+          "date": "2026-11-21",
+          "sessions": 190,
+          "completed": 92,
+          "average_score": 232.3
+        },
+        {
+          "date": "2026-11-22",
+          "sessions": 74,
+          "completed": 15,
+          "average_score": 128.3
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 55,
+          "completed": 28,
+          "average_score": 257.5
+        },
+        {
+          "date": "2026-11-24",
+          "sessions": 130,
+          "completed": 45,
+          "average_score": 189
+        },
+        {
+          "date": "2026-11-25",
+          "sessions": 194,
+          "completed": 81,
+          "average_score": 212.3
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 276,
+          "completed": 138,
+          "average_score": 270.1
+        },
+        {
+          "date": "2026-11-27",
+          "sessions": 393,
+          "completed": 164,
+          "average_score": 225.3
+        },
+        {
+          "date": "2026-11-28",
+          "sessions": 531,
+          "completed": 297,
+          "average_score": 289.2
+        },
+        {
+          "date": "2026-11-29",
+          "sessions": 65,
+          "completed": 27,
+          "average_score": 134.2
+        },
+        {
+          "date": "2026-11-30",
+          "sessions": 216,
+          "completed": 141,
+          "average_score": 315.3
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "general",
+          "attempts": 33620,
+          "accuracy_percent": 60.3,
+          "average_response_time_ms": 3609
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

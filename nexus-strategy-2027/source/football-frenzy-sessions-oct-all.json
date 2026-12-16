@@ -1,0 +1,129 @@
+{
+  "extracted_at": "2026-12-15T10:50:29.352218+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "app": {
+    "id": "1eb94c4c-8db2-4808-8811-f4b188296840",
+    "name": "Football Frenzy",
+    "slug": "football-frenzy",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 419,
+        "unique_players_count": 27,
+        "completed_sessions": 396,
+        "active_sessions": 0,
+        "completion_rate_percent": 94.5,
+        "pass_rate_percent": 100,
+        "average_score": 60.2,
+        "total_questions": 3960,
+        "accuracy_percent": 45.4,
+        "average_response_time_ms": 11571,
+        "total_points": 25220,
+        "powerups_used": 0,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 57650,
+        "vas_sessions": 19,
+        "regular_sessions": 400,
+        "vas_players_count": 7,
+        "regular_players_count": 20,
+        "unique_ip_addresses_count": 74,
+        "shared_ip_addresses_count": 2
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 23
+        },
+        {
+          "status": "completed",
+          "total": 396
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-26",
+          "sessions": 25,
+          "completed": 25,
+          "average_score": 19.8
+        },
+        {
+          "date": "2026-10-27",
+          "sessions": 38,
+          "completed": 35,
+          "average_score": 42.1
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 81,
+          "completed": 74,
+          "average_score": 59.8
+        },
+        {
+          "date": "2026-10-29",
+          "sessions": 109,
+          "completed": 107,
+          "average_score": 67
+        },
+        {
+          "date": "2026-10-30",
+          "sessions": 115,
+          "completed": 111,
+          "average_score": 68.9
+        },
+        {
+          "date": "2026-10-31",
+          "sessions": 51,
+          "completed": 44,
+          "average_score": 60
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "premier-league",
+          "attempts": 2310,
+          "accuracy_percent": 44.3,
+          "average_response_time_ms": 10150
+        },
+        {
+          "category": "la-liga",
+          "attempts": 690,
+          "accuracy_percent": 53.2,
+          "average_response_time_ms": 18017
+        },
+        {
+          "category": "bundesliga",
+          "attempts": 440,
+          "accuracy_percent": 39.1,
+          "average_response_time_ms": 5619
+        },
+        {
+          "category": "ligue-1",
+          "attempts": 280,
+          "accuracy_percent": 50.4,
+          "average_response_time_ms": 14194
+        },
+        {
+          "category": "serie-a",
+          "attempts": 240,
+          "accuracy_percent": 39.6,
+          "average_response_time_ms": 14576
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

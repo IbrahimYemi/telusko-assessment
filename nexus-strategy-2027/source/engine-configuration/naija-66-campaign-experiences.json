@@ -1,0 +1,1495 @@
+{
+  "app": {
+    "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+    "name": "Naija-66-campaign",
+    "slug": "naija-66-campaign",
+    "platform_type": "web",
+    "is_active": false,
+    "theme": null
+  },
+  "route": "/app/experiences",
+  "extracted_at": "2026-12-15T13:03:14.381156+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a0a9bf-7e5b-7034-aa27-2b1c223960b6",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 1st October",
+        "slug": "26-september-copy-2-copy-copy-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-10-01T23:59",
+          "starts_at": "2026-10-01T00:00"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "closed",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-30T23:00:00.000000Z",
+          "ends_at": "2026-10-01T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": 2,
+        "is_active": true,
+        "sessions_count": 3360,
+        "unique_players_count": 695,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0d361-be9e-707b-8d18-52650d9b639e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija @ 66 Question Bank",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 10724,
+            "created_at": "2026-09-24T12:26:33.000000Z",
+            "updated_at": "2026-09-24T12:26:33.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-16T10:24:54.000000Z",
+        "updated_at": "2026-09-26T13:03:41.000000Z"
+      },
+      {
+        "id": "01a0a630-b21f-7138-a3be-82df41967633",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 26th",
+        "slug": "26-september",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0d361-be9e-707b-8d18-52650d9b639e",
+            "language": "en"
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-10-01T23:59",
+          "starts_at": "2026-09-26T00:00"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "inactive",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-25T23:00:00.000000Z",
+          "ends_at": "2026-10-01T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": false,
+        "sessions_count": 1,
+        "unique_players_count": 1,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0d361-be9e-707b-8d18-52650d9b639e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija @ 66 Question Bank",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 10724,
+            "created_at": "2026-09-24T12:26:33.000000Z",
+            "updated_at": "2026-09-24T12:26:33.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-15T17:50:04.000000Z",
+        "updated_at": "2026-09-26T00:52:36.000000Z"
+      },
+      {
+        "id": "01a0dadc-d3ab-7075-9bf7-8ccd02a6b883",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 26th",
+        "slug": "26-september-copy-2-copy-copy-copy-2-copy-copy-copy-copy-2-copy-copy-copy-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": null,
+            "language": "en"
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-10-01T00:00",
+          "starts_at": "2026-09-26T00:00"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "inactive",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-25T23:00:00.000000Z",
+          "ends_at": "2026-09-30T23:00:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": null,
+        "is_active": false,
+        "sessions_count": 1,
+        "unique_players_count": 1,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0d361-be9e-707b-8d18-52650d9b639e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija @ 66 Question Bank",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 10724,
+            "created_at": "2026-09-24T12:26:33.000000Z",
+            "updated_at": "2026-09-24T12:26:33.000000Z"
+          },
+          {
+            "id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija-66-question-pool-do-not-use",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 20020,
+            "created_at": "2026-09-15T17:43:33.000000Z",
+            "updated_at": "2026-09-24T12:25:58.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-25T23:18:20.000000Z",
+        "updated_at": "2026-09-26T00:50:27.000000Z"
+      },
+      {
+        "id": "01a0db11-7b1e-72f9-aab0-dccb3b009346",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 26th: Played",
+        "slug": "naija-66-game",
+        "type": "quiz",
+        "mechanics_config": {
+          "scoring": {
+            "correct": 1
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 15,
+            "submission_grace_period_seconds": 180
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 7,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-10-01T23:59",
+          "starts_at": "2026-09-26T00:00"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "closed",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-25T23:00:00.000000Z",
+          "ends_at": "2026-10-01T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": 2,
+        "is_active": true,
+        "sessions_count": 2632,
+        "unique_players_count": 524,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0d361-be9e-707b-8d18-52650d9b639e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija @ 66 Question Bank",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 10724,
+            "created_at": "2026-09-24T12:26:33.000000Z",
+            "updated_at": "2026-09-24T12:26:33.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-26T00:15:51.000000Z",
+        "updated_at": "2026-10-02T05:43:05.000000Z"
+      },
+      {
+        "id": "01a0a9bc-2a7d-7322-9e27-e95b8fc25372",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 27th",
+        "slug": "26-september-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-10-01T23:59",
+          "starts_at": "2026-09-27T00:00"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "closed",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-26T23:00:00.000000Z",
+          "ends_at": "2026-10-01T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": 2,
+        "is_active": true,
+        "sessions_count": 2778,
+        "unique_players_count": 597,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0d361-be9e-707b-8d18-52650d9b639e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija @ 66 Question Bank",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 10724,
+            "created_at": "2026-09-24T12:26:33.000000Z",
+            "updated_at": "2026-09-24T12:26:33.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-16T10:21:16.000000Z",
+        "updated_at": "2026-09-26T13:03:50.000000Z"
+      },
+      {
+        "id": "01a0a9bd-164e-7023-8338-7d9d9b1a48df",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 28th",
+        "slug": "26-september-copy-2",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-10-01T23:59",
+          "starts_at": "2026-09-28T00:00"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "closed",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-27T23:00:00.000000Z",
+          "ends_at": "2026-10-01T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": 2,
+        "is_active": true,
+        "sessions_count": 2971,
+        "unique_players_count": 602,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0d361-be9e-707b-8d18-52650d9b639e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija @ 66 Question Bank",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 10724,
+            "created_at": "2026-09-24T12:26:33.000000Z",
+            "updated_at": "2026-09-24T12:26:33.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-16T10:22:16.000000Z",
+        "updated_at": "2026-09-26T13:03:58.000000Z"
+      },
+      {
+        "id": "01a0a9be-64d2-709a-b2d2-7791cce41d5c",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 29th",
+        "slug": "26-september-copy-2-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-10-01T23:59",
+          "starts_at": "2026-09-29T00:00"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "closed",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-28T23:00:00.000000Z",
+          "ends_at": "2026-10-01T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": 2,
+        "is_active": true,
+        "sessions_count": 3297,
+        "unique_players_count": 716,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0d361-be9e-707b-8d18-52650d9b639e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija @ 66 Question Bank",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 10724,
+            "created_at": "2026-09-24T12:26:33.000000Z",
+            "updated_at": "2026-09-24T12:26:33.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-16T10:23:42.000000Z",
+        "updated_at": "2026-09-26T13:04:07.000000Z"
+      },
+      {
+        "id": "01a0a9be-f46d-70aa-b310-d7495e507e80",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 30th",
+        "slug": "26-september-copy-2-copy-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-10-01T23:59",
+          "starts_at": "2026-09-30T00:00"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "closed",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-29T23:00:00.000000Z",
+          "ends_at": "2026-10-01T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": 2,
+        "is_active": true,
+        "sessions_count": 4121,
+        "unique_players_count": 898,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0d361-be9e-707b-8d18-52650d9b639e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija @ 66 Question Bank",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 10724,
+            "created_at": "2026-09-24T12:26:33.000000Z",
+            "updated_at": "2026-09-24T12:26:33.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-16T10:24:19.000000Z",
+        "updated_at": "2026-09-26T13:04:17.000000Z"
+      },
+      {
+        "id": "01a0aeb8-9c2d-7212-9499-304852ae4ea5",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 30th - Copy - 1",
+        "slug": "26-september-copy-2-copy-copy-copy-2-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-09-18T23:59",
+          "starts_at": "2026-09-18T08:10"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "inactive",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-18T07:10:00.000000Z",
+          "ends_at": "2026-09-18T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": null,
+        "is_active": false,
+        "sessions_count": 3,
+        "unique_players_count": 2,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija-66-question-pool-do-not-use",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 20020,
+            "created_at": "2026-09-15T17:43:33.000000Z",
+            "updated_at": "2026-09-24T12:25:58.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-17T09:35:29.000000Z",
+        "updated_at": "2026-09-18T07:04:40.000000Z"
+      },
+      {
+        "id": "01a0c330-6eee-701b-89ba-83363ca4aa90",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 30th - Copy - 1-1240",
+        "slug": "26-september-copy-2-copy-copy-copy-2-copy-copy-copy-copy-2-copy-copy-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-09-21T23:59",
+          "starts_at": "2026-09-21T12:40"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "inactive",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-21T11:40:00.000000Z",
+          "ends_at": "2026-09-21T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": null,
+        "is_active": false,
+        "sessions_count": 2,
+        "unique_players_count": 2,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija-66-question-pool-do-not-use",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 20020,
+            "created_at": "2026-09-15T17:43:33.000000Z",
+            "updated_at": "2026-09-24T12:25:58.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-21T08:58:46.000000Z",
+        "updated_at": "2026-09-21T12:39:36.000000Z"
+      },
+      {
+        "id": "01a0c32f-1ac0-7328-bcd8-0f2735567666",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 30th - Copy - 1-1242",
+        "slug": "26-september-copy-2-copy-copy-copy-2-copy-copy-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-09-21T23:59",
+          "starts_at": "2026-09-21T12:42"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "inactive",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-21T11:42:00.000000Z",
+          "ends_at": "2026-09-21T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": null,
+        "is_active": false,
+        "sessions_count": 2,
+        "unique_players_count": 2,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija-66-question-pool-do-not-use",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 20020,
+            "created_at": "2026-09-15T17:43:33.000000Z",
+            "updated_at": "2026-09-24T12:25:58.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-21T08:57:19.000000Z",
+        "updated_at": "2026-09-21T12:39:39.000000Z"
+      },
+      {
+        "id": "01a0c32f-61a4-7155-a6e0-d46067ee9b98",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 30th - Copy - 1-1244",
+        "slug": "26-september-copy-2-copy-copy-copy-2-copy-copy-copy-copy-2",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-09-21T23:59",
+          "starts_at": "2026-09-21T12:44"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "inactive",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-21T11:44:00.000000Z",
+          "ends_at": "2026-09-21T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": null,
+        "is_active": false,
+        "sessions_count": 2,
+        "unique_players_count": 2,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija-66-question-pool-do-not-use",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 20020,
+            "created_at": "2026-09-15T17:43:33.000000Z",
+            "updated_at": "2026-09-24T12:25:58.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-21T08:57:37.000000Z",
+        "updated_at": "2026-09-21T12:39:41.000000Z"
+      },
+      {
+        "id": "01a0c32f-cb24-73f3-a856-b8477774adbd",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 30th - Copy - 1-1246",
+        "slug": "26-september-copy-2-copy-copy-copy-2-copy-copy-copy-copy-2-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-09-21T23:59",
+          "starts_at": "2026-09-21T12:46"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "inactive",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-21T11:46:00.000000Z",
+          "ends_at": "2026-09-21T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": null,
+        "is_active": false,
+        "sessions_count": 1,
+        "unique_players_count": 1,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija-66-question-pool-do-not-use",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 20020,
+            "created_at": "2026-09-15T17:43:33.000000Z",
+            "updated_at": "2026-09-24T12:25:58.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-21T08:58:04.000000Z",
+        "updated_at": "2026-09-21T12:39:44.000000Z"
+      },
+      {
+        "id": "01a0aeba-c1d7-7369-bcf7-a9b4db68e910",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 30th - Copy - 1-1250",
+        "slug": "26-september-copy-2-copy-copy-copy-2-copy-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-09-21T23:59",
+          "starts_at": "2026-09-21T12:50"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "inactive",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-21T11:50:00.000000Z",
+          "ends_at": "2026-09-21T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": null,
+        "is_active": false,
+        "sessions_count": 1,
+        "unique_players_count": 1,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija-66-question-pool-do-not-use",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 20020,
+            "created_at": "2026-09-15T17:43:33.000000Z",
+            "updated_at": "2026-09-24T12:25:58.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-17T09:37:50.000000Z",
+        "updated_at": "2026-09-21T12:39:47.000000Z"
+      },
+      {
+        "id": "01a0b356-9e9a-72a7-9aba-1752736e44de",
+        "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+        "app": {
+          "id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+          "name": "Naija-66-campaign",
+          "slug": "naija-66-campaign",
+          "platform_type": "web",
+          "is_active": false
+        },
+        "name": "Naija @66 Trivia 30th - Copy - 3 -day1",
+        "slug": "26-september-copy-2-copy-copy-copy-2-copy-copy-copy-copy",
+        "type": "quiz",
+        "mechanics_config": {
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 1,
+            "speed_bonus": false,
+            "speed_bonus_max": 0
+          },
+          "session": {
+            "questions": 11,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 120
+          },
+          "resource": {
+            "lives_per_entry": 0
+          },
+          "navigation": {
+            "bank_id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "language": "en"
+          },
+          "restriction": {
+            "schedule": 6,
+            "max_played": 6
+          },
+          "question_context": {
+            "enabled": true
+          }
+        },
+        "total_plays_allowed": 6,
+        "availability_config": {
+          "mode": "one_off",
+          "ends_at": "2026-09-18T23:59",
+          "starts_at": "2026-09-18T08:50"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "one_off",
+          "status": "inactive",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": "2026-09-18T07:50:00.000000Z",
+          "ends_at": "2026-09-18T22:59:00.000000Z",
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": true,
+        "batching_allowed": false,
+        "submission_review_allowed": true,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "progression_stage",
+        "options_count": null,
+        "is_active": false,
+        "sessions_count": 1,
+        "unique_players_count": 1,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a0a62a-bced-707b-bf04-117e3bc4876d",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": "01a0a627-7fb4-7288-b5bd-39755ff5361c",
+            "app": null,
+            "name": "Naija-66-question-pool-do-not-use",
+            "visibility": "private",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 20020,
+            "created_at": "2026-09-15T17:43:33.000000Z",
+            "updated_at": "2026-09-24T12:25:58.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-09-18T07:06:33.000000Z",
+        "updated_at": "2026-09-21T12:23:24.000000Z"
+      }
+    ]
+  }
+}

@@ -6,3 +6,6 @@ out/
 
 # Keep assessor-only material local until the assessment is complete.
 /docs/ASSESSOR.md
+
+# Complete instructor reference implementation
+# /reference-solution/

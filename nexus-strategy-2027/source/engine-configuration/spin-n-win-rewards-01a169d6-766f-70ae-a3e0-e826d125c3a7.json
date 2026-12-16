@@ -1,0 +1,270 @@
+{
+  "app": {
+    "id": "fd41debf-2086-4dc8-975f-4e4fe228135b",
+    "name": "Spin n Win",
+    "slug": "spin-n-win",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "leaderboard": "Spin and Win Weekly",
+  "route": "/app/leaderboards/01a169d6-766f-70ae-a3e0-e826d125c3a7/reward-rules",
+  "extracted_at": "2026-12-15T13:05:05.653037+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2e76559b1",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 1,
+        "rank_to": 1,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      },
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2e7ec0ec3",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 2,
+        "rank_to": 2,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      },
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2e84dbe75",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 3,
+        "rank_to": 3,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      },
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2e899e80b",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 4,
+        "rank_to": 4,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      },
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2e950355f",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 5,
+        "rank_to": 5,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      },
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2e961335c",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 6,
+        "rank_to": 6,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      },
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2ea5ca24d",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 7,
+        "rank_to": 7,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      },
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2eb3a23e9",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 8,
+        "rank_to": 8,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      },
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2ebec7f6c",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 9,
+        "rank_to": 9,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      },
+      {
+        "id": "01a16e4e-76da-7068-a94f-10d2ec7366a1",
+        "leaderboard_id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+        "leaderboard": {
+          "id": "01a169d6-766f-70ae-a3e0-e826d125c3a7",
+          "name": "Spin and Win Weekly",
+          "scope": "global",
+          "is_active": true
+        },
+        "reward_id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+        "reward": {
+          "id": "01a16e4b-0dba-7000-9477-90b43ab18ed0",
+          "name": "Cash reward",
+          "type": "monetary",
+          "is_active": true
+        },
+        "rank_from": 10,
+        "rank_to": 10,
+        "minimum_score": 35000,
+        "quantity": 100,
+        "config": [],
+        "is_active": true,
+        "created_at": "2026-10-24T14:26:38.000000Z",
+        "updated_at": "2026-10-24T14:26:38.000000Z"
+      }
+    ]
+  }
+}

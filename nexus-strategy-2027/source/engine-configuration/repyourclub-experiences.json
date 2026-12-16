@@ -1,0 +1,283 @@
+{
+  "app": {
+    "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+    "name": "RepYourClub",
+    "slug": "repyourclub",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "route": "/app/experiences",
+  "extracted_at": "2026-12-15T13:03:26.115219+00:00",
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": [
+      {
+        "id": "01a16d9c-3401-7225-9e19-237779c745d6",
+        "app_id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+        "app": {
+          "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+          "name": "RepYourClub",
+          "slug": "repyourclub",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "RepYourClub League and Club Trivia",
+        "slug": "repyourclub-club-trivia",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "type": "resource"
+          },
+          "penalty": {
+            "wrong_answer_cost": 1
+          },
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "session": {
+            "shuffle": false,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 300
+          },
+          "navigation": {
+            "country": null,
+            "category": null,
+            "language": "en",
+            "selectable_filters": [
+              "category"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 1,
+            "max_played": 50
+          },
+          "failure_rule": {
+            "max_wrong": 3
+          }
+        },
+        "total_plays_allowed": 50,
+        "availability_config": {
+          "mode": "always"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "always",
+          "status": "live",
+          "can_play": true,
+          "timezone": "Africa/Lagos",
+          "active_from": null,
+          "active_until": null,
+          "days": null,
+          "daily_starts_at": null,
+          "daily_ends_at": null,
+          "starts_at": null,
+          "ends_at": null,
+          "next_starts_at": null
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": true,
+        "submission_review_allowed": false,
+        "earns_collectible_points": true,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 321,
+        "unique_players_count": 219,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a265d9-40d9-7392-9f38-e539fea568f9",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "RepYourClub - Premierleague [new3]",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 24996,
+            "created_at": "2026-12-11T16:04:26.000000Z",
+            "updated_at": "2026-12-11T16:04:26.000000Z"
+          },
+          {
+            "id": "01a265e9-fdd6-7117-a637-c81cda24e005",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "RepYourClub - Bundesliga [new3]",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 24996,
+            "created_at": "2026-12-11T16:22:43.000000Z",
+            "updated_at": "2026-12-11T16:22:43.000000Z"
+          },
+          {
+            "id": "01a265fd-e4f7-73bc-a31a-f875c01e93c5",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "RepYourClub - Seria A [newww3]",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 25000,
+            "created_at": "2026-12-11T16:44:27.000000Z",
+            "updated_at": "2026-12-11T16:44:27.000000Z"
+          },
+          {
+            "id": "01a26611-966f-7339-9e18-ed7db186683e",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "RepYourClub - Ligue-1 [newww3]",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 24998,
+            "created_at": "2026-12-11T17:05:58.000000Z",
+            "updated_at": "2026-12-11T17:05:58.000000Z"
+          },
+          {
+            "id": "01a265e2-b1f2-73f7-918b-f98ecebb0366",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "RepYourClub - Laliga [new3]",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 25000,
+            "created_at": "2026-12-11T16:14:45.000000Z",
+            "updated_at": "2026-12-11T16:14:45.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-10-24T11:11:55.000000Z",
+        "updated_at": "2026-11-17T11:37:31.000000Z"
+      },
+      {
+        "id": "01a1e945-9ffa-70f1-9d76-788ad04e73ad",
+        "app_id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+        "app": {
+          "id": "bc97f54c-70f2-4417-a12e-389d8262c6fb",
+          "name": "RepYourClub",
+          "slug": "repyourclub",
+          "platform_type": "web",
+          "is_active": true
+        },
+        "name": "Star of the week",
+        "slug": "star-of-the-week",
+        "type": "quiz",
+        "mechanics_config": {
+          "entry": {
+            "type": "resource"
+          },
+          "powerup": {
+            "grants": [],
+            "enabled": false,
+            "allow_grants": false
+          },
+          "scoring": {
+            "correct": 6,
+            "speed_bonus": true,
+            "speed_bonus_max": 4
+          },
+          "session": {
+            "shuffle": false,
+            "questions": 50,
+            "time_limit_seconds": 10,
+            "submission_grace_period_seconds": 300
+          },
+          "navigation": {
+            "category": null,
+            "language": "en",
+            "selectable_filters": [
+              "category"
+            ]
+          },
+          "leaderboard": {
+            "enabled": true
+          },
+          "restriction": {
+            "schedule": 1,
+            "max_played": 1
+          }
+        },
+        "total_plays_allowed": 1,
+        "availability_config": {
+          "days": [
+            "sunday"
+          ],
+          "mode": "scheduled",
+          "ends_at": "23:59",
+          "starts_at": "00:00",
+          "active_from": "2026-11-17",
+          "active_until": "2050-12-31"
+        },
+        "timezone": "Africa/Lagos",
+        "availability": {
+          "mode": "scheduled",
+          "status": "upcoming",
+          "can_play": false,
+          "timezone": "Africa/Lagos",
+          "active_from": "2026-11-17",
+          "active_until": "2050-12-31",
+          "days": [
+            "sunday"
+          ],
+          "daily_starts_at": "00:00",
+          "daily_ends_at": "23:59",
+          "starts_at": "2026-12-19T23:00:00.000000Z",
+          "ends_at": "2026-12-20T22:59:00.000000Z",
+          "next_starts_at": "2026-12-19T23:00:00.000000Z"
+        },
+        "show_answer": true,
+        "supports_multiplayer": false,
+        "batching_allowed": true,
+        "submission_review_allowed": false,
+        "earns_collectible_points": false,
+        "position_rule_precedence": "experience_default",
+        "options_count": null,
+        "is_active": true,
+        "sessions_count": 39,
+        "unique_players_count": 39,
+        "position_rules": [],
+        "reward_rules": [],
+        "banks": [
+          {
+            "id": "01a2662a-71ee-7214-af1d-95ee601674ba",
+            "platform_id": "01a0a5f1-03e2-71ea-be3a-05c9d829685d",
+            "platform": null,
+            "app_id": null,
+            "app": null,
+            "name": "RYC Star of the week",
+            "visibility": "global",
+            "default_options_count": 4,
+            "status": "active",
+            "questions_count": 500,
+            "created_at": "2026-12-11T17:33:07.000000Z",
+            "updated_at": "2026-12-14T10:23:22.000000Z"
+          }
+        ],
+        "events": [],
+        "created_at": "2026-11-17T11:30:16.000000Z",
+        "updated_at": "2026-11-20T12:47:09.000000Z"
+      }
+    ]
+  }
+}

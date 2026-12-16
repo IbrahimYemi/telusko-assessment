@@ -1,0 +1,277 @@
+{
+  "extracted_at": "2026-12-15T10:43:21.638301+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "app": {
+    "id": "50c13570-9e74-4f5b-8e44-9424ff328637",
+    "name": "EduMillionaire",
+    "slug": "edumillionaire",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 3468,
+        "unique_players_count": 1037,
+        "completed_sessions": 1736,
+        "active_sessions": 0,
+        "completion_rate_percent": 50.1,
+        "pass_rate_percent": 59.2,
+        "average_score": 74.7,
+        "total_questions": 29340,
+        "accuracy_percent": 60.6,
+        "average_response_time_ms": 5225,
+        "total_points": 258965,
+        "powerups_used": 48,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 7826,
+        "vas_sessions": 1473,
+        "regular_sessions": 1995,
+        "vas_players_count": 968,
+        "regular_players_count": 69,
+        "unique_ip_addresses_count": 1,
+        "shared_ip_addresses_count": 1
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 534
+        },
+        {
+          "status": "completed",
+          "total": 1736
+        },
+        {
+          "status": "failed",
+          "total": 1198
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-11-01",
+          "sessions": 104,
+          "completed": 53,
+          "average_score": 77.9
+        },
+        {
+          "date": "2026-11-02",
+          "sessions": 94,
+          "completed": 64,
+          "average_score": 101.1
+        },
+        {
+          "date": "2026-11-03",
+          "sessions": 168,
+          "completed": 70,
+          "average_score": 62.8
+        },
+        {
+          "date": "2026-11-04",
+          "sessions": 567,
+          "completed": 60,
+          "average_score": 18.4
+        },
+        {
+          "date": "2026-11-05",
+          "sessions": 224,
+          "completed": 57,
+          "average_score": 38.2
+        },
+        {
+          "date": "2026-11-06",
+          "sessions": 240,
+          "completed": 39,
+          "average_score": 26
+        },
+        {
+          "date": "2026-11-07",
+          "sessions": 209,
+          "completed": 34,
+          "average_score": 27.5
+        },
+        {
+          "date": "2026-11-08",
+          "sessions": 236,
+          "completed": 77,
+          "average_score": 51.2
+        },
+        {
+          "date": "2026-11-09",
+          "sessions": 90,
+          "completed": 50,
+          "average_score": 82.7
+        },
+        {
+          "date": "2026-11-10",
+          "sessions": 59,
+          "completed": 52,
+          "average_score": 130.7
+        },
+        {
+          "date": "2026-11-11",
+          "sessions": 84,
+          "completed": 75,
+          "average_score": 129.5
+        },
+        {
+          "date": "2026-11-12",
+          "sessions": 82,
+          "completed": 65,
+          "average_score": 117.6
+        },
+        {
+          "date": "2026-11-13",
+          "sessions": 125,
+          "completed": 101,
+          "average_score": 116.7
+        },
+        {
+          "date": "2026-11-14",
+          "sessions": 77,
+          "completed": 68,
+          "average_score": 128.4
+        },
+        {
+          "date": "2026-11-15",
+          "sessions": 74,
+          "completed": 60,
+          "average_score": 117.7
+        },
+        {
+          "date": "2026-11-16",
+          "sessions": 67,
+          "completed": 58,
+          "average_score": 126
+        },
+        {
+          "date": "2026-11-17",
+          "sessions": 68,
+          "completed": 60,
+          "average_score": 131
+        },
+        {
+          "date": "2026-11-18",
+          "sessions": 92,
+          "completed": 81,
+          "average_score": 130.7
+        },
+        {
+          "date": "2026-11-19",
+          "sessions": 52,
+          "completed": 47,
+          "average_score": 128.8
+        },
+        {
+          "date": "2026-11-20",
+          "sessions": 90,
+          "completed": 81,
+          "average_score": 131.4
+        },
+        {
+          "date": "2026-11-21",
+          "sessions": 37,
+          "completed": 31,
+          "average_score": 120.8
+        },
+        {
+          "date": "2026-11-22",
+          "sessions": 61,
+          "completed": 47,
+          "average_score": 114.4
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 22,
+          "completed": 19,
+          "average_score": 126.1
+        },
+        {
+          "date": "2026-11-24",
+          "sessions": 99,
+          "completed": 83,
+          "average_score": 121.8
+        },
+        {
+          "date": "2026-11-25",
+          "sessions": 152,
+          "completed": 116,
+          "average_score": 111.3
+        },
+        {
+          "date": "2026-11-26",
+          "sessions": 105,
+          "completed": 96,
+          "average_score": 131.8
+        },
+        {
+          "date": "2026-11-27",
+          "sessions": 52,
+          "completed": 45,
+          "average_score": 126.4
+        },
+        {
+          "date": "2026-11-28",
+          "sessions": 22,
+          "completed": 13,
+          "average_score": 83.4
+        },
+        {
+          "date": "2026-11-29",
+          "sessions": 64,
+          "completed": 14,
+          "average_score": 37.7
+        },
+        {
+          "date": "2026-11-30",
+          "sessions": 52,
+          "completed": 20,
+          "average_score": 61
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "mathematics",
+          "attempts": 12680,
+          "accuracy_percent": 88.6,
+          "average_response_time_ms": 4915
+        },
+        {
+          "category": "science",
+          "attempts": 10740,
+          "accuracy_percent": 31.8,
+          "average_response_time_ms": 5031
+        },
+        {
+          "category": "technology",
+          "attempts": 2800,
+          "accuracy_percent": 67.9,
+          "average_response_time_ms": 8036
+        },
+        {
+          "category": "art",
+          "attempts": 2550,
+          "accuracy_percent": 46.2,
+          "average_response_time_ms": 5069
+        },
+        {
+          "category": "engineering",
+          "attempts": 570,
+          "accuracy_percent": 7.9,
+          "average_response_time_ms": 2669
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

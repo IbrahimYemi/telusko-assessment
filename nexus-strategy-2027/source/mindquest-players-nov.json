@@ -1,0 +1,91 @@
+{
+  "extracted_at": "2026-12-15T10:44:10.844088+00:00",
+  "route": "/app/players",
+  "params": {
+    "from": "2026-11-01",
+    "to": "2026-11-30",
+    "per_page": 1
+  },
+  "app": {
+    "id": "670059d2-9289-4773-a1b7-7490e9cc7350",
+    "name": "MindQuest",
+    "slug": "mindquest",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "meta": {
+      "current_page": 1,
+      "per_page": 1,
+      "total": 6,
+      "last_page": 6,
+      "from": 1,
+      "to": 1
+    },
+    "summary": {
+      "period_days": 30,
+      "period_from": "2026-11-01",
+      "period_to": "2026-11-30",
+      "total_players": 6,
+      "new_players": 6,
+      "active_players": 4,
+      "inactive_players": 2,
+      "engaged_players": 4,
+      "never_played_players": 2,
+      "returning_players": 4,
+      "vas_players": 0,
+      "non_vas_players": 6,
+      "total_sessions": 48,
+      "average_sessions_per_player": 8,
+      "active_rate_percent": 66.7,
+      "engagement_rate_percent": 66.7,
+      "returning_rate_percent": 100,
+      "wallet_balances": [],
+      "registration_channels": [
+        {
+          "channel": "phone",
+          "players": 6,
+          "share_percent": 100
+        }
+      ],
+      "sign_up_channels": [
+        {
+          "channel": "web",
+          "players": 6,
+          "share_percent": 100
+        }
+      ],
+      "play_channels": [
+        {
+          "mix": "mobile_only",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "web_only",
+          "players": 4,
+          "share_percent": 66.7
+        },
+        {
+          "mix": "both",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "other",
+          "players": 0,
+          "share_percent": 0
+        },
+        {
+          "mix": "none",
+          "players": 2,
+          "share_percent": 33.3
+        }
+      ]
+    }
+  }
+}

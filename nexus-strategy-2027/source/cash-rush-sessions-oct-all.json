@@ -1,0 +1,109 @@
+{
+  "extracted_at": "2026-12-15T10:50:19.517314+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "app": {
+    "id": "c65f433d-38e2-48ff-bf72-ce3a7bb27932",
+    "name": "Cash Rush",
+    "slug": "cash-rush",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 9,
+        "unique_players_count": 3,
+        "completed_sessions": 4,
+        "active_sessions": 0,
+        "completion_rate_percent": 44.4,
+        "pass_rate_percent": 50,
+        "average_score": 32.2,
+        "total_questions": 80,
+        "accuracy_percent": 35,
+        "average_response_time_ms": 3983,
+        "total_points": 290,
+        "powerups_used": 13,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 27,
+        "vas_sessions": 1,
+        "regular_sessions": 8,
+        "vas_players_count": 1,
+        "regular_players_count": 2,
+        "unique_ip_addresses_count": 5,
+        "shared_ip_addresses_count": 0
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 1
+        },
+        {
+          "status": "completed",
+          "total": 4
+        },
+        {
+          "status": "failed",
+          "total": 4
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-27",
+          "sessions": 1,
+          "completed": 1,
+          "average_score": 70
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 3,
+          "completed": 1,
+          "average_score": 53.3
+        },
+        {
+          "date": "2026-10-29",
+          "sessions": 4,
+          "completed": 1,
+          "average_score": 12.5
+        },
+        {
+          "date": "2026-10-31",
+          "sessions": 1,
+          "completed": 1,
+          "average_score": 10
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "compound-finance",
+          "attempts": 50,
+          "accuracy_percent": 34,
+          "average_response_time_ms": 4084
+        },
+        {
+          "category": "personal-finance-101",
+          "attempts": 20,
+          "accuracy_percent": 25,
+          "average_response_time_ms": 4610
+        },
+        {
+          "category": "fintech-digital-payments",
+          "attempts": 10,
+          "accuracy_percent": 60,
+          "average_response_time_ms": 2227
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

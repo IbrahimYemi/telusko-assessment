@@ -1,0 +1,158 @@
+{
+  "extracted_at": "2026-12-15T10:49:52.754810+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-11-15",
+    "to": "2026-11-21"
+  },
+  "app": {
+    "id": "01a1641f-da1b-7067-88a9-f2da8f2a5f6e",
+    "name": "2CanPlay",
+    "slug": "2canplay",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 30330,
+        "unique_players_count": 7915,
+        "completed_sessions": 3987,
+        "active_sessions": 0,
+        "completion_rate_percent": 13.1,
+        "pass_rate_percent": 14.4,
+        "average_score": 32,
+        "total_questions": 276830,
+        "accuracy_percent": 18.6,
+        "average_response_time_ms": 1788,
+        "total_points": 970110,
+        "powerups_used": 4168,
+        "answer_mismatch_sessions": 609,
+        "answer_mismatch_players": 6,
+        "total_resource_spent": 30345,
+        "vas_sessions": 24845,
+        "regular_sessions": 5485,
+        "vas_players_count": 7769,
+        "regular_players_count": 146,
+        "unique_ip_addresses_count": 7797,
+        "shared_ip_addresses_count": 527
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 2647
+        },
+        {
+          "status": "completed",
+          "total": 3987
+        },
+        {
+          "status": "failed",
+          "total": 23696
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-11-15",
+          "sessions": 4947,
+          "completed": 681,
+          "average_score": 37
+        },
+        {
+          "date": "2026-11-16",
+          "sessions": 4807,
+          "completed": 615,
+          "average_score": 32.7
+        },
+        {
+          "date": "2026-11-17",
+          "sessions": 3722,
+          "completed": 528,
+          "average_score": 35.9
+        },
+        {
+          "date": "2026-11-18",
+          "sessions": 4485,
+          "completed": 539,
+          "average_score": 28.1
+        },
+        {
+          "date": "2026-11-19",
+          "sessions": 2964,
+          "completed": 540,
+          "average_score": 40.9
+        },
+        {
+          "date": "2026-11-20",
+          "sessions": 4120,
+          "completed": 582,
+          "average_score": 31.7
+        },
+        {
+          "date": "2026-11-21",
+          "sessions": 5285,
+          "completed": 502,
+          "average_score": 22.5
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "religion",
+          "attempts": 32590,
+          "accuracy_percent": 40,
+          "average_response_time_ms": 2546
+        },
+        {
+          "category": "nutrition",
+          "attempts": 25980,
+          "accuracy_percent": 24.9,
+          "average_response_time_ms": 2022
+        },
+        {
+          "category": "entertainment",
+          "attempts": 23010,
+          "accuracy_percent": 14.4,
+          "average_response_time_ms": 1726
+        },
+        {
+          "category": "general-knowledge",
+          "attempts": 22740,
+          "accuracy_percent": 16.7,
+          "average_response_time_ms": 1761
+        },
+        {
+          "category": "language",
+          "attempts": 22700,
+          "accuracy_percent": 15.6,
+          "average_response_time_ms": 1753
+        },
+        {
+          "category": "mythology-and-philosophy",
+          "attempts": 21850,
+          "accuracy_percent": 18.1,
+          "average_response_time_ms": 1743
+        },
+        {
+          "category": "current-affairs",
+          "attempts": 21850,
+          "accuracy_percent": 13.3,
+          "average_response_time_ms": 1538
+        },
+        {
+          "category": "other-sports",
+          "attempts": 21730,
+          "accuracy_percent": 16.2,
+          "average_response_time_ms": 1671
+        }
+      ],
+      "channels": [
+        "mobile",
+        "web"
+      ]
+    }
+  }
+}

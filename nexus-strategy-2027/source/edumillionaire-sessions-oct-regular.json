@@ -1,0 +1,134 @@
+{
+  "extracted_at": "2026-12-15T10:43:16.951096+00:00",
+  "route": "/app/sessions/analytics",
+  "params": {
+    "from": "2026-10-01",
+    "to": "2026-10-31",
+    "player_type": "regular"
+  },
+  "app": {
+    "id": "50c13570-9e74-4f5b-8e44-9424ff328637",
+    "name": "EduMillionaire",
+    "slug": "edumillionaire",
+    "platform_type": "web",
+    "is_active": true,
+    "theme": null
+  },
+  "response": {
+    "success": true,
+    "status": 200,
+    "message": "Success",
+    "data": {
+      "summary": {
+        "total_sessions": 602,
+        "unique_players_count": 25,
+        "completed_sessions": 301,
+        "active_sessions": 0,
+        "completion_rate_percent": 50,
+        "pass_rate_percent": 52,
+        "average_score": 87.3,
+        "total_questions": 5790,
+        "accuracy_percent": 61.2,
+        "average_response_time_ms": 3923,
+        "total_points": 52560,
+        "powerups_used": 5,
+        "answer_mismatch_sessions": 0,
+        "answer_mismatch_players": 0,
+        "total_resource_spent": 1751,
+        "vas_sessions": 0,
+        "regular_sessions": 602,
+        "vas_players_count": 0,
+        "regular_players_count": 25,
+        "unique_ip_addresses_count": 5,
+        "shared_ip_addresses_count": 1
+      },
+      "status_distribution": [
+        {
+          "status": "abandoned",
+          "total": 23
+        },
+        {
+          "status": "completed",
+          "total": 301
+        },
+        {
+          "status": "failed",
+          "total": 278
+        }
+      ],
+      "activity_trend": [
+        {
+          "date": "2026-10-26",
+          "sessions": 18,
+          "completed": 1,
+          "average_score": 7.8
+        },
+        {
+          "date": "2026-10-27",
+          "sessions": 261,
+          "completed": 127,
+          "average_score": 87.4
+        },
+        {
+          "date": "2026-10-28",
+          "sessions": 230,
+          "completed": 141,
+          "average_score": 103.3
+        },
+        {
+          "date": "2026-10-29",
+          "sessions": 56,
+          "completed": 24,
+          "average_score": 70.1
+        },
+        {
+          "date": "2026-10-30",
+          "sessions": 24,
+          "completed": 8,
+          "average_score": 64.6
+        },
+        {
+          "date": "2026-10-31",
+          "sessions": 13,
+          "completed": 0,
+          "average_score": 27.7
+        }
+      ],
+      "category_performance": [
+        {
+          "category": "art",
+          "attempts": 3440,
+          "accuracy_percent": 68.2,
+          "average_response_time_ms": 4638
+        },
+        {
+          "category": "science",
+          "attempts": 2110,
+          "accuracy_percent": 53.4,
+          "average_response_time_ms": 2764
+        },
+        {
+          "category": "technology",
+          "attempts": 90,
+          "accuracy_percent": 30,
+          "average_response_time_ms": 3671
+        },
+        {
+          "category": "mathematics",
+          "attempts": 80,
+          "accuracy_percent": 28.7,
+          "average_response_time_ms": 4788
+        },
+        {
+          "category": "engineering",
+          "attempts": 70,
+          "accuracy_percent": 24.3,
+          "average_response_time_ms": 3053
+        }
+      ],
+      "channels": [
+        "web"
+      ]
+    }
+  }
+}

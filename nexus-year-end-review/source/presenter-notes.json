@@ -1,0 +1,292 @@
+[
+  {
+    "slide": 1,
+    "cues": [
+      "My review covers the four applications I lead in Nexus. I will show what we delivered, how the measurable products performed, and where we should focus next.",
+      "The historical financial story uses only the supplied spreadsheets. October-onward engine data adds a separate view of actual play, VAS mix and mobile adoption."
+    ],
+    "sources": [
+      "Design reference: Nexus Squad Weekly Engineering Delivery Report, week ending 02 October 2026. Adapted navy/red/orange palette, VDL identity and hub motif.",
+      "Reporting cutoff: 30 November 2026. Current release statuses: Ibrahim, 6 December 2026."
+    ]
+  },
+  {
+    "slide": 2,
+    "cues": [
+      "The revenue figure is a commercial view of the reported lines, including web. It is not mobile-only revenue or total VAS service revenue.",
+      "The release progress is real, but measured mobile adoption remains small. The next phase needs acquisition and retention ownership alongside engineering delivery."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2026, B3:L4 and B13:L13",
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay and fifty-fifty, from=2026-11-01, to=2026-11-30, channel=mobile. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "Application release status supplied by Ibrahim in this conversation."
+    ]
+  },
+  {
+    "slide": 3,
+    "cues": [
+      "The four products are at different stages, so they need different performance expectations. We should measure established products on adoption and economics, and measure Ultimate Challenge on release readiness until production begins.",
+      "Ibrahim’s current status update supersedes the spreadsheet’s older In Development label for Ultimate Challenge."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1j3ndJhjtu_P0POy0qHIaKek_YbYS0GBCfdB-AkVwcfg/edit, Product Status, rows 4–16, 62–71 and 91–93",
+      "Ibrahim: 2CanPlay mobile downtime 24 October–13 November due to engine migration; Fifty-Fifty mobile and Treasure Hunt in production; Ultimate Challenge in TestFlight, developer setting up internal QA and production environments."
+    ]
+  },
+  {
+    "slide": 4,
+    "cues": [
+      "2CanPlay web generated ₦11,812,910, mobile generated ₦3,254,900 and the Fifty-Fifty line generated ₦572,900. The sum is ₦15,640,710.",
+      "The 2025 comparable web figure is ₦5,397,078 and Fifty-Fifty is ₦140,598. 2CanPlay mobile launched in December 2025, so a Jan–Nov year-on-year growth percentage would be inappropriate.",
+      "Treasure Hunt has no supplied historical revenue series. Ultimate Challenge is pre-production. Fifty-Fifty’s spreadsheet line is not explicitly split into mobile and web, so it must not be labelled mobile revenue."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2026, B3:L4 and B13:L13",
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2025, B3:L4 and B10:L10",
+      "Web share: 11,812,910 / 15,640,710. Year-on-year changes use the same Jan–Nov periods."
+    ]
+  },
+  {
+    "slide": 5,
+    "cues": [
+      "H1 spans six months and H2 spans five reported months. Comparing raw totals would penalise H2 simply for being shorter. These rates use monthly averages and do not forecast December.",
+      "H1 totals recompute from the monthly revenue worksheet. Other summary tabs give slightly different H1 figures, so they are not mixed into this comparison.",
+      "Monthly averages describe pace rather than a causal experiment. Launch timing, migration and channel mix affect the result."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2026, B3:L4 and B13:L13",
+      "H1 totals: mobile ₦2,051,000, web ₦5,314,000, Fifty-Fifty ₦146,000. H2 Jul–Nov totals: ₦1,203,900, ₦6,498,910, ₦426,900. Average = total / months. Change = H2 monthly average / H1 monthly average − 1."
+    ]
+  },
+  {
+    "slide": 6,
+    "cues": [
+      "2CanPlay finished ₦7,399,300 below its ₦10M November target. Fifty-Fifty finished ₦372,200 below its ₦550K target.",
+      "These are spreadsheet projections/targets. The supplied material does not establish an approved operating budget or the acquisition spend needed to achieve them.",
+      "My recommendation is to agree targets jointly with Product and Growth, supported by an activation and repeat-use plan."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet Actual & Target, K4:M4 and K6:M6",
+      "2CanPlay actual 2,600,700 / 10,000,000 = 26.007%. Fifty-Fifty actual 177,800 / 550,000 = 32.3273%."
+    ]
+  },
+  {
+    "slide": 7,
+    "cues": [
+      "The snapshots show modest stickiness and very low long-term retention. A larger install or registered-user count will not solve repeat-use performance on its own.",
+      "These metrics come from the spreadsheet, not the new engine. The underlying cohort method is not specified, so they are presented as reported snapshots and are not recomputed as H2 retention.",
+      "Use segmented D7 cohorts for future experiments, with a shared event definition and cohort window agreed before launch."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1j3ndJhjtu_P0POy0qHIaKek_YbYS0GBCfdB-AkVwcfg/edit, Overall numbers, D5 and F5 for 2CanPlay web; D6 and F6 for mobile",
+      "Values reported as percentages in text cells. DAU/MAU is a stickiness measure, not D7 or D30 cohort retention."
+    ]
+  },
+  {
+    "slide": 8,
+    "cues": [
+      "Player counts are unique within each application and month. We do not add them up and call the result unique people across the portfolio.",
+      "The player directory mixes current inventory and lifetime metrics with period activity. I use period-active players and the date-filtered analytics route, and do not call imported records new customer acquisition.",
+      "2CanPlay monthly session totals sum four nonoverlapping weekly requests because a single large monthly analytics request timed out. Active-player counts come from the full-month directory summary, not a sum of weekly unique users.",
+      "Treasure Hunt’s nine sessions cannot establish product-market fit or reliable quality rates."
+    ],
+    "sources": [
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay, November 1–7, 8–14, 15–21, 22–30; monthly active players from /app/players. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app fifty-fifty and treasure-hunt, from=2026-11-01, to=2026-11-30. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "Definition verified in GameSession::scopePlayed: started_at is not null. Completion = status completed / started sessions."
+    ]
+  },
+  {
+    "slide": 9,
+    "cues": [
+      "2CanPlay regular players are 1.7% of active players but generate 15.4% of sessions. Fifty-Fifty regular players are 1.0% of active players but generate 21.3% of sessions.",
+      "VAS and regular describe player classification, while web/mobile describe channels. A VAS player can use mobile. These two dimensions must remain separate.",
+      "The tiny regular-player shares are labelled on the next slide with exact counts so they are not lost in the chart. Flags reflect the extraction-time classification, not a reconstructed historical classification timeline."
+    ],
+    "sources": [
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay, November 2026, player_type=vas and regular, /app/players. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app fifty-fifty, November 2026, analytics summary vas_players_count and regular_players_count. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "Player shares sum to 100% within each app. Session shares sum to 100% within each app."
+    ]
+  },
+  {
+    "slide": 10,
+    "cues": [
+      "There is a clear difference in recorded session intensity. We should protect the high-engagement regular cohort while widening its reach.",
+      "Completion is status completed, not a direct measure of satisfaction, churn or payment success. VAS sessions may follow a different lifecycle or integration path. The evidence supports an instrumentation audit, not a claim that virtually every VAS customer failed.",
+      "2CanPlay recorded 33 VAS completed sessions out of 149,032 and 18,671 regular completed out of 27,133. Fifty-Fifty recorded 31 VAS completed out of 16,895 and 3,443 regular completed out of 4,578.",
+      "Regular player bases are 761 for 2CanPlay and 86 for Fifty-Fifty. These samples and channel mixes differ."
+    ],
+    "sources": [
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay and fifty-fifty, November 2026, total and player_type=regular. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "VAS completed = total completed − regular completed. 2CanPlay total completed 18,704; Fifty-Fifty total completed 3,474."
+    ]
+  },
+  {
+    "slide": 11,
+    "cues": [
+      "The five Fifty-Fifty mobile players are all classified regular. 2CanPlay mobile has nine VAS and forty regular active players.",
+      "These are recorded mobile-channel accounts, not app-store installs or confirmed external customers. The supplied analytics does not separately identify internal QA accounts.",
+      "Treasure Hunt exposes only web sessions in the current engine data, so no mobile-adoption claim is made for it.",
+      "Mobile session shares: 408/176,165 and 31/21,473. Users who play both web and mobile count in both channel audiences, so channel-active totals should not be summed."
+    ],
+    "sources": [
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay and fifty-fifty, from=2026-11-01, to=2026-11-30, channel=mobile. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "Channel tagging verified in dashboard HTTP integration: X-Request-Channel, plus separate player-type filters."
+    ]
+  },
+  {
+    "slide": 12,
+    "cues": [
+      "The outage is a user-confirmed operational fact. Monthly revenue alone cannot quantify revenue lost specifically to that outage because campaign activity, traffic and purchase behaviour also changed.",
+      "The restoration date supplied is 13 November, while the first mobile-channel session in the new engine is 17 November. That is a tracking observation, not proof the app remained unavailable through 16 November.",
+      "The new engine has no October mobile sessions. Pre-engine periods must not be interpreted as zero actual historical engagement.",
+      "Proposed recovery actions: verify install-to-play telemetry, reactivate existing customers, review purchase friction and monitor a clean 30-day cohort."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2026, J3:L3",
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay, November 2026, channel=mobile. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "Ibrahim’s downtime statement: 24 October–13 November due to engine migration. Revenue change: 30,900 / 292,000 − 1."
+    ]
+  },
+  {
+    "slide": 13,
+    "cues": [
+      "The overall active-player increase looks strong, but segmentation changes the management decision. The increase comes from VAS, while the regular audience contracts.",
+      "Regular sessions rose 10.4% on a smaller player base. That can reflect a committed core, concentration in a few players, or internal/test activity. Validate the cohort before scaling spend.",
+      "Historical revenue for the Fifty-Fifty line was ₦180,100 in October and ₦177,800 in November, a 1.3% decline. Growing session volume did not translate automatically into higher reported revenue. This is an association, not a causal attribution."
+    ],
+    "sources": [
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app fifty-fifty, October 2026 and November 2026 analytics summaries. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2026, K13:L13",
+      "VAS change = 8,467/2,935−1. Regular change = 86/301−1. All-player change = 8,553/3,236−1."
+    ]
+  },
+  {
+    "slide": 14,
+    "cues": [
+      "Treasure Hunt is in production, but we should be candid about the very small engine audience. Nine completed sessions out of nine in November is not evidence of broad quality or demand.",
+      "The first observed October session is on 27 October. Comparing the partial October window with November as a growth rate would be misleading.",
+      "No VAS sessions appear in October or November. No November app-scoped financial rows were returned. These observations do not establish total commercial revenue outside this engine.",
+      "A proposed pilot should identify external accounts separately from QA and agree acquisition spend only after the first-play funnel is visible."
+    ],
+    "sources": [
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app treasure-hunt, October 2026 and November 2026; November player classification regular. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "https://markovgamesengine.com/api/v1/app/finance/report, app treasure-hunt, from=2026-11-01, to=2026-11-30, app_id=716fa5ff-af89-43d0-a58b-41e0c5b39eb0. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "User-confirmed production status, 6 December 2026."
+    ]
+  },
+  {
+    "slide": 15,
+    "cues": [
+      "This is a delivery-readiness story rather than a commercial-performance story. Development is complete, and the developer is preparing the internal QA and production environments.",
+      "I recommend keeping release contingent on QA acceptance, a production smoke test and a rollback plan. These are proposed gates, not claims that those checks are already complete.",
+      "No production launch date was supplied. The deck does not invent a launch commitment or forecast revenue."
+    ],
+    "sources": [
+      "Ibrahim’s current statement: Unity C# application, development complete, TestFlight for deployment, developer setting up test environment for internal QA and preparing production app environment.",
+      "Ultimate Challenge does not appear in the supplied Markov Games production tenant app list."
+    ]
+  },
+  {
+    "slide": 16,
+    "cues": [
+      "My contribution spans the common engine and coordination across the four applications. The weekly report documents thirteen engine production releases during 9–13 November, including payout recovery, webhook hardening, gameplay integrity, security and dashboard visibility.",
+      "Those are delivery outputs and platform capabilities. We do not claim they caused a particular amount of revenue growth or saved a quantified number of hours without supporting measurements.",
+      "The current business priority is to connect release ownership with adoption, customer behaviour and commercial outcomes, in collaboration with Product and Growth."
+    ],
+    "sources": [
+      "Local source: accessories/weekly-updates/Nexus_Squad_Weekly_Engineering_Delivery_Report_Week_Ending_13_November_2026.docx, Executive brief, Shared Platform and Squad Contribution sections.",
+      "Current application statuses from Ibrahim, 6 December 2026."
+    ]
+  },
+  {
+    "slide": 17,
+    "cues": [
+      "These actions follow the observed constraints: small mobile audiences, concentrated regular engagement, a tiny Treasure Hunt base and Ultimate Challenge release dependencies.",
+      "Owner labels are proposed functional responsibilities, not an assertion of an already approved staffing plan.",
+      "The VAS work should pair event validation with a commercial revenue view. In-app cash receipts and combined network payouts are not sufficient to claim contribution margin."
+    ],
+    "sources": [
+      "Recommendations based on the evidence shown on slides 4–16.",
+      "No financial benefit, acquisition budget or causal uplift is forecast in this deck."
+    ]
+  },
+  {
+    "slide": 18,
+    "cues": [
+      "The request is to agree priorities and ownership. No new budget amount is proposed because the material does not include a validated acquisition cost or full VAS contribution model.",
+      "Within the first thirty days we should establish trustworthy event definitions and external-user cohorts. Then we can set numeric experiment thresholds jointly with Product and Growth.",
+      "Ultimate Challenge release timing should remain tied to QA and production acceptance rather than the calendar alone."
+    ],
+    "sources": [
+      "Recommended roadmap, based on reviewed application data and current release statuses.",
+      "All milestones are proposals relative to the decision date. They are not forecasts or previously approved commitments."
+    ]
+  },
+  {
+    "slide": 19,
+    "cues": [
+      "The appendix makes the review auditable without crowding the main presentation. No pre-October engine totals are used to reconstruct history.",
+      "Data extraction happened on 6 December, so player inventory may include December registrations. Inventory and lifetime metrics are not used as November acquisition or retention claims."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit",
+      "https://docs.google.com/spreadsheets/d/1j3ndJhjtu_P0POy0qHIaKek_YbYS0GBCfdB-AkVwcfg/edit",
+      "https://markovgamesengine.com/api/v1",
+      "Nexus Squad report baseline: week ending 02 October 2026."
+    ]
+  },
+  {
+    "slide": 20,
+    "cues": [
+      "These rows reproduce the monthly input series used for every historical revenue chart. Display rounding is to one decimal thousand naira, while calculations use the unrounded source values.",
+      "The workbook summary tabs contain different H1 figures for some products. The monthly report is the consistent calculation basis throughout this deck.",
+      "Treasure Hunt has no historical line in these sheets, and Ultimate Challenge is pre-production. Missing values are not filled with assumed zero revenue."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2026, A2:L4 and A13:L13"
+    ]
+  },
+  {
+    "slide": 21,
+    "cues": [
+      "The half-year average calculation intentionally uses six and five months. It is not an annual forecast or a like-for-like acquisition experiment.",
+      "H1 mobile ₦2,051,000/6 = ₦341,833.33. H2 mobile ₦1,203,900/5 = ₦240,780. The change is −29.5622%.",
+      "H1 web ₦5,314,000/6 = ₦885,666.67. H2 web ₦6,498,910/5 = ₦1,299,782. The change is +46.7575%.",
+      "H1 Fifty-Fifty ₦146,000/6 = ₦24,333.33. H2 ₦426,900/5 = ₦85,380. The change is +250.8767%."
+    ],
+    "sources": [
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet MOM Rev 2026, B3:L4 and B13:L13"
+    ]
+  },
+  {
+    "slide": 22,
+    "cues": [
+      "2CanPlay active players by classification come from the full-month filtered player-directory summaries. Session and completion counts reconcile across four nonoverlapping weekly analytics windows and the full-month regular filter.",
+      "2CanPlay active 44,870+761=45,631. Sessions 149,032+27,133=176,165. Completed 33+18,671=18,704.",
+      "Fifty-Fifty active 8,467+86=8,553. Sessions 16,895+4,578=21,473. Completed 31+3,443=3,474.",
+      "Treasure Hunt has zero VAS active players and sessions in November."
+    ],
+    "sources": [
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay, from=2026-11-01, to=2026-11-30, player_type=vas and regular, /app/players. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay, November weekly windows plus player_type=regular. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app fifty-fifty and treasure-hunt, November analytics summaries. Extracted 6 December 2026. App scope and channel are separate from player type."
+    ]
+  },
+  {
+    "slide": 23,
+    "cues": [
+      "First observed October play for Fifty-Fifty is present on 1 October. Its daily-trend endpoint returns at most thirty active dates, so October’s displayed activity trend is not used as a complete daily series.",
+      "2CanPlay’s first observed new-engine date is 26 October and Treasure Hunt’s is 27 October. These are observed data dates, not assertions that the engine integration began exactly then.",
+      "The user described some apps beginning engine usage on 1 October and others around 25 October. The deck uses actual observed coverage and avoids treating earlier missing records as zero historical activity.",
+      "The provided combined payout table includes all networks, while the in-app revenue series omits a full VAS revenue breakdown. Subtracting one from the other would not establish profitability.",
+      "Engine API NGN amounts are in minor units. No API finance amount replaces the spreadsheet’s historical revenue figures. App-specific finance requires an explicit app_id query filter, even with an X-App-ID header."
+    ],
+    "sources": [
+      "https://markovgamesengine.com/api/v1/app/sessions/analytics, app 2canplay, fifty-fifty and treasure-hunt, October and November analytics activity_trend; channel=mobile where stated. Extracted 6 December 2026. App scope and channel are separate from player type.",
+      "https://docs.google.com/spreadsheets/d/1v1n_S7CDIqdugheAvVoAWyUPCnE95Bkw5qK8cKhtgFk/edit, worksheet Payout Combined 2026, A4:L15",
+      "User context: new-engine usage began in October; historical data must come only from spreadsheets."
+    ]
+  }
+]
